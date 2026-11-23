@@ -28,17 +28,21 @@ Distinzione utile:
 | Standard anti AI-slop del Brain aggiornato (`landi-system/docs/anti-ai-slop-writing-standard.md`) | `references/02-writing-principles.md` (principi 15-17 e 20-23) | `SKILL.md` non-negoziabili, `AGENTS.md`, `references/08-anti-patterns.md`, `references/07-review-gates.md`, `scripts/voice-lint.py` per i pattern deterministici, fixture in `fixtures/` |
 | Category entry point, formule generiche, residui assistente | `references/08-anti-patterns.md` | `SKILL.md`, `AGENTS.md`, `02-writing-principles.md`, `07-review-gates.md`, reviewer Voice, `scripts/voice-lint.py`, fixture |
 | Formato di output, colonne, selling block | `references/03-output-contract.md` | locale |
-| Una azione per riga nelle celle e nei props, frasi che spiegano il perche' senza istruire, gesti e pause di chi recita in `Cosa far vedere`, immagine di esempio nei props | `references/03-output-contract.md` sez. "Formattazione delle celle", "Props con lavagna, fogli o schemi" e "Cosa NON va in Note per Editor" | locale |
+| Una azione per riga nelle celle e nei props, frasi che spiegano il perche' senza istruire, gesti e pause di chi recita in `Cosa far vedere`, immagine di esempio nei props | `references/03-output-contract.md` sez. "Formattazione delle celle", "Props per prove visive e metafore" e "Cosa NON va in Note per Editor" | locale |
 | Scala del pubblico nel parlato, prodotto introdotto prima di nominarlo, soglie flessibili nella CTA, on-screen dalla parte di chi guarda e ruolo nei dialoghi | `references/02-writing-principles.md` sez. "Dichiarare la scala del pubblico nel parlato" | locale |
 | Testo on-screen diverso tra hook | `references/08-anti-patterns.md` AP-02 | `scripts/hook-lint.py` e `references/07-review-gates.md` Gate 2 |
 | Module dell'hook senza spazi con etichetta (`Hook1_proprietarioStanco`, `Hook1_problemAware`) | `references/03-output-contract.md` sez. "Tabella 1 - Hooks" | `scripts/format-lint.py` (`MODULE_PATTERN`), `scripts/hook-lint.py` (nome delle righe `(per editor)` e `_short`), `references/01-hook-system.md` §8b, fixture `08` e `09` |
 | Celle brevi e schematiche, a capo dopo ogni frase, comprensibili a tutti | `references/03-output-contract.md` sez. "Formattazione delle celle" | locale |
 | Comprensibilita' istruzioni produttive, Flesch-Vacca, regole visual/editor | `references/03-output-contract.md` sez. "Comprensibilita'" | locale |
+| Props comuni per prove visive e metafore | `references/03-output-contract.md` sez. "Props per prove visive e metafore" | `SKILL.md` e `AGENTS.md` per il vincolo generale |
 | Formattazione speciale per un certo format | blocco `Regole di formattazione specifiche` nel format + nota in `03-output-contract.md` | locale |
 | Testata del brief, formattazione delle celle Notion, numeri adattabili | `references/03-output-contract.md` sez. "Testata del brief", "Formattazione delle celle", "Numeri adattabili" | locale |
 | La risposta risponde alla domanda, referente esplicito, parole che calibrano | `references/02-writing-principles.md` principio 26 | locale |
+| Obiezione decisiva nel parlato, primo incontro col prodotto, termini interni spiegati | `references/02-writing-principles.md` principio 28 | `SKILL.md`, `AGENTS.md`, `references/07-review-gates.md`, standard Brain `landi-system/docs/anti-ai-slop-writing-standard.md` |
+| Awareness classificata dall'apertura, non dal prodotto nel finale | `references/01-hook-system.md` §1 | `references/07-review-gates.md` |
 | Intervista a due voci in split-screen, Us vs Them in forma di intervista | `references/formats/10-street-interviews.md` e `references/formats/13-us-vs-them.md` | locale |
 | Hook short che parte dal body, hook a domanda esplicita | `references/01-hook-system.md` §8a e §8b | locale |
+| Differenza concettuale tra hook (idea d'ingresso, non solo look) | `references/01-hook-system.md` §3 | `SKILL.md` e `AGENTS.md` |
 | Voce del personaggio, lessico del target, tu e voi, prodotto dopo una reazione umana, concreto al posto dello slogan | `references/02-writing-principles.md` principio 27 | locale |
 | CTA a basso attrito ("senza impegno") | `references/02-writing-principles.md` principio 10 | locale |
 | Scritte fisse una volta sola, tag di target compatto, importi di esempio plausibili | `references/03-output-contract.md` sez. "Testata del brief" e "Numeri adattabili" | locale |

@@ -8,6 +8,36 @@ Default consegnato: **3 hook + 1 body completo**. La tabella B-roll si popola
 
 ---
 
+## Compilazione delle schede Notion
+
+`[dichiarato: Matteo, 2026-11-14]` Nel database creativo Notion del cliente, per un nuovo brief video usa il template con icona 📽️ chiamato
+`2601_01_specifica`. Identifica il template dalla lista dei template del
+database, non dal solo nome di una pagina ordinaria. Non partire da una pagina
+vuota e non costruire a mano una struttura alternativa.
+
+1. Recupera il database di destinazione e il template video. Crea la scheda
+   applicando quel template. Su una scheda esistente ancora vuota, applicalo
+   prima di scrivere il brief. Se la scheda contiene già la testata e i
+   database incorporati del template, non applicarlo di nuovo.
+2. Dopo la creazione o l'applicazione, attendi che Notion abbia popolato la
+   pagina. Rileggila finché risultano presenti la tabella iniziale e i
+   database incorporati per Hooks, Scene Script e B-roll. Il successo della
+   chiamata che applica il template, da solo, non prova che i blocchi siano
+   pronti.
+3. Solo dopo compila i campi della tabella iniziale e le proprietà della
+   scheda. Recupera gli ID dei database incorporati **dalla scheda appena
+   popolata**, poi compila le righe Hook, Body e CTA già predisposte nei
+   rispettivi database. Crea righe aggiuntive solo se quelle esistenti non
+   bastano. Compila il B-roll solo quando richiesto.
+4. Non aggiungere tabelle Markdown di Hooks o Scene Script sotto i database del
+   template e non creare database duplicati. Conserva i blocchi e le modifiche
+   già presenti nella scheda.
+5. Finita la compilazione, elimina le righe placeholder rimaste senza contenuto
+   nei database Hooks, Scene Script e B-roll. Controlla prima che tutti i loro
+   campi operativi siano vuoti; lascia soltanto le righe usate dal brief.
+
+---
+
 ## Testata del brief (overview)
 
 `[dichiarato: Matteo, 2026-11-14]` Il brief apre con una testata corta e
@@ -252,13 +282,33 @@ applicare durante il parlato. In entrambi i casi:
   props specifici forniti dal brand). Luoghi comuni e raggiungibili: auto, parco,
   supermercato, una o piu' stanze di casa. Mai studi o set cinematografici.
 
-### Props con lavagna, fogli o schemi
+### Props per prove visive e metafore
 
-`[dichiarato: Matteo, 2026-11-19]` Se i props sono una lavagna, dei fogli o uno
-schema da scrivere a mano, la sezione `Props` apre con un'immagine di esempio:
-una lavagna per schema, nero per cio' che e' pronto prima della take, rosso e
-verde per cio' che si aggiunge in camera. Sotto, una azione per riga. Non
-ripetere qui cio' che sta gia' in `Da fornire al team`.
+`[dichiarato: Matteo, 2026-11-14]` Quando una prova o metafora richiede oggetti
+di scena, il default sono oggetti d'uso comune, facili da reperire e da preparare
+da chi registra. Esempi: bicchieri, acqua, monete o banconote, carta, penna,
+matita, post-it. Il cibo, per esempio poca frutta, si usa solo se aggiunge
+chiarezza e la quantita' evita sprechi inutili. Un set piu' elaborato e'
+ammesso quando Matteo lo chiede esplicitamente o fornisce gli oggetti.
+
+- Nella testata `Props` nomina gli oggetti esatti e la quantita'. Evita parole
+  generiche come `card`, `elementi` o `materiali` se chi registra dovrebbe
+  indovinare cosa comprare o costruire.
+- In `Cosa far vedere` descrivi il gesto concreto e il significato di ogni
+  oggetto. Esempio: `Versa cinque misurini d'acqua nel primo bicchiere: ogni
+  versata rappresenta una camera venduta`.
+- Controlla che la metafora resti leggibile senza audio e che il confronto sia
+  fisicamente coerente (bicchieri della stessa misura, stesso misurino, livelli
+  che corrispondono ai dati). Se servono cifre, scrivile su post-it o affidale
+  all'editor; non costruire un prop complesso solo per mostrarle.
+- Chiedi al creator solo il raw e i gesti che puo' riprendere nel suo set.
+  Overlay, totali, etichette animate e confronti numerici si assegnano
+  all'editor nelle `Note per Editor`.
+- `[dichiarato: Matteo, 2026-11-19]` Se i props sono una lavagna, dei fogli o uno
+  schema da scrivere a mano, la sezione `Props` apre con un'immagine di esempio:
+  una lavagna per schema, nero per cio' che e' pronto prima della take, rosso e
+  verde per cio' che si aggiunge in camera. Sotto, una azione per riga. Non
+  ripetere qui cio' che sta gia' in `Da fornire al team`.
 
 ### Cosa NON va in "Cosa far vedere"
 

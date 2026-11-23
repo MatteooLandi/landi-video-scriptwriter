@@ -143,7 +143,8 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    `references/01-hook-system.md`: layer WHO + WHAT STAGE + HOW-Copy + HOW-Visual,
    tipi/archetipi/open-loop, testo on-screen obbligatorio per ogni hook, segnali
    Target+Problema+Categoria, regole "non sembrare una pubblicita' nei primi 3s",
-   logica di ricombinazione hook>body per creare varianti.
+  logica di ricombinazione hook>body per creare varianti. Distingui l'idea dei tre
+  hook, non soltanto il look.
 
 6. **Scrivi il body.** Usa i selling blocks e i principi di scrittura parlata di
    `references/02-writing-principles.md`, piu' i vincoli di continuita' e ritmo
@@ -155,7 +156,12 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    `references/formats-guide.md` (Parti 2, 3, 5).
 
 7. **Formatta l'output.** Applica `references/03-output-contract.md` (3 tabelle
-   Notion: Hooks, Scene Script, Broll on richiesta). B-roll: se richiesto, come
+   Notion: Hooks, Scene Script, Broll on richiesta). Quando compili una scheda
+   nel database creativo Notion, usa prima il template video
+   `📽️ 2601_01_specifica`: aspetta che la pagina contenga la testata e i
+   database incorporati, poi popola i campi e le righe nei database esistenti.
+   Se il template è già presente, riusalo senza applicarlo una seconda volta.
+   La procedura completa è nel contratto di output. B-roll: se richiesto, come
    indicazioni semplici per il creator oppure come prompt AI, vedi
    `references/06-broll-generation.md`.
 
@@ -216,6 +222,13 @@ Questi vincono su tutto il resto. Dettaglio in `references/02-writing-principles
   piano occasione, oggetto e azione concreta.
 - **Script = parlato.** Scrivi cio' che una persona reale direbbe a voce. Test:
   "una persona reale direbbe questa frase parlando?". Se no, riscrivi.
+- **Obiezione centrale e primo incontro col prodotto.** Se un confronto lascia
+  un dubbio pratico capace di ribaltarlo, metti la domanda nello script e
+  rispondi con il meccanismo reale. Alla prima menzione di un controllo spiega
+  cosa puo' impostare la persona: "prezzo minimo e massimo", non solo "limiti".
+  Se il prodotto automatizza una routine, racconta prima il lavoro che svolge
+  da solo, poi le poche indicazioni generali e l'intervento solo quando serve.
+  Vedi `references/02-writing-principles.md` principio 28.
 - **Persona del parlato scelta, non preimpostata.** Prima di scrivere definisci
   chi parla. Brand, narratore, founder, creator che testimonia e creator che
   interpreta un cliente non usano automaticamente la stessa persona. La prima
@@ -229,6 +242,10 @@ Questi vincono su tutto il resto. Dettaglio in `references/02-writing-principles
 - **Producibilita' prima di tutto.** Uno script performante che non si puo'
   produrre bene non e' performante. Considera creator, take, location, attori,
   materiale, B-roll, budget editing, turnaround.
+- **Props comuni per prove visive e metafore.** Di default usa oggetti d'uso
+  quotidiano, facili da reperire e spiegati con quantita' e gesti precisi.
+  Set o oggetti piu' elaborati solo su richiesta esplicita di Matteo. Evita
+  sprechi inutili di cibo. Dettaglio in `references/03-output-contract.md`.
 - **Brief scannerizzabile.** Una informazione per riga. Niente paragrafoni,
   niente placeholder vuoti, niente aria da template auto-compilato.
 - **Concept != Format.** Prima Message/Angle/Concept, poi si sceglie il format

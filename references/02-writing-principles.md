@@ -614,6 +614,37 @@ lui.
   sensazione'") segue la frase nuova. `[inferito: dopo le modifiche di Matteo i
   riferimenti delle note non erano piu' validi, 2026-11-14]`
 
+## 28. L'obiezione decisiva va nello script e il prodotto va spiegato da zero
+
+`[dichiarato: Matteo, feedback su un brief, 2026-11-14]` Quando una prova
+visiva mostra un risultato intuitivamente controintuitivo, chiedi quale dubbio
+farebbe una persona che non conosce ancora il prodotto. Se il dubbio cambia il
+senso del confronto, mettilo nel parlato e rispondi con il meccanismo reale,
+prima della CTA. Non lasciare alla grafica o a un claim il compito di risolverlo.
+
+Nel confronto tra camere vendute e incasso di un software di prezzi dinamici, il dubbio e': "E se il
+prezzo piu' alto lascia la camera vuota?". La risposta spiega che il prezzo
+calcolato cambia con data, stagione, domanda, camere rimaste e anticipo sulla
+prenotazione. Nel parlato il beneficio resta positivo: il software cerca una
+tariffa che aiuti a riempire le camere e valorizzi quella data, senza chiedere
+al gestore di rifare i conti ogni sera. La natura illustrativa dei numeri va
+segnalata in nota e a schermo, non ripetuta come caveat dentro la risposta.
+
+**Test del primo incontro:** ogni impostazione viene nominata con l'azione che
+permette. "Imposto i limiti" non dice nulla a chi non ha visto il prodotto.
+"Scelgo un prezzo minimo sotto cui non voglio vendere e uno massimo che non
+voglio superare" rende visibile il controllo. La stessa regola vale per
+qualunque prodotto e termine interno: spiega cosa cambia per l'utente alla
+prima menzione, poi puoi usare il termine breve.
+
+**Test del carico di lavoro:** se vendi automazione, leggi il body senza le
+note. Deve risultare che il prodotto segue i segnali e svolge il lavoro
+ricorrente, mentre la persona da' poche indicazioni generali e interviene solo
+quando serve. Non aprire il blocco di soluzione con una lista di impostazioni,
+perche' trasforma il controllo in una nuova routine percepita. Un clip podcast pubblico di un revenue manager mostra il territorio giusto:
+anche chi fa revenue da anni usa lo strumento per seguire mercato ed eventi
+quando non puo' controllarli di continuo.
+
 ## Dichiarare la scala del pubblico nel parlato
 
 `[dichiarato: Matteo, 2026-11-19]` Quando lo script deve escludere chi non e' il

@@ -33,6 +33,10 @@ format, dettagli prodotto, lingua), fermati e chiedilo.
    dicitura "Testo on-screen:".
 5. Ogni hook ha sempre il suo testo on-screen, diverso dal parlato.
 6. Producibilita' prima di tutto. Never write production-blind.
+6a. Per prove visive e metafore, props quotidiani facili da reperire come
+    bicchieri, acqua, monete, carta e post-it. Indica quantita' e gesti
+    precisi; set elaborati solo su richiesta esplicita di Matteo. Evita
+    sprechi inutili di cibo. Vedi `references/03-output-contract.md`.
 7. Brief scannerizzabile: una informazione per riga, niente paragrafoni.
 8. Concept != Format.
 9. Se il messaggio dipende da un'occasione o momento d'uso, esplicita il
@@ -59,6 +63,15 @@ format, dettagli prodotto, lingua), fermati e chiedilo.
 17. Passivo e nominalizzazione fuori dal parlato: rimetti il soggetto che agisce.
 18. Lettura ad alta voce obbligatoria prima della consegna, blocco per blocco.
     La ricevuta Voice lo dichiara.
+19. Se un confronto apre un'obiezione che puo' ribaltare il messaggio, falla
+    emergere nel parlato e rispondi con il meccanismo reale prima della CTA.
+    Non trasformare un esempio in una promessa di risultato.
+20. Presumi il primo incontro col prodotto. Alla prima menzione di un controllo
+    spiega cosa puo' impostare la persona. Esempio: "prezzo minimo e
+    massimo", non "limiti" senza referente. Se vendi automazione, parla prima
+    del lavoro svolto dal prodotto, poi delle indicazioni generali e
+    dell'intervento solo quando serve. Vedi principio 28 in
+    `references/02-writing-principles.md`.
 
 Dettaglio completo dei non-negoziabili in `references/02-writing-principles.md` e
 in `references/10-parlato-ritmo-e-ponti.md` (continuita', ponti ammessi, ritmo,
@@ -100,7 +113,8 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
 5. Genera 3 hook diversi: `references/01-hook-system.md` (+ i 20 tipi in
    `references/hook-types-library.md` + lo swipe file in
    `references/hook-swipe-file.md`, EN da adattare o principi da riusare in
-   italiano, non da tradurre).
+   italiano, non da tradurre). L'idea e il percorso dei tre hook devono
+   differire, non soltanto il look.
 6. Scrivi il body a selling block: `references/02-writing-principles.md` +
    `references/10-parlato-ritmo-e-ponti.md` (giunture tra blocchi, ponti
    ammessi, ritmo).

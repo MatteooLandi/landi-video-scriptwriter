@@ -27,6 +27,12 @@ WHAT STAGE, poi scegli l'attacco copy e il visual.
 - **WHAT STAGE (awareness).** A che livello di consapevolezza parli (Unaware,
   Problem-Aware, Solution-Aware, Product-Aware, Most Aware). Vincola gli attacchi
   disponibili.
+- **Classifica il punto di partenza dello spettatore.** Il prodotto che appare
+  nel finale non rende Solution Aware l'hook. Chi usa un listino fisso e non
+  vede ancora il problema puo' essere Unaware; una domanda su chi aggiorna i
+  prezzi quando cambia la domanda puo' partire da Problem Aware. Usa Solution
+  Aware solo se l'apertura si rivolge a chi sa gia' che esistono modi per
+  automatizzare o ottimizzare i prezzi e li sta valutando.
 - **HOW-Copy (tecnica di retention).** L'attacco verbale: il tipo/archetipo che
   scegli sotto.
 - **HOW-Visual (scroll-stop).** Cio' che si vede nei primi istanti: deve fermare
@@ -60,6 +66,14 @@ sopra sono cio' che rende l'attenzione qualificata.
 ---
 
 ## 3. I 3 hook di default: diversi per davvero
+
+**Differenza tra hook.** `[dichiarato: Matteo, 2026-11-14]` Due hook devono cambiare l'idea d'ingresso,
+la tensione o il percorso narrativo, non soltanto l'inquadratura, la grafica o
+qualche parola. Possono condividere parti del body quando il raccordo regge;
+se la nuova idea richiede un'altra spiegazione, scrivi il taglio o il body
+necessario. Un semplice cambio di look e' una variante di montaggio dello
+stesso hook, non un nuovo hook. Il nome della riga `Module` segue
+`03-output-contract.md` (decisione del 2026-11-20).
 
 Genera sempre **3 hook diversi** che:
 

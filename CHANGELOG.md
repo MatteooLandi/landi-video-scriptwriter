@@ -18,6 +18,18 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Changed
+- docs(writing-principles): principio 28, l'obiezione decisiva va nello script e il
+  prodotto si spiega da zero (test del primo incontro, test del carico di lavoro),
+  con le righe collegate in `07-review-gates.md`, `SKILL.md` e `AGENTS.md`.
+  `[dichiarato: Matteo, 2026-11-14]`
+- docs(output-contract): procedura per compilare le schede Notion con il template
+  video e props comuni per prove visive e metafore. Le due regole sono
+  `[dichiarato: Matteo, 2026-11-14]`. Il naming `V1`/`V2` della stessa data non
+  entra: vale `HookN_etichetta` del 2026-11-20.
+- docs(hook-system): l'awareness si classifica dall'apertura e non dal prodotto che
+  compare nel finale; due hook cambiano l'idea d'ingresso e non solo il look.
+  Il paragrafo sull'awareness arriva senza marca di provenienza: da confermare con
+  Matteo.
 - feat(format-lint): `Hook1_proprietarioStanco` e' la forma preferibile del Module.
   `Hook 1` senza etichetta resta accettato e `format-lint.py` lo segnala con un
   avviso. `Hook 1 - proprietario stanco`, con etichetta e spazi, non e' piu'

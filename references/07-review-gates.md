@@ -83,6 +83,10 @@ Format → Hook → Voice → Grounding
   warning resta con una nota. Il linter segna anche "ecco", "senti", "cioè", che
   questo elenco non cita: allineamento `da definire con Matteo`
 - Aggancio Body 1 non verificabile senza indicazione taglio in "Note per Editor"
+- Awareness assegnata guardando il prodotto nel finale invece della convinzione
+  dello spettatore a cui si rivolge l'apertura. Il reviewer confronta tag e
+  battuta di ogni hook
+  (`01-hook-system.md` §1).
 
 **Ricevuta:** `## Hook Review: ships | bounced` con lista warning se ci sono.
 
@@ -146,6 +150,19 @@ passivo, lettura ad alta voce).
   script o due volte nella stessa battuta
 - Category entry point implicito quando regge il messaggio: un neofita deve
   capire occasione, categoria e azione senza avere il brief davanti
+- Un confronto centrale lascia aperta un'obiezione che puo' ribaltarne il
+  significato, per esempio un prezzo piu' alto che potrebbe lasciare la camera
+  vuota. Il reviewer chiede una domanda e una risposta nel parlato, non un
+  claim generico (`02-writing-principles.md` principio 28).
+- Un controllo del prodotto viene nominato senza spiegare cosa puo' scegliere
+  l'utente al primo incontro, per esempio "imposto i limiti" senza dire che
+  riguardano il prezzo minimo e massimo (`02-writing-principles.md` principio
+  28).
+- Il prodotto promette di togliere lavoro ripetitivo, ma il body mette in primo
+  piano impostazioni e controlli manuali e fa sembrare l'automazione un nuovo
+  compito quotidiano. Il reviewer verifica che il lavoro ricorrente resti al
+  prodotto e l'intervento della persona sia presentato come eccezione
+  (`02-writing-principles.md` principio 28).
 - Formula generica che sostituisce l'informazione concreta, per esempio "buon
   punto di partenza", "momento giusto", "informazioni utili" o "opzione piu'
   adatta"
