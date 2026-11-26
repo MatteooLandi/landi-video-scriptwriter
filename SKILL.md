@@ -1,7 +1,8 @@
 ---
 name: video-ads-script-writer
 description: >
-  Scrive script e brief per video ads (IT + EN US) da concept/angle assegnato,
+  Scrive script e brief per video ads (IT + EN US) da concept/angle assegnato
+  o scelto dalla mappa di ricerca del prodotto,
   con framework Matteo Landi: hook multi-layer, selling blocks, scrittura
   parlata anti-AI, output tabellare pronto per creator ed editor. Genera anche
   librerie B-roll standard quando richieste da build-broll-library. Attiva su
@@ -18,15 +19,17 @@ tabellari pronti per la produzione, non semplici bozze di testo.
 
 > **Regola sorgente (vincolante).** Questa skill usa i propri file di reference
 > e gli input dell'utente. Non inventa dati mancanti: se manca un'informazione
-> necessaria (concept, angle, buyer persona, format, dettagli prodotto), si
-> ferma e la chiede. Vedi "Se mancano informazioni".
+> necessaria (concept, angle, buyer persona, format, dettagli prodotto), la
+> cerca prima nei file del prodotto e nella mappa di ricerca; se resta assente,
+> si ferma e la chiede. Vedi "Se mancano informazioni".
 
 ---
 
 ## Modalita
 
-1. **Script video** (default): prende un concept + angle gia definiti e li
-   trasforma in 3 hook, un body completo e indicazioni produttive.
+1. **Script video** (default): prende un concept + angle gia definiti oppure
+   li seleziona dalla mappa quando la scelta e' delegata; li trasforma in 3
+   hook, un body completo e indicazioni produttive.
 2. **Libreria B-roll standard**: costruisce la footage library permanente del
    brand, indipendente da un concept, con almeno cinque scene per categoria
    narrativa. Si usa quando la invoca `build-broll-library`.
@@ -99,11 +102,21 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    skill.
 
 2. **Carica il contesto brand + info topic.** 
-   a. Chiedi sempre: "carica brand-context / positioning / verbatim / topic
-      specifics?" Se utente carica → usa quelli. Se dice no → ricerca web su
-      autorizzazione (vedi sotto).
+   a. Cerca prima brand-context, ricerca e input gia' forniti. Chiedi
+      positioning, verbatim o dettagli topic solo se indispensabili e assenti;
+      se l'utente non li ha, valuta la ricerca web secondo le autorizzazioni.
    b. Protocollo di lookup, schema `_manifest.md`, precedenza prodotto>brand:
       `references/00-brand-lookup.md`.
+      Leggi l'ultimo `_creative-translation.md` pertinente in
+      `outputs/research/*-full-*/` quando disponibile, insieme a
+      `angle-bank.md`. Usa la mappa per collegare angolo, momento di scelta,
+      hook candidati, snippet, fonti, strutture narrative osservate, stato dei
+      claim e test. Per le reference organiche decidi se adattare l'intera
+      struttura e lo stile, solo l'hook oppure un passaggio del body. Lo stesso
+      angolo può avere anche un'esecuzione più brandizzata. Se Matteo porta
+      una reference nuova, scomponila e collega l'elemento da riprendere
+      all'idea dell'ad. Non chiedere
+      input gia' presenti nei file.
    c. **Priorità verbatim:** il linguaggio reale dell'audience (frasi da review,
       comment, call, surveys) e' la fonte primaria per hook, pain, obiezioni,
       desideri, claim, vocabolario. Sempre cercare verbatim reale; flavor
@@ -124,10 +137,22 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
       gia' un villain.md aggiornato (`/research-villain`), usa quello prima di
       ricercare da zero.
 
-3. **Verifica concept + angle.** Questa skill parte da un concept e un angle
-   gia' assegnati. Se non sono in input, chiedili. Se l'utente chiede supporto,
-   guidalo nella scelta di angle, buyer persona e format (vedi
-   `references/05-format-selector.md`), poi procedi.
+3. **Seleziona concept + angle.** Se sono assegnati, verifica la coerenza con
+   mappa e guardrail. Se mancano, usa la mappa di ricerca o l'angle bank per
+   proporre una shortlist motivata per momento, awareness, segnale e prova.
+   La presenza di un angolo nella ricerca lo rende una proposta, non una
+   decisione strategica già presa da Matteo.
+   Se l'utente ha delegato la scelta, scegli l'angolo piu' adatto al brief e
+   procedi; se la scelta cambia la strategia richiesta, presentala per
+   approvazione. Chiedi solo il dato indispensabile che non esiste nei file.
+   Per un angolo basato sul problema scegli un pain e il meccanismo che
+   spiega meglio quel pain, tra i candidati della ricerca. Usa una causa e
+   uno o due passaggi pertinenti, poi indica come il prodotto interviene.
+   Se la ricerca non sostiene questa spiegazione, scegli un altro angolo;
+   nessuna ad deve essere forzata nella struttura della root cause.
+   Quando Matteo segnala che un messaggio o script ha funzionato, registra
+   creatività e contesto nell'account, collega l'angolo e prova lo stesso
+   concetto con altro format, apertura, parole o persona.
 
 4. **Scegli il format e chi parla.** Seleziona tra i 16 format in
    `references/05-format-selector.md` in base a obiettivo, awareness e
@@ -144,7 +169,11 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    tipi/archetipi/open-loop, testo on-screen obbligatorio per ogni hook, segnali
    Target+Problema+Categoria, regole "non sembrare una pubblicita' nei primi 3s",
   logica di ricombinazione hook>body per creare varianti. Distingui l'idea dei tre
-  hook, non soltanto il look.
+  hook, non soltanto il look. Usa gli hook e gli snippet della mappa come
+  materiale di partenza: sviluppa tre aperture video con idee o percorsi
+  diversi, testo a schermo distinto dal parlato e gesto visivo producibile.
+  Non copiare meccanicamente una headline statica nel parlato; conserva ID e
+  stato del claim nelle note strategiche e verifica la prova prima di usarlo.
 
 6. **Scrivi il body.** Usa i selling blocks e i principi di scrittura parlata di
    `references/02-writing-principles.md`, piu' i vincoli di continuita' e ritmo

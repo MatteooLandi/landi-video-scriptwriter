@@ -115,6 +115,11 @@ usa quello per il positioning; usa `positioning.md` brand per cio' che manca.
 - **brand-visual-dna.md:** guida le indicazioni visive e (se generi B-roll AI) lo
   stile.
 - **angle-bank.md:** angoli gia' validati da cui partire.
+- **Ultimo `_creative-translation.md` pertinente in `outputs/research/`:**
+  mappa estesa di angoli, hook e snippet candidati, con fonti, limiti e prove.
+  E' l'handoff creativo della ricerca datata; l'angle bank dice quali angoli
+  sono stati approvati o testati. Se divergono, segnala la differenza. Adatta
+  le aperture al linguaggio video senza cambiare il senso dei claim.
 - **prodotto-spiegato-semplice.md:** snapshot creator-ready generato solo dopo
   che ricerca e brand context sono completi. Se presente, usalo come indice
   rapido dei fatti prodotto; i file sorgente restano canonici in caso di
