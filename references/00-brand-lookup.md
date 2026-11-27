@@ -115,6 +115,9 @@ usa quello per il positioning; usa `positioning.md` brand per cio' che manca.
 - **brand-visual-dna.md:** guida le indicazioni visive e (se generi B-roll AI) lo
   stile.
 - **angle-bank.md:** angoli gia' validati da cui partire.
+- **ads-performance.md:** creatività e risultati comunicati da Matteo, con
+  contesto, ID dell'angolo e file originali in `sources/ads-performance/`.
+  Leggilo prima di scegliere come riusare un messaggio che ha funzionato.
 - **Ultimo `_creative-translation.md` pertinente in `outputs/research/`:**
   mappa estesa di angoli, hook e snippet candidati, con fonti, limiti e prove.
   E' l'handoff creativo della ricerca datata; l'angle bank dice quali angoli
@@ -160,8 +163,17 @@ Schema:
 - [data] {modifica applicata e a quale file di contesto}
 ```
 
-Quando la skill riceve feedback su performance di uno script, propone
-l'aggiornamento qui (vedi `UPDATE-MAP.md`, miglioramento continuo).
+Quando Matteo comunica il risultato di uno script, salva in
+`sources/ads-performance/` la creatività e gli eventuali dati ricevuti,
+se disponibili; altrimenti collega il brief o lo script già salvato.
+Aggiungi una riga a `brand-context/ads-performance.md`. Riporta le sue parole anche se non ha
+fornito KPI; non inventare numeri o attribuire il risultato al solo hook.
+Collega l'ID dell'angolo se noto, insieme a hook, visual, format e struttura.
+Nel prossimo ciclo proponi di mantenere il concetto e variare un elemento
+tra apertura, parole, visual, format o persona. Aggiorna l'angle bank con il
+risultato contestualizzato; porta in `learnings.md` i pattern che meritano
+di guidare piu' ads. `[dichiarato: Matteo, 2026-11-26, feedback sugli script
+performanti e sul loro riuso; inferito: stesso registro usato dalle statiche]`.
 
 ---
 

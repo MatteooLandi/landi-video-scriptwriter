@@ -151,8 +151,11 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    Se la ricerca non sostiene questa spiegazione, scegli un altro angolo;
    nessuna ad deve essere forzata nella struttura della root cause.
    Quando Matteo segnala che un messaggio o script ha funzionato, registra
-   creatività e contesto nell'account, collega l'angolo e prova lo stesso
-   concetto con altro format, apertura, parole o persona.
+   creatività e contesto in `sources/ads-performance/` e
+   `brand-context/ads-performance.md`, collega l'angolo e prova lo stesso
+   concetto con altro format, apertura, parole o persona. Usa il flusso di
+   `references/00-brand-lookup.md`; aggiorna angle bank e learnings secondo
+   il tipo di evidenza ricevuta.
 
 4. **Scegli il format e chi parla.** Seleziona tra i 16 format in
    `references/05-format-selector.md` in base a obiettivo, awareness e
@@ -190,12 +193,17 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    `📽️ 2601_01_specifica`: aspetta che la pagina contenga la testata e i
    database incorporati, poi popola i campi e le righe nei database esistenti.
    Se il template è già presente, riusalo senza applicarlo una seconda volta.
+   Se la ricerca ha fornito l'angolo o un hook, conserva la nota interna di
+   provenienza prevista dal contratto: ID e fonte devono restare leggibili
+   dopo le correzioni del copy, anche nella scheda Notion.
    La procedura completa è nel contratto di output. B-roll: se richiesto, come
    indicazioni semplici per il creator oppure come prompt AI, vedi
    `references/06-broll-generation.md`.
 
 8. **QA prima di consegnare (catena 4 gate).** Vedi
    `references/07-review-gates.md`. In ordine:
+   Se hai usato `_creative-translation.md`, verifica prima che ogni ID della
+   nota interna esista nella mappa e che la fonte sostenga il passaggio usato.
    0. **Leggi ogni blocco ad alta voce**, una volta sola, senza fermarti
       (`references/10-parlato-ritmo-e-ponti.md` R10). Se ti blocchi su una
       parola, se devi riprendere fiato a meta' frase, se non ti viene naturale

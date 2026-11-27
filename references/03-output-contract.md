@@ -55,6 +55,18 @@ Them e il risultato e' il modello.
 | Landing page | Il link. |
 | Varianti da creare | Cosa si monta dallo stesso materiale. Esempio: `3 hook con lo stesso body, piu' una versione corta che parte direttamente dal Body 2`. |
 
+Quando il brief usa `_creative-translation.md`, aggiungi dopo la testata una
+nota corta `Traccia creativa (uso interno)` nella pagina e nel file del brief.
+Scrivi l'ID dell'angolo, la tesi, gli ID F/N/H/S realmente usati, il link alla
+fonte puntuale e la prova o il limite del claim. Per i tre hook indica quale H
+e quale F hanno ispirato ciascuna apertura. Se Matteo cambia hook o body prima
+di inviarlo al creator, aggiorna la nota sui passaggi cambiati. Una reference
+nuova fornita da Matteo conserva il suo link anche senza ID della ricerca.
+La nota resta fuori dalle tabelle operative del creator e dell'editor.
+`[dichiarato: Matteo, 2026-11-27, richiesta di riusare fonti e hook della
+ricerca nella scrittura; inferito: nota interna per mantenere la provenienza
+nel brief]`.
+
 Sotto la testata, in questo ordine:
 
 - **Personaggi.** Ogni personaggio dice cosa rappresenta (`Sergio, rappresenta un
