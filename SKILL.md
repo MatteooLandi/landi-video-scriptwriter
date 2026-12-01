@@ -109,7 +109,13 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
       `references/00-brand-lookup.md`.
       Leggi l'ultimo `_creative-translation.md` pertinente in
       `outputs/research/*-full-*/` quando disponibile, insieme a
-      `angle-bank.md`. Usa la mappa per collegare angolo, momento di scelta,
+      `angle-bank.md`, e `_voice-of-customer-analysis.md` della stessa ricerca
+      ("Frasi utili per la scrittura", "Recensioni da studiare", "Domande,
+      obiezioni e alternative"): le parole originali delle persone, gia' scelte
+      fra tutte le fonti. Non aprire i report per fonte uno per uno
+      `[dichiarato: Matteo, 2026-12-02]`. Quando usi una frase, cita il suo ID
+      `frase-` o `fonte-` e il link nella nota interna dell'hook.
+      Usa la mappa per collegare angolo, momento di scelta,
       hook candidati, snippet, fonti, strutture narrative osservate, stato dei
       claim e test. Per le reference organiche decidi se adattare l'intera
       struttura e lo stile, solo l'hook oppure un passaggio del body. Lo stesso
