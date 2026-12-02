@@ -420,7 +420,10 @@ qui, non duplicare).
 
 **Ponte mancante tra blocchi (warning di documento, non di riga):**
 - nessun blocco `Body 2`, `Body 3`, ... apre con un connettivo di collegamento
-  (lista bianca, oppure `E`, `Ma`, `Perché`, `Quindi`, `Poi`, `Allora`)
+  (lista bianca, oppure `E`, `Ma`, `Perché`, `Quindi`, `Poi`, `Allora`, `Invece`,
+  `Adesso`, `Ora`; gli ultimi tre sono `[dichiarato: Matteo, 2026-12-02]`, che li ha
+  confermati ("ci sta"): i suoi brief 2025 aprono i moduli cosi, e `Inoltre` resta fuori
+  perche' e' un connettore scritto, AP-10)
 - un solo warning per brief, serve a mandare il reviewer a leggere le giunture
   (`AP-22`)
 - nei dialoghi (la maggior parte dei blocchi apre con l'etichetta di chi parla,

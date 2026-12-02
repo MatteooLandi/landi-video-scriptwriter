@@ -3,8 +3,10 @@
 Formato standard dell'output. Riferimento canonico: la struttura Notion a 3
 tabelle. Le colonne sono in italiano.
 
-Default consegnato: **3 hook + 1 body completo**. La tabella B-roll si popola
-**solo su richiesta**.
+Default consegnato: **3 hook + 2 hook corti + 1 body completo**, dove i corti sono
+le righe `Hook4_solutionAware_short` e `Hook5_problemAware_short` (regola in
+`01-hook-system.md`, sezione 5, `[dichiarato: Matteo, 2026-12-02]`). La tabella
+B-roll si popola **solo su richiesta**.
 
 ---
 
@@ -79,6 +81,19 @@ Sotto la testata, in questo ordine:
   piano B dentro: `Meglio 2 persone, ma se servisse una sola persona puo'
   interpretare entrambi.`
 
+**Righe per il creator, accanto a `Indicazioni di massima registrazione raw`.**
+`[dichiarato: Matteo, 2026-12-02]`: "ok" alle quattro righe e "scrivere come un
+umano, e pensare che a leggere sara' un umano quindi non devono mai esserci
+sbrodolate lunghe di testo". Ogni riga e' una frase corta, scritta come la direbbe
+una persona. Base delle righe: la testata di due brief 2025 `[inferito]`.
+
+- `Cosa registrare e come`: Step 1, il parlato con luce e audio puliti e il
+  prodotto in mano. Step 2, le scene mute di `Cosa far vedere`, col nome del modulo.
+- `Luoghi`: dove girare, per esempio casa, bar, auto.
+- `Per gli hook`: registra solo fino ad Hook 3, il resto lo monta l'editor.
+  Solo se ci sono righe `(per editor)`.
+- `Se una scena non si puo' girare`: trova una soluzione con lo stesso concetto.
+
 La regola visiva che vale per tutto il video sta una volta sola, in `Note di
 editing`. Le righe delle tabelle la richiamano solo dove cambia.
 
@@ -116,6 +131,9 @@ diventano la formattazione standard, da confermare con lui.
   `[dichiarato: Matteo, 2026-11-20]`
 - `Hook 4 (per editor)` senza etichetta resta accettato ma non e' preferibile.
   `[inferito: stessa regola dell'hook base senza etichetta]`
+- `[dichiarato: Matteo, 2026-12-02]` I due hook corti della batteria 3 + 2 si
+  scrivono come righe `_short` con parlato proprio (non solo ricombinazione):
+  `Hook4_solutionAware_short`, `Hook5_problemAware_short`.
 - `[dichiarato: Matteo, 2026-11-20]` La versione corta di un hook usa lo stesso
   nome con `_short` in fondo (`Hook1_problemAware_short`), sempre come ultima
   aggiunta al nome. Una versione corta solo per l'editor si scrive
@@ -492,6 +510,25 @@ serve, questo file e' il punto unico dove aggiornarli.
 - `Verbalized Desire` - lo spettatore verbalizza il desiderio
 - `CTA` / `Low-Friction CTA` - azione chiara, attrito ridotto, curiosity
   continuation quando adatta
+
+**Tag dei Notion di Matteo che mancavano qui**
+`[verificato: i nomi dallo schema dei Notion dei brief 2025, 2026-12-02; le
+definizioni sono proposta di Claude, da correggere]`
+- `Educate` - insegna un fatto o un concetto prima di vendere
+- `Explanation` - spiega come funziona, in passi
+- `Desired Outcome` - descrive la vita dopo il prodotto
+- `Social proof` - numeri e persone che hanno gia' scelto
+- `Authority` - fonte esperta o riconosciuta
+- `Testimonial` - la voce di chi ha usato il prodotto
+- `Humor` - una battuta o una situazione comica regge il blocco
+- `intrigue` - apre un'attesa che si chiude piu' avanti
+- `Small Blemish` - ammette un piccolo difetto per essere credibile
+- `Reduce perceived Cost` - rende il prezzo piccolo (costo al giorno, confronto)
+- `Urgency` e `Scarcity` - tempo limitato, quantita' limitata
+- `Offer` - l'offerta concreta
+- `Guarantee` - rimborso, prova o garanzia
+- Nei Notion `Agitate` e' il nome di `Agitation`, e `Product/Solution` e'
+  `Solution` nei brief piu' vecchi. Nella tabella si scrive il nome Notion.
 
 > Nota sui due sistemi di naming. La guida descrive 10 selling block concettuali
 > (Human Entry, Relatable Struggle, Agitation Without Selling, Bridge/Discovery,

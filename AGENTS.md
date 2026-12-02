@@ -110,7 +110,8 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
    awareness + producibilita'). Definisci voce e persona coerenti con format e
    interprete: la prima persona non e' il default. Dettaglio in
    `references/formats-guide.md` e `references/02-writing-principles.md` §1.1.
-5. Genera 3 hook diversi: `references/01-hook-system.md` (+ i 20 tipi in
+5. Genera 3 hook diversi e 2 hook corti (`_short`, problem o solution aware,
+   orientati a prodotto e conversione): `references/01-hook-system.md` (+ i 20 tipi in
    `references/hook-types-library.md` + lo swipe file in
    `references/hook-swipe-file.md`, EN da adattare o principi da riusare in
    italiano, non da tradurre). L'idea e il percorso dei tre hook devono
@@ -139,7 +140,7 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
 
 ## Output di default
 
-3 hook diversi + 1 body completo, nel formato di
+3 hook diversi + 2 hook corti + 1 body completo, nel formato di
 `references/03-output-contract.md`. La tabella B-roll si popola solo su richiesta.
 
 Eccezione: la modalita `libreria B-roll standard` genera almeno cinque scene per

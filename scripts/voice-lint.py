@@ -215,7 +215,8 @@ BRIDGE_EXEMPT = {"signposted transition", "rhetorical self-question"}
 # documento, non di riga).
 OPENING_CONNECTIVE = re.compile(
     r"^(?:e\b|ma\b|perche'|quindi\b|poi\b|allora\b|senti\b|guarda\b|"
-    r"cioe'|ed\b|pensa\b|ti\s+spiego|ti\s+faccio|il\s+punto\s+e')", re.I)
+    r"cioe'|ed\b|pensa\b|ti\s+spiego|ti\s+faccio|il\s+punto\s+e'|"
+    r"invece\b|adesso\b|ora\b)", re.I)
 
 # Etichetta di chi parla a inizio cella (dialogo a due voci): "A:", "**B:**".
 SPEAKER_LABEL = re.compile(r"^\W*[A-Z]\s*:")

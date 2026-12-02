@@ -29,15 +29,16 @@ tabellari pronti per la produzione, non semplici bozze di testo.
 
 1. **Script video** (default): prende un concept + angle gia definiti oppure
    li seleziona dalla mappa quando la scelta e' delegata; li trasforma in 3
-   hook, un body completo e indicazioni produttive.
+   hook piu' 2 hook corti, un body completo e indicazioni produttive.
 2. **Libreria B-roll standard**: costruisce la footage library permanente del
    brand, indipendente da un concept, con almeno cinque scene per categoria
    narrativa. Si usa quando la invoca `build-broll-library`.
 
 ## Output di default
 
-Salvo diversa richiesta: **3 varianti di Hook diverse + 1 Body completo**,
-pronto all'uso, nel formato di `references/03-output-contract.md`. La tabella
+Salvo diversa richiesta: **3 varianti di Hook diverse + 2 hook corti (`_short`)
++ 1 Body completo**, pronto all'uso, nel formato di
+`references/03-output-contract.md`. La tabella
 B-roll si popola **solo se richiesta**.
 
 Eccezione: in modalita `libreria B-roll standard`, applica esclusivamente
@@ -173,7 +174,8 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    `references/formats/<nome-format>.md` — carica SOLO il file del format scelto,
    non tutti.
 
-5. **Genera i 3 hook.** Applica il sistema completo in
+5. **Genera i 3 hook e i 2 hook corti** (`_short`, problem o solution aware,
+   orientati a prodotto e conversione). Applica il sistema completo in
    `references/01-hook-system.md`: layer WHO + WHAT STAGE + HOW-Copy + HOW-Visual,
    tipi/archetipi/open-loop, testo on-screen obbligatorio per ogni hook, segnali
    Target+Problema+Categoria, regole "non sembrare una pubblicita' nei primi 3s",

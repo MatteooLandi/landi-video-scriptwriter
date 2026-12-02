@@ -116,7 +116,7 @@ dentro `landi-brain/brands/<nome>/brand-context/` (gitignored).
 Ogni output passa per **4 gate** (dettaglio in `references/07-review-gates.md`):
 
 1. **Format** — `scripts/format-lint.py`: contratto tabellare Notion.
-2. **Hook** — `scripts/hook-lint.py`: 3 hook, on-screen text, no brand-3s,
+2. **Hook** — `scripts/hook-lint.py`: 3 hook + 2 corti, on-screen text, no brand-3s,
    diversita'.
 3. **Voice** — `scripts/voice-lint.py` + `voice-reviewer-landi` (sub-agent):
    AI-writing tells, scoring E-R-C.

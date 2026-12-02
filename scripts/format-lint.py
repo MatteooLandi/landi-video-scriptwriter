@@ -38,6 +38,15 @@ VALID_SELLING_BLOCKS = {
     "increase perceived value",
     "verbalized desire",
     "cta", "low-friction cta",
+    # Tag dei Notion di Matteo (03-output-contract.md, gruppo "Tag dei Notion
+    # di Matteo che mancavano qui"). "agitate" e "product/solution" sono i nomi
+    # Notion di "agitation" e "solution".
+    "educate", "explanation", "desired outcome", "social proof", "authority",
+    "testimonial", "humor", "intrigue", "small blemish",
+    "reduce perceived cost", "urgency", "scarcity", "offer", "guarantee",
+    "agitate", "product",
+    # "Bridge / Discovery" viene spezzato sullo slash prima del controllo.
+    "bridge", "discovery",
 }
 
 # Placeholder pattern (template non compilato).

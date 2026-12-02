@@ -14,6 +14,7 @@ Check duri (finding):
   `HookN_etichetta_short`)
 
 Check soft (warning):
+- Meno di 2 hook corti `_short` (batteria 3 + 2)
 - Diversità hook (Jaccard > 0.6 su parole ≥ 4 lettere)
 - Segnali audience assenti (euristica)
 - Prime 3 parole da throat-clearing (solo hook da narratore ed educational;
@@ -187,6 +188,17 @@ def main(argv):
             start,
             f"hook base = {len(hook_base)}, atteso 3 (default). "
             f"Se voluto diverso, specificare nella richiesta"
+        ))
+
+    # Batteria 3 + 2: due hook corti `_short` con parlato proprio.
+    # [dichiarato: Matteo, 2026-12-02] solo warning, non blocca.
+    short_rows = [e for e in hook_extra
+                  if re.search(r"_short$", e[1].strip(), re.I)]
+    if len(short_rows) < 2:
+        warnings.append((
+            start,
+            f"hook corti `_short` = {len(short_rows)}, attesi 2 "
+            f"(batteria 3 + 2, 01-hook-system.md sez. 5)"
         ))
 
     # Check ogni hook base

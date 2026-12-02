@@ -30,6 +30,51 @@ Regola dei numeri:
   compare nel finale; due hook cambiano l'idea d'ingresso e non solo il look.
   Il paragrafo sull'awareness arriva senza marca di provenienza: da confermare con
   Matteo.
+- feat(hook-system): la consegna ha 3 hook base + 2 hook corti. Prima erano 3 hook
+  (piu' righe di ricombinazione per l'editor, senza parlato nuovo). Adesso, in
+  piu', ci sono `Hook4_solutionAware_short` e `Hook5_problemAware_short`: due hook
+  con parlato e testo on-screen propri, per versioni brevi dell'ad e orientati a
+  prodotto e conversione. `hook-lint.py` avvisa (warning, non blocca) se i `_short`
+  sono meno di 2. `[dichiarato: Matteo, 2026-12-02]`: "proponi ogni volta almeno 3
+  hook come fai già e altri 2 più per versioni brevi/più orientate a prodotto e
+  conversione". Nomi `Hook4_solutionAware_short` e `Hook5_problemAware_short`
+  `[dichiarato: Matteo, 2026-12-02: "va bene"]`; l'avviso del lint `[proposta di
+  Claude]`.
+- docs(hook-system): eccezione in sez. 5 "la categoria in mano, nella situazione
+  d'uso". Prima il divieto dei primi 3 secondi bloccava ogni hook che mostra il
+  prodotto. Adesso gli hook corti problem o solution aware possono mostrare la
+  categoria in mano e dire per cosa la usi ("questa la uso per [azione] quando sono
+  in giro"). Gli hook unaware e le ad lunghe restano sotto il divieto. Restano
+  vietati brand, nomi di prodotto del `_manifest.md`, prezzo, offerta e
+  caratteristiche, salvo specifiche richieste di Matteo. `[dichiarato: Matteo,
+  2026-12-02]` sia per il perimetro ("in contesti in cui facciamo hook problem
+  aware o solution aware e facciamo un'ad piu' corta che parla prima del
+  prodotto") sia per i divieti ("esatto, ovviamente salvo specifiche richieste da
+  parte mia").
+- docs(hook-system): le varianti video si differenziano nel visual con lo stesso
+  footage di riferimento, senza chiedere clip in piu' al creator (inquadratura,
+  punto di partenza, ordine, testo a schermo, B-roll). `[dichiarato: Matteo,
+  2026-12-02]`; gli esempi sono `[proposta di Claude]`.
+- docs(output-contract): quattro righe per il creator accanto alle indicazioni di
+  registrazione raw: `Cosa registrare e come` (Step 1 parlato con luce e audio
+  puliti e prodotto in mano, Step 2 scene mute col nome del modulo), `Luoghi`,
+  `Per gli hook` (fino a quale hook registrare) e `Se una scena non si puo'
+  girare`. Righe corte, scritte da persona, mai blocchi lunghi. `[dichiarato:
+  Matteo, 2026-12-02]` ("ok" e la regola sul testo); base delle righe `[inferito]`,
+  la testata dei brief 2025.
+- docs(output-contract): 14 tag Selling Block dei Notion di Matteo aggiunti alla
+  libreria (Educate, Explanation, Desired Outcome, Social proof, Authority,
+  Testimonial, Humor, intrigue, Small Blemish, Reduce perceived Cost, Urgency,
+  Scarcity, Offer, Guarantee) e nota sugli alias `Agitate` e `Product/Solution`.
+  I nomi sono `[verificato]` sullo schema Notion, le definizioni sono
+  `[proposta di Claude, 2026-12-02]`, accettate da Matteo (`[dichiarato:
+  2026-12-02]`, "ok"). `format-lint.py` li accetta; corretto anche
+  il falso avviso su `Bridge / Discovery`, che il lint spezzava sullo slash.
+- feat(voice-lint): il controllo di documento "ponte mancante" riconosce anche
+  `Invece`, `Adesso` e `Ora` come apertura che collega i blocchi (prima solo E, Ma,
+  Perche', Quindi, Poi, Allora e i ponti della lista bianca). `Inoltre` resta fuori
+  (AP-10). Fixture invariate, eval 21/21. `[dichiarato: Matteo, 2026-12-02]`
+  ("ci sta"), base: i moduli dei brief 2025 di Matteo aprono spesso cosi.
 - feat(format-lint): `Hook1_proprietarioStanco` e' la forma preferibile del Module.
   `Hook 1` senza etichetta resta accettato e `format-lint.py` lo segnala con un
   avviso. `Hook 1 - proprietario stanco`, con etichetta e spazi, non e' piu'

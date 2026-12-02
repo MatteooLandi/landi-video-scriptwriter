@@ -87,6 +87,17 @@ visivamente diverse, considerabili anche creative diverse dalla piattaforma,
 preservando efficienza e costi di produzione con i creator. Logica operativa
 nella sezione 8 (Ricombinazione).
 
+**Le varianti si distinguono nel visual usando lo stesso footage.** `[dichiarato: Matteo, 2026-12-02]`: "le
+varianti video devono cercare di essere visualmente diverse seppur con lo stesso
+footage di riferimento, non facendo piu' clip". Le varianti, hook base e corti,
+si differenziano con lo stesso materiale girato: inquadratura e zoom, punto da cui
+parte il clip, ordine delle scene, testo a schermo, uso del B-roll. Non si chiedono
+clip in piu' al creator per rendere diverse le varianti. Esempi `[proposta di
+Claude]`: stesso clip del prodotto in mano, un hook parte dal primo piano del
+gesto, un altro dal totale con il luogo. La regola si aggiunge a quella del
+2026-11-14 qui sopra e non la sostituisce `[inferito]`: tra due hook cambia
+l'idea d'ingresso, e il visual si distingue senza girare altro.
+
 ---
 
 ## 4. Il testo on-screen dell'hook (obbligatorio)
@@ -182,6 +193,35 @@ dedicato in cui il personaggio si aggancia esplicitamente al suo nome reale
 due reveal (nome reale dell'ingrediente/meccanismo + nome del prodotto) cadono
 nella stessa battuta, nessuno dei due atterra bene: lo spettatore deve prima
 collegare il personaggio al concetto reale, solo dopo il concetto al brand.
+
+**Eccezione: la categoria in mano, nella situazione d'uso.** `[dichiarato:
+Matteo, 2026-12-02]`: "in contesti in cui facciamo hook problem aware o solution
+aware e facciamo un'ad piu' corta che parla prima del prodotto". Vale solo in
+quel caso, cioe' per i due hook corti della batteria 3 + 2 (sotto) o per un'ad
+corta richiesta come tale, mai per un hook unaware o da ad lunga.
+In quel caso l'hook mostra la categoria in mano e dice per cosa si usa e in quale
+situazione ("Questa la uso per [azione] quando [situazione]"). Restano vietati,
+come prima, nome del brand, nomi di prodotto del `_manifest.md` (il controllo di
+`hook-lint.py`), prezzo, offerta e sconto, elenco di caratteristiche
+`[dichiarato: Matteo, 2026-12-02: "esatto, ovviamente salvo specifiche richieste
+da parte mia"]`. Se Matteo chiede altro per un brief, vale la sua richiesta. Dire la categoria ("lo spremiagrumi", "la borraccia") con il
+prodotto in mano non viola il divieto. L'hook che apre con l'apertura della
+scatola o con le caratteristiche resta da rifare `[inferito: nei test di un altro
+cliente un hook sul prodotto, con apertura della scatola, ha reso meno di uno sul
+problema o sul risultato]`.
+
+**Batteria di hook: 3 + 2.** `[dichiarato: Matteo, 2026-12-02]`: "proponi ogni
+volta almeno 3 hook come fai già e altri 2 più per versioni brevi/più orientate
+a prodotto e conversione". Ogni consegna ha almeno 3 hook base (sez. 3, come
+prima) e altri 2 hook corti, per le versioni brevi dell'ad, orientati a prodotto
+e conversione. I due hook corti si scrivono con la forma `Hook4_solutionAware_short`
+e `Hook5_problemAware_short` (livello problem aware o solution aware, mai
+unaware). Nomi `[dichiarato: Matteo, 2026-12-02: "va bene"]`.
+Ognuno ha il suo parlato e il suo testo on-screen (sez. 4). La nota dice da quale blocco del body parte l'ad corta, per esempio `Parte da Body 2`. A differenza della versione corta dei format a piu' speaker (sez. 8b),
+qui il parlato dell'hook si scrive. I tre hook base fermano lo scroll e legano al
+body intero; i due corti vanno diretti a prodotto e acquisto.
+`[inferito, 2026-12-02]`, base: su due account l'hook con piu' hook rate ha avuto
+CPA piu' alta, e l'hook col prodotto in mano e' stato tra i piu' economici.
 
 Sul lato visual, per fermare lo scroll funzionano clip iniziali strane o uniche:
 versamenti lunghi, prodotto in eccesso che esce, macro close-up, reazioni
@@ -413,7 +453,9 @@ Un loop rotto e' peggio di nessun loop: sembra manipolatorio.
 - Il visual e' in movimento o ha un'espressione facciale forte?
 - Le prime parole identificano il target O creano curiosita'?
 - C'e' un gap informativo che richiede risoluzione?
-- Il prodotto NON appare nei primi 3 secondi (o l'hook e' organico)?
+- Il prodotto NON appare nei primi 3 secondi (o l'hook e' organico)? La
+  categoria in mano nella situazione d'uso e' ammessa solo negli hook corti
+  problem o solution aware (sez. 5).
 - L'hook e' specifico, non generico?
 - Ha almeno un segnale tra Target, Problema, Categoria (meglio combinati)?
 - Ha il suo testo on-screen, diverso dal parlato?
