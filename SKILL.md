@@ -110,7 +110,7 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
       Leggi l'ultimo `_creative-translation.md` pertinente in
       `outputs/research/*-full-*/` quando disponibile, insieme a
       `angle-bank.md`, e `_voice-of-customer-analysis.md` della stessa ricerca
-      ("Frasi utili per la scrittura", "Recensioni da studiare", "Domande,
+      ("Frasi utili per la scrittura", "Tutti i verbatim qualitativi", "Recensioni da studiare", "Domande,
       obiezioni e alternative"): le parole originali delle persone, gia' scelte
       fra tutte le fonti. Non aprire i report per fonte uno per uno
       `[dichiarato: Matteo, 2026-12-02]`. Quando usi una frase, cita il suo ID

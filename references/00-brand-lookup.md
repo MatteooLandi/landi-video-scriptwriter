@@ -125,8 +125,9 @@ usa quello per il positioning; usa `positioning.md` brand per cio' che manca.
   le aperture al linguaggio video senza cambiare il senso dei claim.
 - **Ultimo `_voice-of-customer-analysis.md` pertinente in `outputs/research/`:**
   temi e frasi originali delle persone, gia' scelti fra recensioni, forum,
-  Reddit e commenti. Leggi "Frasi utili per la scrittura" prima di scrivere
-  hook e body; i report per fonte restano il dettaglio da aprire solo se una
+  Reddit e commenti. Leggi "Frasi utili per la scrittura" e "Tutti i verbatim
+  qualitativi" (il vocabolario completo del target) prima di scrivere hook e
+  body; i report per fonte restano il dettaglio da aprire solo se una
   frase va verificata `[dichiarato: Matteo, 2026-12-02]`.
 - **prodotto-spiegato-semplice.md:** snapshot creator-ready generato solo dopo
   che ricerca e brand context sono completi. Se presente, usalo come indice
