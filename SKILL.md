@@ -174,6 +174,10 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    `references/formats/<nome-format>.md` — carica SOLO il file del format scelto,
    non tutti.
 
+**Prima di scrivere hook e body** apri `references/swipe-video/README.md` e
+leggi le 2 o 3 schede più vicine per pubblico, momento di vita, consapevolezza e
+formato: da lì si prende la mossa, le frasi si scrivono da zero.
+
 5. **Genera i 3 hook e i 2 hook corti** (`_short`, problem o solution aware,
    orientati a prodotto e conversione). Applica il sistema completo in
    `references/01-hook-system.md`: layer WHO + WHAT STAGE + HOW-Copy + HOW-Visual,
@@ -217,6 +221,8 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
       parola, se devi riprendere fiato a meta' frase, se non ti viene naturale
       dirlo, riscrivi prima di far girare i linter. L'esito va nella ricevuta
       Voice come riga `Lettura ad alta voce: eseguita su N blocchi, M riscritti`.
+      Per l'italiano, nella stessa lettura applica
+      `references/11-italiano-parlato.md`: il linter vede poco di quelle forme.
    a. `python3 scripts/format-lint.py <draft>` — contratto tabelle. Bounce
       qui ferma la catena.
    b. `python3 scripts/hook-lint.py <draft> .` — regole hook (3 hook,
@@ -376,6 +382,9 @@ sociale, CTA, Sintassi italiana, Generale).
 | `references/10-parlato-ritmo-e-ponti.md` | Continuita' del discorso: fasi narrative e giunture, lista bianca dei ponti, divieto aforismi, alternanza delle lunghezze, struttura del blocco, passivo e nominale, test di lettura ad alta voce |
 | `references/formats-guide.md` | Strategia, stile, sintassi italiana, selling blocks avanzati, framework operativo, checklist. **Non contiene piu' i format** (spostati in `formats/`). |
 | `references/formats/*.md` | Un file per format (16 file): Cos'e', Perche' funziona, Come funziona, Struttura, Esempio, Do's & Don'ts. Carica SOLO il file del format scelto. |
+| `references/11-italiano-parlato.md` | Italiano che nessuno direbbe a voce: calchi, burocratese, brochure, grammatica da traduzione. Per output in italiano, in revisione |
+| `references/swipe-video/README.md` | Annunci video che hanno funzionato, come scheletro: indice, regole d'uso e livelli di prova |
+| `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |
 | `references/hook-types-library.md` | Libreria dei 20 tipi di hook (preset di apertura) |
 | `references/hook-swipe-file.md` | Swipe file hook in inglese (dialogo per format + ~450 formule per categoria/nicchia) + principi psicologici estratti per scrivere hook italiani nativi (non tradotti alla lettera) |
 

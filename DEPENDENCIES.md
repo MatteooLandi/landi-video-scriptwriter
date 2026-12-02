@@ -17,6 +17,9 @@ Quando modifichi un reference file, questi file dipendenti devono essere aggiorn
 | `references/06-broll-generation.md` | SKILL.md (step 7), PORTABLE-BUNDLE.md, PORTABLE-master-prompt.md, UPDATE-MAP.md | Indicazioni B-roll, prompt AI |
 | `references/07-review-gates.md` | SKILL.md (step 8), PORTABLE-BUNDLE.md, PORTABLE-master-prompt.md, UPDATE-MAP.md, scripts/format-lint.py, scripts/hook-lint.py, scripts/voice-lint.py, scripts/grounding-check.py, .claude/agents/voice-reviewer-landi.md, .claude/agents/grounding-reviewer-landi.md, .claude/hooks/gate-check.py | Gate regole, soglie, pattern voice-lint, fact-vs-flavor |
 | `references/09-standard-broll-library.md` | SKILL.md (modalita library), AGENTS.md, UPDATE-MAP.md, `build-broll-library` | Libreria standard senza concept, naming e priorita freestyle |
+| `references/10-parlato-ritmo-e-ponti.md` | SKILL.md (step 6 e 8), AGENTS.md, references/07-review-gates.md, .claude/agents/voice-reviewer-landi.md | Ponti, ritmo, aforismi, passivo, lettura ad alta voce |
+| `references/11-italiano-parlato.md` | SKILL.md (step 8), AGENTS.md, references/07-review-gates.md, .claude/agents/voice-reviewer-landi.md, evals/italiano-parlato/ | Italiano che nessuno direbbe a voce |
+| `references/swipe-video/` | SKILL.md, AGENTS.md, references/02-writing-principles.md | Annunci che hanno funzionato, come scheletro |
 | `references/formats-guide.md` | PORTABLE-BUNDLE.md (se appendice completa), PORTABLE-master-prompt.md (se appendice) | Guida strategia/stile per i 15 format (file esterno, NON incluso nei PORTABLE per size) |
 
 ---

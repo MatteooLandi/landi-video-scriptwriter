@@ -1,0 +1,43 @@
+# Swipe video: annunci che hanno funzionato
+
+Esempi veri da cui la skill prende il meccanismo prima di scrivere.
+
+## Cosa entra
+
+- **Vincenti di Matteo, come scheletro.** `[dichiarato: Matteo, 2026-12-02:
+  "Scheletro nel Brain"]`: `[prodotto]` al posto di marca e categoria, esito "ha
+  funzionato", nessun numero, nessun cliente nominato. Il testo originale e i
+  risultati stanno fuori dal Brain.
+- **Annunci pubblici di altri brand** `[proposta di Claude]`: testo come
+  pubblicato, grezzo in `sources/video-ads-swipe/<ID>/` del Brain.
+
+## Livello di prova `[proposta di Claude]`
+
+| Livello | Vuol dire |
+|---|---|
+| ha funzionato | risultati noti a Matteo |
+| segnale pubblico | annuncio di altri attivo da mesi: indica spesa, le vendite restano sconosciute |
+| solo stile | scelto per come è scritto, senza notizie sui risultati |
+
+## Come si usa
+
+1. Leggi l'indice qui sotto.
+2. Apri le 2 o 3 schede più vicine per pubblico, momento di vita, consapevolezza
+   di partenza e formato.
+3. Prendi la mossa: ordine delle idee, leva, tipo di prova. Scrivi da zero con le
+   parole del target del brand, senza copiare le frasi della scheda.
+4. Ogni "l'unico", percentuale o numero di clienti va provato per il brand su cui
+   scrivi (regola dei claim).
+
+## Come si aggiunge `[proposta di Claude]`
+
+Matteo manda il link o il testo e scrive "salva come reference". La scheda viene
+proposta in chat ed entra dopo il suo sì.
+
+## Indice
+
+| ID | Mossa principale | Pubblico e momento | Formato | Prova |
+|---|---|---|---|---|
+| [vincente-01](vincente-01.md) | prodotto in mano, una obiezione per frase | chi deve fare una cosa fuori casa per una persona cara | product review in prima persona | ha funzionato |
+| [vincente-02](vincente-02.md) | mito smontato, colpa spostata sull'oggetto scadente | chi crede che il problema dipenda da sé | educativo con split screen | ha funzionato |
+| [vincente-03](vincente-03.md) | trasformazione visibile del prodotto | chi usa già la categoria e si annoia | lancio prodotto | ha funzionato |

@@ -97,9 +97,11 @@ Format → Hook → Voice → Grounding
 **Linter:** `scripts/voice-lint.py <draft>`
 **Reviewer indipendente:** agent `voice-reviewer-landi` (contesto fresco,
 non ha scritto il draft).
-**Riferimento regole:** `references/02-writing-principles.md` non-negoziabili 1-4
-e `references/10-parlato-ritmo-e-ponti.md` (continuita', ponti, ritmo, aforismi,
-passivo, lettura ad alta voce).
+**Riferimento regole:** `references/02-writing-principles.md` non-negoziabili 1-4,
+`references/10-parlato-ritmo-e-ponti.md` (continuita', ponti, ritmo, aforismi,
+passivo, lettura ad alta voce) e, per l'italiano,
+`references/11-italiano-parlato.md` (calchi, burocratese, brochure, grammatica da
+traduzione: giudizio del reviewer, il linter ne vede poche).
 
 ### Soglie
 

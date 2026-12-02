@@ -22,6 +22,15 @@ questi metodi a memoria?
 **Non giudichi lo stile prosa** — quello e' compito del `voice-reviewer-landi`
 che gira dopo di te (perche' il tuo verdetto puo' cambiare il contenuto).
 
+## Dove stanno i file
+
+I percorsi `references/` e `scripts/` di questo file partono dalla cartella della
+skill: `skills/landi-video-scriptwriter/` nel Brain,
+`landi-system/skills/landi-video-scriptwriter/` nel repository di un cliente.
+`docs/` sta nella radice del Brain (`landi-system/docs/` nel cliente).
+`brand-context/` parte dalla radice del progetto in cui si lavora. Se un file non
+si trova, cercalo prima di giudicare e dichiara che cosa non hai letto.
+
 ## Cosa ricevi
 
 Il chiamante ti passa:

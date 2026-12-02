@@ -110,6 +110,9 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
    awareness + producibilita'). Definisci voce e persona coerenti con format e
    interprete: la prima persona non e' il default. Dettaglio in
    `references/formats-guide.md` e `references/02-writing-principles.md` §1.1.
+   **Prima di scrivere hook e body** apri `references/swipe-video/README.md` e
+   leggi le 2 o 3 schede piu' vicine per pubblico, momento di vita, consapevolezza
+   e formato: da li' si prende la mossa, le frasi si scrivono da zero.
 5. Genera 3 hook diversi e 2 hook corti (`_short`, problem o solution aware,
    orientati a prodotto e conversione): `references/01-hook-system.md` (+ i 20 tipi in
    `references/hook-types-library.md` + lo swipe file in
@@ -131,7 +134,8 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
    c. `python3 scripts/voice-lint.py <draft>` — tell AI meccanici.
    d. `python3 scripts/grounding-check.py <draft> .` — fact vs flavor.
    e. Spawn `grounding-reviewer-landi` (agent, contesto fresco).
-   f. Spawn `voice-reviewer-landi` (agent, contesto fresco).
+   f. Spawn `voice-reviewer-landi` (agent, contesto fresco). Per l'italiano fa
+      anche la passata di `references/11-italiano-parlato.md`.
    g. Se tutti `ships/grounded` → allega 4 receipts, consegna.
    h. Bounce → rerun mirato del gate.
    Regola cardinale: flavor untraced = label 'illustrativo', non bounce.

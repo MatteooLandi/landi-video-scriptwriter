@@ -645,6 +645,29 @@ perche' trasforma il controllo in una nuova routine percepita. Un clip podcast p
 anche chi fa revenue da anni usa lo strumento per seguire mercato ed eventi
 quando non puo' controllarli di continuo.
 
+## 29. Quattro mosse che tornano nei testi di Matteo
+
+`[inferito, 2026-12-02]`, base: testi di script scritti da Matteo nel 2024 e nel
+2025. Valgono come proposte da applicare quando il materiale del brand le regge.
+
+1. **Da chi o cosa smette di dipendere.** Oltre al beneficio, lo script nomina la
+   dipendenza che sparisce. Prima: "è comodo da usare ovunque". Dopo: "lo faccio
+   dove sono, senza chiedere favori a nessuno".
+2. **Scagionare chi guarda.** Quando c'è un colpevole esterno, si dice anche che
+   la persona non ha sbagliato. Prima: "gli strumenti economici funzionano male".
+   Dopo: "il problema nasce dallo strumento, tu non c'entri". Vale solo se la causa
+   si può dimostrare.
+3. **Chi torna a essere.** Anche la chiusura può dire l'identità che il prodotto
+   restituisce. Prima: "provalo". Dopo: "se vuoi tornare a [attività] come prima,
+   provalo".
+4. **La paura detta come la pensa lei.** Si cita il pensiero invece di nominare il
+   problema. Prima: "organizzare l'uscita è stressante". Dopo: "era un pensiero
+   fisso: e se succede mentre siamo fuori?".
+
+Gli esempi vivi stanno in `swipe-video/`.
+
+---
+
 ## Dichiarare la scala del pubblico nel parlato
 
 `[dichiarato: Matteo, 2026-11-19]` Quando lo script deve escludere chi non e' il

@@ -18,6 +18,28 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Changed
+- feat(review): il reviewer Voice legge anche `10-parlato-ritmo-e-ponti.md` e il
+  nuovo `11-italiano-parlato.md` (calchi, burocratese, brochure, grammatica da
+  traduzione), con una passata apposta sull'italiano. Richiesta `[dichiarato:
+  Matteo, 2026-12-02]`; elenco ed esempi `[proposta di Claude]`.
+- docs(agents): i due reviewer dicono dove stanno i file nel Brain e nel cliente.
+- test(evals): prova fissa `evals/italiano-parlato/` per misurare quante frasi
+  sbagliate becca il reviewer e quante buone segnala per errore. `[proposta di
+  Claude]`
+- docs(AGENTS): la lettura delle schede `swipe-video/` entra anche nel workflow di
+  Codex.
+- feat(swipe-video): libreria di annunci video che hanno funzionato, salvati come
+  scheletro con `[prodotto]` al posto di marca e categoria, senza numeri. La
+  skill legge le schede vicine prima di scrivere. Scheletro nel Brain
+  `[dichiarato: Matteo, 2026-12-02]`; forma delle schede e livelli di prova
+  `[proposta di Claude]`.
+- docs(writing-principles): principio 29, quattro mosse che tornano nei testi di
+  Matteo (dipendenza che sparisce, scagionare, identità in chiusura, paura detta
+  come la si pensa). `[inferito]`
+- docs(hook-system): footage pensato apposta nei primi 2 o 3 hook; negli hook
+  aggiunti in editing si ricombina il girato. Corregge la regola che vietava clip
+  in più per ogni variante. `[dichiarato: Matteo, 2026-12-02]`. Resta da definire
+  come si producono i due hook corti.
 - docs(writing-principles): principio 28, l'obiezione decisiva va nello script e il
   prodotto si spiega da zero (test del primo incontro, test del carico di lavoro),
   con le righe collegate in `07-review-gates.md`, `SKILL.md` e `AGENTS.md`.

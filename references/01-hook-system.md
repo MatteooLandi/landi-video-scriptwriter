@@ -87,16 +87,20 @@ visivamente diverse, considerabili anche creative diverse dalla piattaforma,
 preservando efficienza e costi di produzione con i creator. Logica operativa
 nella sezione 8 (Ricombinazione).
 
-**Le varianti si distinguono nel visual usando lo stesso footage.** `[dichiarato: Matteo, 2026-12-02]`: "le
-varianti video devono cercare di essere visualmente diverse seppur con lo stesso
-footage di riferimento, non facendo piu' clip". Le varianti, hook base e corti,
-si differenziano con lo stesso materiale girato: inquadratura e zoom, punto da cui
-parte il clip, ordine delle scene, testo a schermo, uso del B-roll. Non si chiedono
-clip in piu' al creator per rendere diverse le varianti. Esempi `[proposta di
-Claude]`: stesso clip del prodotto in mano, un hook parte dal primo piano del
-gesto, un altro dal totale con il luogo. La regola si aggiunge a quella del
-2026-11-14 qui sopra e non la sostituisce `[inferito]`: tra due hook cambia
-l'idea d'ingresso, e il visual si distingue senza girare altro.
+**Footage nei primi hook, montaggio in quelli aggiunti.** `[dichiarato: Matteo,
+2026-12-02]`: "nei primi 2 o 3 hook che di solito possiamo chiedere al creator
+senza costi aggiuntivi si può proporre un footage ad hoc, mentre se aggiungiamo
+altri hook fatti in editing l'idea è generare con lo stesso footage generato
+delle varianti proprio diverse di ad". Negli hook aggiunti in editing le
+differenze vengono dal materiale che c'è già: B-roll già girati, un taglio di un
+hook precedente, una clip del body usata in apertura, l'ordine di alcune clip del
+body invertito. In tutti i casi cambia l'idea d'ingresso e si distingue il visual
+`[dichiarato: Matteo, 2026-12-02]`.
+
+`Da definire con Matteo`: se i due hook corti li monta l'editor con frasi già
+registrate oppure se il creator registra anche le loro due frasi. `[inferito]`,
+base: in un suo brief il creator registrava tutta la colonna del parlato, hook
+oltre il terzo compresi.
 
 ---
 
