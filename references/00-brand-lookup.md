@@ -98,8 +98,10 @@ usa quello per il positioning; usa `positioning.md` brand per cio' che manca.
 
 ## Uso dei file nello script
 
-- **verbatim.md:** fonte primaria del linguaggio. Prima di inventare una frase,
-  controlla se il target l'ha gia' detta meglio.
+- **verbatim.md:** fonte primaria del linguaggio e unico file delle parole dei
+  clienti, diviso per tema con la fonte accanto; ogni ricerca ci aggiunge i
+  verbatim qualitativi nuovi `[dichiarato: Matteo, 2026-12-02]`. Prima di
+  inventare una frase, controlla se il target l'ha gia' detta meglio.
 - **buyer-personas.md:** definisce WHO e awareness per gli hook.
 - **root-cause.md:** meccanismo fisiologico/di mercato dietro il problema.
   Fonte primaria per i blocchi Unique Mechanism. **Non usarlo da solo**: la
@@ -125,9 +127,9 @@ usa quello per il positioning; usa `positioning.md` brand per cio' che manca.
   le aperture al linguaggio video senza cambiare il senso dei claim.
 - **Ultimo `_voice-of-customer-analysis.md` pertinente in `outputs/research/`:**
   temi e frasi originali delle persone, gia' scelti fra recensioni, forum,
-  Reddit e commenti. Leggi "Frasi utili per la scrittura" e "Tutti i verbatim
-  qualitativi" (il vocabolario completo del target) prima di scrivere hook e
-  body; i report per fonte restano il dettaglio da aprire solo se una
+  Reddit e commenti. Leggi "Frasi utili per la scrittura" (le frasi scelte per
+  le ads) prima di scrivere hook e body; tutte le altre parole del target
+  stanno in `verbatim.md`; i report per fonte restano il dettaglio da aprire solo se una
   frase va verificata `[dichiarato: Matteo, 2026-12-02]`.
 - **prodotto-spiegato-semplice.md:** snapshot creator-ready generato solo dopo
   che ricerca e brand context sono completi. Se presente, usalo come indice
