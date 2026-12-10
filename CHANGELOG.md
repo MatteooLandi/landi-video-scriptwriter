@@ -17,6 +17,12 @@ Regola dei numeri:
 
 ## [Unreleased]
 
+### Added
+- feat(writing): principio 30, meccanismo con causa e poi azione, test angolo o
+  meccanismo, punto debole delle alternative dalle recensioni negative
+  (`dichiarato: Matteo, 2026-12-10`). Blocco "Unique Mechanism" e "Bridge
+  Educativo" in `formats-guide.md` allineati. Esempio `[proposta di Claude]`.
+
 ### Changed
 - feat(review): il reviewer Voice legge anche `10-parlato-ritmo-e-ponti.md` e il
   nuovo `11-italiano-parlato.md` (calchi, burocratese, brochure, grammatica da

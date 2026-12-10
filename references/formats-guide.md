@@ -1867,13 +1867,15 @@ Funzione: Differenziarti da tutte le alternative
 
 Formula:
 
-\[Azione unica\] \+ \[Metodo specifico\] \+ \[Risultato immediato\]
+\[Causa del problema\] \+ \[Come il prodotto agisce su quella causa\] \+ \[Risultato\]
 
 Esempio:
 
-"L'app analizza il tuo brand voice, studia i tuoi post migliori, 
+"I testi fatti con l'AI si somigliano perché parte da zero e non sa come parli.
 
-e genera contenuti che sembrano scritti da te."
+L'app studia i tuoi post migliori e scrive partendo da quelli, così suonano come te."
+
+Test: se la riga dice cosa è diverso senza dire perché funziona col prodotto, è ancora un angolo (`02-writing-principles.md`, principio 30).
 
 Psicologia: Specificity Bias \+ Differentiation
 
@@ -2351,6 +2353,8 @@ Un framework in 4 fasi che ritarda l'introduzione del prodotto, costruendo prima
 
 **Regola fondamentale**  
  I motivi dello screditamento nella Fase 2 devono corrispondere esattamente ai criteri della Fase 3, che a loro volta devono corrispondere alle caratteristiche del prodotto nella Fase 4\. La catena logica deve essere perfetta.
+
+I motivi della Fase 2 si cercano nelle recensioni negative sulle caratteristiche dei concorrenti (`02-writing-principles.md`, principio 30).
 
 Esempio di catena coerente:
 

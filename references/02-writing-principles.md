@@ -668,6 +668,38 @@ Gli esempi vivi stanno in `swipe-video/`.
 
 ---
 
+## 30. Il meccanismo: prima la causa, poi come agisce
+
+`[dichiarato: Matteo, 2026-12-10: "spiegando la causa e poi come lo fa, rende
+più credibile, efficace e unico il prodotto o servizio"]` Nel blocco meccanismo
+lo script dice prima perché il problema succede, poi come il prodotto agisce su
+quella causa. La causa viene da `root-cause.md` e si comprime in una battuta
+(sezione 1.1). Se `positioning.md` ha un nome approvato per il meccanismo, il
+nome arriva dopo la causa `[dichiarato: Matteo, 2026-12-10]`.
+
+**Test angolo o meccanismo** `[dichiarato: Matteo, 2026-12-10: "ecco
+aggiungilo"]`. Se la riga dice cosa è diverso senza dire perché funziona col
+nostro prodotto, è ancora un angolo: completala con causa e azione. L'angolo può
+restare come apertura `[inferito]`.
+
+Esempio `[proposta di Claude]`:
+
+- Angolo: "Gli altri tool scrivono testi generici, il nostro scrive con la tua
+  voce."
+- Meccanismo: "I testi fatti con l'AI si somigliano perché parte da zero e non
+  sa come parli. [Prodotto] legge i tuoi post migliori e scrive partendo da
+  quelli."
+
+**Punto debole delle alternative.** `[dichiarato: Matteo, 2026-12-10:
+"possiamo sfruttare le recensioni negative su caratteristiche dei prodotti
+competitor"]` Parti dalle lamentele sulle caratteristiche dei concorrenti: nel
+file competitor della ricerca sono le voci `lamentela-`, richiamate in
+`_creative-translation.md`. Quanto spingersi sull'unicità dipende dal mercato
+`[dichiarato: Matteo, 2026-12-10: "è flessibile in base al mercato"]`; i limiti
+stanno in `docs/claim-strategy.md` del Brain.
+
+---
+
 ## Dichiarare la scala del pubblico nel parlato
 
 `[dichiarato: Matteo, 2026-11-19]` Quando lo script deve escludere chi non e' il
