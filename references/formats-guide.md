@@ -1871,9 +1871,13 @@ Formula:
 
 Esempio:
 
-"I testi fatti con l'AI si somigliano perché parte da zero e non sa come parli.
+"Pensa a un muro. Le cellule sono i mattoni, e a tenerle unite c'è una malta fatta soprattutto di ceramidi, colesterolo e acidi grassi. Quando la malta si assottiglia, l'acqua evapora dalle fessure.
 
-L'app studia i tuoi post migliori e scrive partendo da quelli, così suonano come te."
+Il lavoro da fare è rimettere la malta, con tutti e tre i grassi insieme e nelle giuste proporzioni.
+
+È il criterio con cui ho formulato [prodotto]. Al suo interno c'è il Complesso Tripla Barriera: ceramidi, colesterolo e acidi grassi nel rapporto [rapporto]."
+
+Versione completa, dal problema alla CTA: `02-writing-principles.md`, principio 30.
 
 Test: se la riga dice cosa è diverso senza dire perché funziona col prodotto, è ancora un angolo (`02-writing-principles.md`, principio 30).
 

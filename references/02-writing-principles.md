@@ -682,13 +682,25 @@ aggiungilo"]`. Se la riga dice cosa è diverso senza dire perché funziona col
 nostro prodotto, è ancora un angolo: completala con causa e azione. L'angolo può
 restare come apertura `[inferito]`.
 
-Esempio `[proposta di Claude]`:
+Esempio, spiegato da chi ha formulato il prodotto `[proposta di Claude,
+approvata da Matteo il 2026-12-10]`. Le parentesi quadre si riempiono solo con
+dati veri del brand e della ricerca.
 
-- Angolo: "Gli altri tool scrivono testi generici, il nostro scrive con la tua
-  voce."
-- Meccanismo: "I testi fatti con l'AI si somigliano perché parte da zero e non
-  sa come parli. [Prodotto] legge i tuoi post migliori e scrive partendo da
-  quelli."
+Angolo, che dice soltanto cosa è diverso: "Le altre creme idratano, la nostra
+ripara la barriera."
+
+Meccanismo:
+
+| Blocco | Parlato |
+|---|---|
+| Problema | "Metti la crema al mattino e a metà giornata la pelle tira di nuovo? Sono [nome], formulo cosmetici da [numero] anni, e spesso la causa sta nella barriera della pelle." |
+| Causa | "Pensa a un muro. Le cellule sono i mattoni, e a tenerle unite c'è una malta fatta soprattutto di ceramidi, colesterolo e acidi grassi. Quando la malta si assottiglia, l'acqua evapora dalle fessure." |
+| Limite delle soluzioni comuni | "Per questo una crema che aggiunge solo acqua ti dà sollievo per poco: finché le fessure restano aperte, quell'acqua se ne va." |
+| Cosa serve | "Il lavoro da fare è rimettere la malta, con tutti e tre i grassi insieme e nelle giuste proporzioni." |
+| Prodotto e nome | "È il criterio con cui ho formulato [prodotto]. Al suo interno c'è il Complesso Tripla Barriera: ceramidi, colesterolo e acidi grassi nel rapporto [rapporto]." |
+| Perché è unico | "Su quel rapporto abbiamo lavorato [numero] anni, perché cambiando le proporzioni cambia il risultato. La concentrazione è del [percentuale] e la trovi scritta sulla confezione." |
+| Alternative economiche | "Online trovi creme alle ceramidi che costano meno. Prima di sceglierne una, gira la confezione e controlla che i tre grassi ci siano tutti, con la loro percentuale. Poi leggi le recensioni, dove spesso torna [lamentela dalla ricerca]." |
+| CTA | "La nostra formula completa è nel link qui sotto." |
 
 **Punto debole delle alternative.** `[dichiarato: Matteo, 2026-12-10:
 "possiamo sfruttare le recensioni negative su caratteristiche dei prodotti
