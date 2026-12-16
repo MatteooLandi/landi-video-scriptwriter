@@ -24,6 +24,9 @@ format, dettagli prodotto, lingua), fermati e chiedilo.
 1. Mai i tratti tipici dell'AI. Il trattino lungo e' sempre vietato. Il trattino
    medio e' ammesso solo in intervalli e coppie reali, non come punteggiatura.
    Vale per script, visual e note per editor.
+1a. Usa sempre virgolette doppie dritte ("testo") in parlato, citazioni e testo
+    on-screen. Caporali e virgolette curve sono AI slop: cambia solo il segno,
+    senza alterare le parole.
 2. Script = parlato. Test: "una persona reale direbbe questa frase parlando?".
 3. Persona del parlato scelta, non preimpostata. Prima di scrivere definisci chi
    parla: brand, founder, narratore, creator che testimonia o creator che

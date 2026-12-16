@@ -390,12 +390,10 @@ def check_line(line):
             flags.append(("triplet bilanciato", trip.group(0),
                           "rule-of-three troppo pulita — spezza il ritmo se "
                           "la lista e' reale"))
-    # quote mix curly/straight (solo virgolette doppie, non apostrofi)
-    has_curly_double = "“" in line or "”" in line
-    has_straight_double = '"' in line
-    if has_curly_double and has_straight_double:
-        flags.append(("quote mix", "virgolette miste",
-                      "scegli uno stile virgolette (curly o dritte)"))
+    # Gli script usano solo virgolette doppie dritte, anche nelle citazioni.
+    if any(char in line for char in '«»“”'):
+        flags.append(("virgolette non dritte", "« » “ ”",
+                      "usa virgolette doppie dritte senza cambiare le parole"))
     return flags
 
 

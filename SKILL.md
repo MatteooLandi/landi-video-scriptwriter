@@ -272,6 +272,7 @@ Questi vincono su tutto il resto. Dettaglio in `references/02-writing-principles
   buon punto di partenza", "e' il momento giusto", "inizia a prendere forma",
   "dai un'occhiata" e promesse vaghe come "informazioni utili". Porta in primo
   piano occasione, oggetto e azione concreta.
+- **Virgolette negli script.** Usa sempre virgolette doppie dritte ("testo") per battute, citazioni e testo on-screen. Le caporali e le virgolette curve sono AI slop: sostituiscile anche quando riporti parole gia' scritte, senza cambiare il contenuto.
 - **Script = parlato.** Scrivi cio' che una persona reale direbbe a voce. Test:
   "una persona reale direbbe questa frase parlando?". Se no, riscrivi.
 - **Obiezione centrale e primo incontro col prodotto.** Se un confronto lascia
