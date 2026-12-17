@@ -41,3 +41,4 @@ proposta in chat ed entra dopo il suo sì.
 | [vincente-01](vincente-01.md) | prodotto in mano, una obiezione per frase | chi deve fare una cosa fuori casa per una persona cara | product review in prima persona | ha funzionato |
 | [vincente-02](vincente-02.md) | mito smontato, colpa spostata sull'oggetto scadente | chi crede che il problema dipenda da sé | educativo con split screen | ha funzionato |
 | [vincente-03](vincente-03.md) | trasformazione visibile del prodotto | chi usa già la categoria e si annoia | lancio prodotto | ha funzionato |
+| [vincente-04](vincente-04.md) | complimento invidiato, la fortuna è la routine | chi invidia a un'altra persona un risultato visibile | scritte a schermo, poi parlato | ha funzionato |

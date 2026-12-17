@@ -431,7 +431,7 @@ sociale, CTA, Sintassi italiana, Generale).
 | `references/11-italiano-parlato.md` | Italiano che nessuno direbbe a voce: calchi, burocratese, brochure, grammatica da traduzione. Per output in italiano, in revisione |
 | `references/12-umano-nel-loop.md` | Le due fermate con Matteo: scheda di scelta (angolo, idea, format, struttura) e script in chat da approvare prima di compilare visual, note editor e Notion |
 | `references/swipe-video/README.md` | Annunci video che hanno funzionato, come scheletro: indice, regole d'uso e livelli di prova |
-| `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |
+| `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md`, `vincente-04.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |
 | `references/hook-types-library.md` | Libreria dei 20 tipi di hook (preset di apertura) |
 | `references/hook-swipe-file.md` | Swipe file hook in inglese (dialogo per format + ~450 formule per categoria/nicchia) + principi psicologici estratti per scrivere hook italiani nativi (non tradotti alla lettera) |
 

@@ -36,6 +36,9 @@ Regola dei numeri:
   sono `[proposta di Claude]`. Richiamata in `SKILL.md` (passo 2f, controllo del
   passo 6b, non-negoziabile), `AGENTS.md`, `12-umano-nel-loop.md`,
   `03-output-contract.md`, `06-broll-generation.md` e `07-review-gates.md`.
+- feat(swipe): `references/swipe-video/vincente-04.md`, scheletro del
+  complimento invidiato (`dichiarato: Matteo, 2026-12-08: "ok per gli
+  scheletri"`).
 - feat(writing): principio 30, meccanismo con causa e poi azione, test angolo o
   meccanismo, punto debole delle alternative dalle recensioni negative
   (`dichiarato: Matteo, 2026-12-10`). Blocco "Unique Mechanism" e "Bridge
