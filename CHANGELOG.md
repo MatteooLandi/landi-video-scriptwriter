@@ -51,6 +51,16 @@ Regola dei numeri:
   il 2026-12-10]`.
 
 ### Changed
+- docs(voice): le tre proposte del 2026-11-20 riviste con Matteo il 2026-12-17
+  (`dichiarato: Matteo, 2026-12-17`). (1) Passaggio performer del gate Voice
+  tenuto, con rimando a `11-italiano-parlato.md` per i calchi. (2) R8 su modali
+  impilati e perifrasi causative: warning solo sopra i 90 secondi e non nei format
+  dove conta la genuinita', come lo yapper; format genuini oltre lo yapper e tetto
+  di lunghezza da definire con Matteo. (3) Alternativa a/b nella cella: da rifiuto
+  del gate Voice a warning; nello script resta una sola versione, la sceglie
+  Matteo sulla bozza in chat, e l'alternativa si propone solo se cambia il target
+  (esempio: "mio marito" e "mia moglie"). La forma warning e' `inferito` e i
+  linter restano com'erano.
 - perf(hook): `hook-swipe-file.md` si legge per parti. Per uno script in italiano si
   aprono "Come usarlo", i principi e la sezione della categoria del prodotto (`Pet`,
   `Jewelry`, `Fashion`, `Home`, `Beauty`, `Wellness`), non `General` ne' i dialoghi

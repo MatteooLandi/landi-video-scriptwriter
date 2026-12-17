@@ -235,9 +235,7 @@ male"; "viene applicato" diventa "lo metti".
 irrilevante, e quando serve il registro tecnico di un personaggio (principio 18
 di `02-writing-principles.md`).
 
-**Estensione a modali e perifrasi causative** (`inferito`, base: proposta di un
-progetto cliente del 2026-10-13, nata dalle correzioni di chi doppia un podcast
-animato; approvata da Matteo il 2026-11-20). Chi recita corregge anche queste
+**Estensione a modali e perifrasi causative.** Chi recita corregge anche queste
 forme scritte, perche' allungano la battuta senza aggiungere nulla:
 
 - modali volitivi e obbligativi impilati su un altro verbo ("riesco a vedere",
@@ -247,10 +245,22 @@ forme scritte, perche' allungano la battuta senza aggiungere nulla:
   scegliere") quando esiste un verbo che regge il complemento ("fa mangiare il
   bambino", "ti fa scegliere").
 
-Resta il modale che dice una vera necessita' o un vero permesso ("devi firmare
-entro venerdi'") e quello che e' il tic del personaggio. Gli esempi qui sopra
-sono miei: gli esempi reali stanno nel progetto cliente e vanno portati qui
-(`da definire con Matteo`).
+Il reviewer le segnala come warning solo se lo script finale supera i 90 secondi.
+Sotto, "riesco a vedere" resta. Nei format dove il messaggio e' la genuinita'
+(un confronto aperto, come si parla a un'amica: oggi lo yapper,
+`formats/14-yapper-ad.md`) la forma piu' lunga resta anche sopra i 90 secondi,
+se la frase e' ben composta, comprensibile e chiara e la lunghezza totale non
+diventa eccessiva. Resta anche il modale che dice una vera necessita' o un vero
+permesso ("devi firmare entro venerdi'") e quello che e' il tic del personaggio.
+
+Provenienza: la base e' la proposta di un progetto cliente del 2026-10-13,
+nata dalle correzioni di chi doppia un podcast animato (approvata il
+2026-11-20). Le due condizioni, lunghezza oltre un minuto e mezzo e format
+genuino, sono di Matteo (`dichiarato: Matteo, 2026-12-17`: "dipende da due cose:
+lunghezza del testo finale [...] e dal format"). La forma della regola e'
+`inferito`. Gli esempi qui sopra sono miei (`proposta di Claude`). Da definire
+con Matteo: gli esempi reali del progetto cliente, quali altri format contano
+come genuini e il tetto di lunghezza oltre il quale si accorcia anche li'.
 
 ---
 
@@ -300,7 +310,7 @@ conversazione reale? C'e' almeno un marcatore di autenticita' per blocco?
 | Nessun aforisma nel body | frasi corte e simmetriche | R4, a mano |
 | Frasi di lunghezza alternata | dentro il blocco e tra blocchi | R5, warning del linter |
 | Frammenti in serie con stacco dichiarato | Note per Editor | R7, linter |
-| Nessun passivo, nominale, modale impilato o perifrasi causativa nel parlato | ogni riga | R8, warning del linter per il passivo, reviewer per il resto |
+| Nessun passivo, nominale, modale impilato o perifrasi causativa nel parlato (modali e perifrasi solo sopra i 90 secondi e fuori dai format genuini) | ogni riga | R8, warning del linter per il passivo, reviewer per il resto |
 | Termini tecnici spiegati | ogni occorrenza | R9 |
 | Lettura ad alta voce eseguita | tutto lo script | R10, riga in ricevuta |
 

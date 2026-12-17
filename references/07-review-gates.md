@@ -155,10 +155,6 @@ traduzione: giudizio del reviewer, il linter ne vede poche).
   detta con urlo o molta enfasi, seguita da `!` o da `?` legato a uno shock,
   `02-writing-principles.md` principio 23): va spostata in Note per Editor come
   indicazione di delivery
-- Alternativa a/b lasciata nella cella del parlato ("papi / papa'", due versioni
-  della battuta separate da "oppure" o da una barra): la scelta si fa prima di
-  consegnare, l'altra versione va nelle Note per Editor o si toglie
-  `[inferito, 2026-11-20]`
 - Domande retoriche auto-poste, tranne le tre della lista bianca ("E sai qual è
   il punto?", "E sai qual è la cosa interessante?", "E sai cosa succede?")
 - Puffery / brochure register
@@ -204,13 +200,15 @@ traduzione: giudizio del reviewer, il linter ne vede poche).
   la giuntura manca (`AP-22`, `10-parlato-ritmo-e-ponti.md` R2)
 - Density complessiva alta
 
-### Passaggio performer (giudizio del reviewer, `inferito`)
+### Passaggio performer (giudizio del reviewer)
 
 Base: la proposta di un progetto cliente del 2026-10-13, nata perche' chi doveva
 doppiare uno script di podcast animato ha corretto tutte le righe di parlato e il
 linter dava zero flag sia sul testo originale sia sul rivisto. Approvato da
-Matteo il 2026-11-20 (`dichiarato`). Non e' un controllo del linter: nessuno
-script vede queste correzioni.
+Matteo il 2026-11-20 e tenuto il 2026-12-17 (`dichiarato: Matteo, 2026-12-17`:
+"Tienilo"). Le sette domande sono la bozza di Claude (`inferito`, base: le
+correzioni del progetto cliente), non provate su un secondo caso. Non e' un
+controllo del linter: nessuno script vede queste correzioni.
 
 Il reviewer rilegge ogni battuta con la lente di chi la recita e per ogni battuta
 si chiede:
@@ -218,7 +216,7 @@ si chiede:
 - c'e' un verbo piu' corto, o un verbo che regge direttamente il complemento?
 - i pronomi sono attaccati al verbo ("dammelo", non "dai a me quello")?
 - il presente regge il futuro prossimo ("domani lo compro", non "lo comprero'")?
-- ci sono calchi dall'inglese?
+- ci sono calchi dall'inglese (li tratta anche `11-italiano-parlato.md`)?
 - un intercalare si ripete (stessa parola di riempimento in piu' battute)?
 - la battuta ripete un'informazione gia' implicita?
 - la parola su cui atterra la battuta e' quella che deve restare in mente?
@@ -228,6 +226,16 @@ Il passaggio si aggiunge alla lettura ad alta voce (R10) e non la sostituisce.
 
 ### Warning (passa con label):
 
+- **Alternativa a/b nella cella del parlato** ("papi / papa'", due versioni della
+  battuta separate da "oppure" o da una barra). Nello script resta una sola
+  versione e la scelta e' di Matteo, che la fa sulla bozza in chat prima di
+  pubblicare (`12-umano-nel-loop.md`, seconda fermata) `[dichiarato: Matteo,
+  2026-12-17]`. Il verdetto e' warning e non rifiuto `[inferito, base: la sua
+  richiesta del 2026-12-17 di regole meno rigide]`. L'alternativa si propone solo
+  quando cambia il target: per uno script a una mamma che dice "mio marito",
+  l'alternativa per il padre dice "mia moglie" `[dichiarato: Matteo,
+  2026-12-17]`. Arriva a Matteo in chat e non resta nella cella. Che diventi una
+  variante separata dello script e' `[proposta di Claude]`.
 - Singolo tell isolato in body (< 3 nella riga)
 - Vocabolario "importance-inflator" senza altri tell nella riga
 - Tre o più frasi di fila che iniziano con la stessa parola dentro lo stesso
