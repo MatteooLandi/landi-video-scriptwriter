@@ -19,6 +19,13 @@ Usa i file di reference di questa cartella e gli input dell'utente. Non inventar
 dati mancanti. Se manca qualcosa di necessario (concept, angle, buyer persona,
 format, dettagli prodotto, lingua), fermati e chiedilo.
 
+Due fermate con Matteo, sempre (`references/12-umano-nel-loop.md`,
+`[dichiarato: Matteo, 2026-12-17]`): se la richiesta non porta angolo, idea e
+format, prepara in chat una scheda di scelta con opzioni gia compilate da angle
+bank, pain, hook fatti, recensioni e format, piu' una risposta libera, e aspetta.
+"Scegli tu" non salta la fermata. Poi mostra lo script in chat e aspetta un sì
+esplicito prima di compilare visual, note per l'editor, B-roll e Notion.
+
 ## Non-negoziabili (vincono su tutto)
 
 1. Mai i tratti tipici dell'AI. Il trattino lungo e' sempre vietato. Il trattino
@@ -75,6 +82,13 @@ format, dettagli prodotto, lingua), fermati e chiedilo.
     del lavoro svolto dal prodotto, poi delle indicazioni generali e
     dell'intervento solo quando serve. Vedi principio 28 in
     `references/02-writing-principles.md`.
+21. Storia e scene verosimili per il target (`dichiarato: Matteo, 2026-12-17`).
+    Copy e Cosa far vedere non possono essere irrealistici: il target se ne
+    accorge e non compra. Ogni scena ha una fonte nella ricerca (buyer persona,
+    situazione trigger, `frase-`) o la marca "proposta, senza fonte nella
+    ricerca". Se la ricerca non descrive la persona o la situazione, non
+    inventarla: dillo a Matteo. Vedi principio 31 in
+    `references/02-writing-principles.md`.
 
 Dettaglio completo dei non-negoziabili in `references/02-writing-principles.md` e
 in `references/10-parlato-ritmo-e-ponti.md` (continuita', ponti ammessi, ritmo,
@@ -107,8 +121,14 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
       prima di chiudere gli hook. Prova indipendente sul villain spesso
       l'hook piu' forte, non un dettaglio. Se esiste `{prodotto}-villain.md`
       aggiornato, usa quello prima di ricercare da zero.
-3. Verifica concept + angle. Se mancano, chiedili. Se l'utente vuole aiuto,
-   guidalo su angle > buyer persona > format, poi procedi.
+   f. Persona e situazioni trigger prima delle scene: leggi buyer persona e
+      situazioni trigger (momento di scelta e d'uso) prima di immaginare una
+      storia o una scena. Principio 31 in `references/02-writing-principles.md`.
+3. Prima fermata. Se concept, angle e format sono assegnati, verifica la
+   coerenza e procedi. Se manca uno di questi, non scrivere e non scegliere al
+   posto di Matteo: prepara la scheda di scelta (angolo, idea, format, poi
+   struttura del format) con opzioni precompilate da ricerca, hook fatti, pain
+   e recensioni, piu' una via libera, e aspetta la risposta.
 4. Scegli format e chi parla: `references/05-format-selector.md` (obiettivo +
    awareness + producibilita'). Definisci voce e persona coerenti con format e
    interprete: la prima persona non e' il default. Dettaglio in
@@ -125,7 +145,16 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
 6. Scrivi il body a selling block: `references/02-writing-principles.md` +
    `references/10-parlato-ritmo-e-ponti.md` (giunture tra blocchi, ponti
    ammessi, ritmo).
-7. Formatta l'output (3 tabelle Notion): `references/03-output-contract.md`.
+6b. Seconda fermata. Mostra in chat solo lo script: 3 hook e 2 corti con una
+   riga d'idea, parlato e ID della fonte, poi body e CTA. Niente visual, note per
+   l'editor, on-screen, B-roll, file o scheda Notion. Prima: lettura ad alta
+   voce, `voice-lint.py` su file temporaneo, fact vs flavor a mano. Aspetta un
+   sì esplicito (il silenzio non vale). Dettagli in
+   `references/12-umano-nel-loop.md`.
+7. Dopo il sì, formatta l'output (3 tabelle Notion):
+   `references/03-output-contract.md`. Il parlato approvato non si riscrive in
+   silenzio: se un gate lo vuole cambiare, mostra la riga com'era e com'e' diventata a
+   Matteo.
    B-roll solo su richiesta: `references/06-broll-generation.md`.
 8. QA: catena 4 gate (`references/07-review-gates.md`):
    0. Leggi ogni blocco ad alta voce, una volta sola, senza fermarti

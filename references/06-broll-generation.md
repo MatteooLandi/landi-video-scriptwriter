@@ -224,6 +224,7 @@ una funzione precisa per ogni clip.
 - [ ] Eventuali riprese creator supplementari raccolte in `B-roll utili extra`
 - [ ] Creator ed editor tenuti separati
 - [ ] Prima/dopo credibili
+- [ ] Scene verosimili per la persona e la situazione trigger della ricerca
 - [ ] B-roll non superiore al 60% nei format con creator on-camera, salvo scelta
   esplicita del format
 

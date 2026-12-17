@@ -32,6 +32,7 @@ landi-video-scriptwriter/
 │   ├── 07-review-gates.md
 │   ├── 08-anti-patterns.md     galleria di output sbagliati (do NOT ship)
 │   ├── 09-standard-broll-library.md  footage library senza concept
+│   ├── 12-umano-nel-loop.md    due fermate con Matteo: scelta e approvazione script
 │   ├── formats-guide.md        guida completa (strategia, sintassi, blocchi)
 │   ├── hook-types-library.md   20 tipi di hook
 │   └── formats/                un file per format (16 file)

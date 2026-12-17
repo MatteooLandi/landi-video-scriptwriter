@@ -31,6 +31,23 @@ Format → Hook → Voice → Grounding
 
 ---
 
+## Prima della bozza e dopo il sì di Matteo
+
+`[proposta di Claude]` Lo script esce prima in chat (`12-umano-nel-loop.md`) e
+Matteo lo approva prima della compilazione. Prima di mostrarlo passa dalla
+lettura ad alta voce, da `voice-lint.py` su un file temporaneo e da un controllo
+fact vs flavor a mano e da un controllo di realismo delle scene (Gate 4):
+`grounding-check.py` legge solo le righe delle tabelle e sulla bozza non
+analizza nulla.
+
+La catena sotto gira per intero sul brief compilato, dopo il sì. Se un gate chiede
+di cambiare una riga di parlato approvata, la riga com'era e com'e' diventata va a Matteo e non
+si riscrive in silenzio. Le correzioni che non cambiano parole (punteggiatura,
+trattini lunghi) e quelle a testo on-screen, visual e note per l'editor non
+chiedono conferma.
+
+---
+
 ## Gate 1 - Format (contratto tabelle)
 
 **Linter:** `scripts/format-lint.py <draft>`
@@ -483,6 +500,24 @@ reviewer.
   o un esito garantito. Valuta tono, contesto, testo on-screen e visual. Se
   questi trasformano il modo di dire in una promessa letterale, verifica la
   promessa come FACT; altrimenti conserva la voce del personaggio.
+
+### Realismo di storia e scene `[dichiarato: Matteo, 2026-12-17]`
+
+Una storia o una scena irrealistica per il target non viene riconosciuta e non
+vende. Il reviewer legge buyer persona e situazioni trigger della ricerca e
+giudica ogni storia, scena e dialogo, nel parlato, in Cosa far vedere e nei
+B-roll. Il giudizio e' del reviewer, non di un linter: `grounding-check.py` non
+lo vede. Test e dettagli: `02-writing-principles.md` principio 31.
+
+- Scena che contraddice la ricerca (personaggio fuori target, luogo, ora o gesto
+  che la persona non ha, reazione o esito che la ricerca non conferma):
+  **BOUNCE** `[proposta di Claude]`.
+- Scena che la ricerca non descrive e non contraddice: **WARNING**, label
+  `Scena: proposta, senza fonte nella ricerca`, e Matteo la vede
+  `[proposta di Claude]`.
+- Scena con fonte (ID di persona, situazione trigger o `frase-`): passa.
+- Esagerazione comica in Skit, Mashup, podcast animato o animazione AI: passa se
+  la situazione di partenza e' una che il target vive `[proposta di Claude]`.
 
 ### Fallback verbatim sottopopolato
 

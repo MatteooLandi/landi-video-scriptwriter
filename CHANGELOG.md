@@ -17,13 +17,25 @@ Regola dei numeri:
 
 ## [Unreleased]
 
-### Changed
-- docs(brief): nella cella "Cosa far vedere" una clip silenziosa da registrare a
-  parte si segna `Clip a parte:` (prima `B-roll separato:`), un gesto durante il
-  parlato non porta etichetta. Le indicazioni al creator sono brevi e dicono
-  l'azione, senza ripetere "il creator fa" (`dichiarato: Matteo, 2026-12-17`).
-
 ### Added
+- feat(workflow): `references/12-umano-nel-loop.md`, due fermate obbligatorie con
+  Matteo. Prima fermata: se la richiesta non porta angolo, idea e format, scheda
+  di scelta in chat con opzioni precompilate da angle bank, pain, hook fatti,
+  recensioni e format, piu' una risposta libera; la struttura si chiede dopo il
+  format. Seconda fermata: lo script esce in chat e Matteo lo approva prima di
+  Cosa far vedere, Note per Editor, B-roll e Notion. Le due fermate sono
+  `[dichiarato: Matteo, 2026-12-17]`; casi limite, forma della bozza, controlli
+  prima di mostrarla, blocco del parlato approvato e registro delle scelte sono
+  `[proposta di Claude]`.
+- feat(writing): principio 31 in `references/02-writing-principles.md`, storia e
+  scene verosimili per il target. Prima di scrivere si leggono ricerca, buyer
+  persona e situazioni trigger; ogni scena passa un test e ha una fonte o la
+  marca "proposta, senza fonte nella ricerca". La regola e' `[dichiarato:
+  Matteo, 2026-12-17]`; test, elenco delle scene irrealistiche, esito bounce o
+  warning nel Gate 4, caso dei format comici e passaggio dalla scheda di scelta
+  sono `[proposta di Claude]`. Richiamata in `SKILL.md` (passo 2f, controllo del
+  passo 6b, non-negoziabile), `AGENTS.md`, `12-umano-nel-loop.md`,
+  `03-output-contract.md`, `06-broll-generation.md` e `07-review-gates.md`.
 - feat(writing): principio 30, meccanismo con causa e poi azione, test angolo o
   meccanismo, punto debole delle alternative dalle recensioni negative
   (`dichiarato: Matteo, 2026-12-10`). Blocco "Unique Mechanism" e "Bridge
@@ -32,6 +44,16 @@ Regola dei numeri:
   il 2026-12-10]`.
 
 ### Changed
+- feat(workflow): il passo 3 di `SKILL.md` non sceglie piu' l'angolo quando la
+  scelta e' delegata: "scegli tu" non salta la prima fermata, si prepara la
+  scheda con un consiglio e si aspetta il sì. Passo 6b nuovo (script in chat) e
+  passo 7 che parte dopo il sì. Sostituisce la regola che con la scelta delegata
+  faceva procedere da soli. `[proposta di Claude]` su richiesta di Matteo del
+  2026-12-17.
+- docs(brief): nella cella "Cosa far vedere" una clip silenziosa da registrare a
+  parte si segna `Clip a parte:` (prima `B-roll separato:`), un gesto durante il
+  parlato non porta etichetta. Le indicazioni al creator sono brevi e dicono
+  l'azione, senza ripetere "il creator fa" (`dichiarato: Matteo, 2026-12-17`).
 - feat(review): il reviewer Voice legge anche `10-parlato-ritmo-e-ponti.md` e il
   nuovo `11-italiano-parlato.md` (calchi, burocratese, brochure, grammatica da
   traduzione), con una passata apposta sull'italiano. Richiesta `[dichiarato:

@@ -2,7 +2,9 @@
 name: video-ads-script-writer
 description: >
   Scrive script e brief per video ads (IT + EN US) da concept/angle assegnato
-  o scelto dalla mappa di ricerca del prodotto,
+  oppure proposto dalla mappa di ricerca e scelto da Matteo (due fermate
+  obbligatorie: scelta di angolo, idea, format e struttura, poi approvazione
+  dello script in chat prima di compilare visual, note editor e Notion),
   con framework Matteo Landi: hook multi-layer, selling blocks, scrittura
   parlata anti-AI, output tabellare pronto per creator ed editor. Genera anche
   librerie B-roll standard quando richieste da build-broll-library. Attiva su
@@ -28,8 +30,9 @@ tabellari pronti per la produzione, non semplici bozze di testo.
 ## Modalita
 
 1. **Script video** (default): prende un concept + angle gia definiti oppure
-   li seleziona dalla mappa quando la scelta e' delegata; li trasforma in 3
-   hook piu' 2 hook corti, un body completo e indicazioni produttive.
+   li propone a Matteo dalla mappa quando mancano, e li sviluppa dopo la sua
+   scelta; li trasforma in 3 hook piu' 2 hook corti, un body completo e
+   indicazioni produttive, dopo la sua approvazione dello script in chat.
 2. **Libreria B-roll standard**: costruisce la footage library permanente del
    brand, indipendente da un concept, con almeno cinque scene per categoria
    narrativa. Si usa quando la invoca `build-broll-library`.
@@ -144,17 +147,27 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
       piu' forte disponibile, non solo un dettaglio di contorno. Se il brand ha
       gia' un villain.md aggiornato (`/research-villain`), usa quello prima di
       ricercare da zero.
+   f. **Persona e situazioni trigger prima delle scene.** Prima di immaginare una
+      storia o una scena leggi buyer persona e situazioni trigger (momento di
+      scelta e momento d'uso) nella ricerca e nei file del prodotto. Una scena
+      irrealistica il target la riconosce e non compra; test e dettagli nel
+      principio 31 di `references/02-writing-principles.md`
+      `[dichiarato: Matteo, 2026-12-17]`.
 
-3. **Seleziona concept + angle.** Se sono assegnati, verifica la coerenza con
-   mappa e guardrail. Se mancano, usa la mappa di ricerca o l'angle bank per
-   proporre una shortlist motivata per momento, awareness, segnale e prova.
-   La presenza di un angolo nella ricerca lo rende una proposta, non una
-   decisione strategica già presa da Matteo.
-   Se l'utente ha delegato la scelta, scegli l'angolo piu' adatto al brief e
-   procedi; se la scelta cambia la strategia richiesta, presentala per
-   approvazione. Chiedi solo il dato indispensabile che non esiste nei file.
-   Per un angolo basato sul problema scegli un pain e il meccanismo che
-   spiega meglio quel pain, tra i candidati della ricerca. Usa una causa e
+3. **Prima fermata: Matteo sceglie angolo, idea, format e struttura.** Se
+   concept, angle e format sono assegnati, verifica la coerenza con mappa e
+   guardrail e vai avanti. Se manca l'angolo, l'idea o il format, fermati: non
+   scrivere nulla e non scegliere al posto suo, nemmeno se la richiesta dice
+   "scegli tu". Prepara in chat la scheda di scelta di
+   `references/12-umano-nel-loop.md`, con opzioni gia compilate da angle bank e
+   mappa di ricerca (angoli), pain point, hook gia fatti, frasi di recensioni e
+   format disponibili, piu' una via libera per una risposta fuori elenco.
+   Aspetta la risposta. La presenza di un angolo nella ricerca lo rende una
+   proposta, non una decisione strategica già presa da Matteo
+   `[dichiarato: Matteo, 2026-12-17]`.
+   Per un angolo basato sul problema, dopo la scelta di Matteo, individua il
+   pain e il meccanismo che spiega meglio quel pain, tra i candidati della
+   ricerca. Usa una causa e
    uno o due passaggi pertinenti, poi indica come il prodotto interviene.
    Se la ricerca non sostiene questa spiegazione, scegli un altro angolo;
    nessuna ad deve essere forzata nella struttura della root cause.
@@ -165,11 +178,13 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    `references/00-brand-lookup.md`; aggiorna angle bank e learnings secondo
    il tipo di evidenza ricevuta.
 
-4. **Scegli il format e chi parla.** Seleziona tra i 16 format in
-   `references/05-format-selector.md` in base a obiettivo, awareness e
-   soprattutto **producibilita'** (regola "Never write production-blind" in
-   `references/02-writing-principles.md`). Definisci anche voce e persona
-   grammaticale coerenti con format e interprete: brand, founder, narratore,
+4. **Format, struttura e chi parla.** Il format e la struttura li sceglie
+   Matteo nella prima fermata quando non li ha dati. Per preparare le opzioni
+   usa i 16 format di `references/05-format-selector.md` in base a obiettivo,
+   awareness e soprattutto **producibilita'** (regola "Never write
+   production-blind" in `references/02-writing-principles.md`). Tu definisci
+   voce e persona grammaticale coerenti con format e interprete: brand, founder,
+   narratore,
    creator che testimonia davvero o creator che interpreta un cliente. La prima
    persona non e' il default. Il dettaglio completo di ogni format e' in
    `references/formats/<nome-format>.md` — carica SOLO il file del format scelto,
@@ -190,6 +205,8 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
   diversi, testo a schermo distinto dal parlato e gesto visivo producibile.
   Non copiare meccanicamente una headline statica nel parlato; conserva ID e
   stato del claim nelle note strategiche e verifica la prova prima di usarlo.
+  Fino alla seconda fermata (6b) fissi idea e parlato di ogni hook; testo
+  on-screen e dettaglio visivo si scrivono dopo il sì di Matteo.
 
 6. **Scrivi il body.** Usa i selling blocks e i principi di scrittura parlata di
    `references/02-writing-principles.md`, piu' i vincoli di continuita' e ritmo
@@ -200,9 +217,23 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
    selling blocks avanzati e i pattern di scrittura, appoggiati a
    `references/formats-guide.md` (Parti 2, 3, 5).
 
-7. **Formatta l'output.** Applica `references/03-output-contract.md` (3 tabelle
-   Notion: Hooks, Scene Script, Broll on richiesta). Quando compili una scheda
-   nel database creativo Notion, usa prima il template video
+6b. **Seconda fermata: lo script va in chat e Matteo lo approva.** Prima di
+   compilare qualsiasi altra cosa mostra in chat solo lo script: i 3 hook e i 2
+   hook corti con una riga d'idea ciascuno, il parlato, ID della fonte, poi body
+   e CTA. Niente Cosa far vedere, niente Note per Editor, niente testo
+   on-screen, niente B-roll, niente file e niente scheda Notion. Prima di
+   mostrarlo: lettura ad alta voce, `voice-lint.py` su un file temporaneo,
+   controllo fact vs flavor a mano e controllo di realismo di ogni scena. Poi chiedi se lo approva e aspetta un sì
+   esplicito: il silenzio non vale come sì. Forma, correzioni e regole sul testo
+   dopo l'approvazione: `references/12-umano-nel-loop.md`
+   `[dichiarato: Matteo, 2026-12-17]`.
+
+7. **Formatta l'output, solo dopo il sì sullo script.** Applica
+   `references/03-output-contract.md` (3 tabelle
+   Notion: Hooks, Scene Script, Broll on richiesta). Il parlato approvato resta
+   quello: se un gate lo vuole cambiare, mostri a Matteo la riga com'era e com'e' diventata.
+   Quando compili una scheda nel database creativo Notion, usa prima il
+   template video
    `📽️ 2601_01_specifica`: aspetta che la pagina contenga la testata e i
    database incorporati, poi popola i campi e le righe nei database esistenti.
    Se il template è già presente, riusalo senza applicarlo una seconda volta.
@@ -327,6 +358,19 @@ Questi vincono su tutto il resto. Dettaglio in `references/02-writing-principles
 - **Test di lettura ad alta voce obbligatorio.** Nessuno script si consegna
   senza essere stato detto a voce, blocco per blocco. La ricevuta Voice lo
   dichiara.
+- **Storia e scene verosimili per il target.** Copy e Cosa far vedere non
+  possono essere irrealistici: il target se ne accorge, non si sente chiamato
+  in causa e non compra. Prima di scrivere leggi la ricerca, la buyer persona e
+  le situazioni trigger; ogni scena ha una fonte o la marca "proposta, senza
+  fonte nella ricerca". Se la ricerca non descrive la persona o la situazione,
+  non la inventi: lo dici a Matteo. Test e dettagli: principio 31 di
+  `references/02-writing-principles.md` `[dichiarato: Matteo, 2026-12-17]`.
+- **Umano nel loop, due fermate.** Se la richiesta non porta angolo, idea e
+  format, Matteo li sceglie da una scheda di opzioni prima che tu scriva. Lo
+  script esce prima in chat e Matteo lo approva prima che tu compili visual,
+  note per l'editor e Notion. Un "scegli tu" non salta la prima fermata e il
+  silenzio non salta la seconda. Dettaglio in `references/12-umano-nel-loop.md`
+  `[dichiarato: Matteo, 2026-12-17]`.
 
 ---
 
@@ -335,8 +379,8 @@ Questi vincono su tutto il resto. Dettaglio in `references/02-writing-principles
 Non riempire i vuoti a caso. Fermati e chiedi quando manca uno di questi:
 concept, angle, buyer persona di riferimento, format desiderato, dettagli
 prodotto/claim, lingua di output, elementi obbligatori vs interpretabili.
-Se l'utente chiede aiuto a scegliere, guidalo (angle, persona, format) e poi
-procedi.
+Per angolo, idea, format e struttura non si chiede a vuoto: si segue la prima
+fermata di `references/12-umano-nel-loop.md`, con opzioni gia compilate.
 
 In modalita `libreria B-roll standard`, concept, angle e format non servono.
 Sono invece obbligatori ricerca completata e brand context consolidato.
@@ -385,6 +429,7 @@ sociale, CTA, Sintassi italiana, Generale).
 | `references/formats-guide.md` | Strategia, stile, sintassi italiana, selling blocks avanzati, framework operativo, checklist. **Non contiene piu' i format** (spostati in `formats/`). |
 | `references/formats/*.md` | Un file per format (16 file): Cos'e', Perche' funziona, Come funziona, Struttura, Esempio, Do's & Don'ts. Carica SOLO il file del format scelto. |
 | `references/11-italiano-parlato.md` | Italiano che nessuno direbbe a voce: calchi, burocratese, brochure, grammatica da traduzione. Per output in italiano, in revisione |
+| `references/12-umano-nel-loop.md` | Le due fermate con Matteo: scheda di scelta (angolo, idea, format, struttura) e script in chat da approvare prima di compilare visual, note editor e Notion |
 | `references/swipe-video/README.md` | Annunci video che hanno funzionato, come scheletro: indice, regole d'uso e livelli di prova |
 | `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |
 | `references/hook-types-library.md` | Libreria dei 20 tipi di hook (preset di apertura) |

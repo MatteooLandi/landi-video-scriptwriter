@@ -8,6 +8,13 @@ le righe `Hook4_solutionAware_short` e `Hook5_problemAware_short` (regola in
 `01-hook-system.md`, sezione 5, `[dichiarato: Matteo, 2026-12-02]`). La tabella
 B-roll si popola **solo su richiesta**.
 
+Il contratto vale per la compilazione, che parte dopo l'approvazione di Matteo.
+Lo script esce prima in chat, senza queste tabelle e senza visual, note per
+l'editor, testo on-screen e Notion (`12-umano-nel-loop.md`, seconda fermata
+`[dichiarato: Matteo, 2026-12-17]`). La bozza non usa le intestazioni
+"Tabella 1" ne' le colonne del contratto: sono i segnali con cui lo Stop hook
+riconosce un brief consegnato.
+
 ---
 
 ## Compilazione delle schede Notion
@@ -314,6 +321,11 @@ applicare durante il parlato. In entrambi i casi:
   stesso luogo. Non chiedere mai, nello stesso blocco, riprese in due luoghi
   diversi. Se servono altre scene, raccoglile in `B-roll utili extra` alla fine
   del brief. Questo limite non vale per B-roll generati con AI.
+- **Scene verosimili per il target.** Luogo, ora, oggetti, persone e gesti sono
+  quelli della buyer persona nella situazione trigger della ricerca, non quelli
+  di una pubblicita'. Se la ricerca non li descrive, non li inventi: lo scrivi
+  nella nota interna e Matteo decide (`references/02-writing-principles.md`
+  principio 31) `[dichiarato: Matteo, 2026-12-17]`.
 - Tutto realizzabile da una persona normale, senza budget, con doti di recitazione
   e materiali quotidiani presenti in tutte le case del target (oltre a prodotto e
   props specifici forniti dal brand). Luoghi comuni e raggiungibili: auto, parco,

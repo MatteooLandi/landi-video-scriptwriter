@@ -83,18 +83,20 @@ dovrebbe superare il 60% della durata salvo scelta esplicita.
 
 ---
 
-## Guidare l'utente (quando chiede supporto)
+## Guidare l'utente (prima fermata)
 
-Se l'utente non arriva con concept/angle/format definiti e chiede aiuto, guidalo
-in quest'ordine, poi procedi con lo script:
+Se la richiesta non porta concept, angle e format, non si procede e non si sceglie
+al posto di Matteo `[dichiarato: Matteo, 2026-12-17]`. Si prepara in chat la
+scheda di scelta di `12-umano-nel-loop.md`, in quest'ordine:
 
-1. **Angle / concept:** qual e' il pain o la leva principale? (usa verbatim e
-   angle bank del brand)
-2. **Buyer persona:** a chi parliamo, a che awareness?
-3. **Format:** scegli con la mappa sopra in base a obiettivo + producibilita'.
+1. **Angle e idea:** opzioni da angle bank, pain, hook gia fatti e recensioni del
+   brand, piu' una risposta libera.
+2. **Format:** opzioni dalla mappa sopra, filtrate per awareness, obiettivo e
+   producibilita'.
+3. **Struttura:** le strutture del format scelto, solo se ne ha piu' d'una.
 
-Non procedere alla scrittura finche' questi tre non sono chiari (dati o decisi
-insieme).
+La buyer persona e la lingua si chiedono solo se non stanno nei file. Non si
+passa alla scrittura finche' Matteo non ha risposto.
 
 ---
 

@@ -710,6 +710,63 @@ file competitor della ricerca sono le voci `lamentela-`, richiamate in
 `[dichiarato: Matteo, 2026-12-10: "è flessibile in base al mercato"]`; i limiti
 stanno in `docs/claim-strategy.md` del Brain.
 
+
+## 31. Storia e scene verosimili per il target
+
+`[dichiarato: Matteo, 2026-12-17]` Copy e "Cosa far vedere" raccontano storie e
+scene che il target riconosce come vere. Se una scena e' irrealistica il target
+se ne accorge, non si sente chiamato in causa e non compra. La scena e' il punto
+in cui chi guarda decide "questo e' per me": una scena sbagliata gli dice che e'
+per qualcun altro.
+
+Per questo la ricerca si legge prima di scrivere, non dopo. Servono:
+
+1. Buyer persona (`buyer-personas.md`, `{prodotto}-buyer-personas.md`): chi e',
+   che vita fa, con chi vive, cosa sa gia' del problema.
+2. Situazioni trigger: i momenti in cui il problema si fa sentire o la
+   persona decide di cercare una soluzione. Stanno nella mappa
+   `_creative-translation.md` (momento di scelta), nell'angle bank, nella mappa
+   delle credenze (momento d'uso) e nelle recensioni.
+3. Parole e scene vere: `verbatim.md` e le frasi `frase-` e `fonte-`, che dicono
+   cosa succede davvero, dove e a che ora.
+
+La scena nasce da un momento che la persona ha vissuto: dove si trova, che ora e',
+chi c'e', cosa fa con le mani, cosa dice. Poi si scrive.
+
+**Test, uno per ogni scena, storia e dialogo** (parlato, Cosa far vedere, B-roll):
+
+- Una persona del target direbbe "e' successo anche a me" o "lo faccio anch'io"?
+- Luogo, ora, oggetti e persone in scena stanno nella vita che la buyer persona
+  ha davvero?
+- Come reagiscono i personaggi? La ricerca o le recensioni descrivono una reazione
+  di quella grandezza?
+- Ha una fonte (ID di persona, situazione trigger o `frase-`) oppure porta la marca
+  "proposta, senza fonte nella ricerca"?
+
+**Cosa rende irrealistica una scena** `[proposta di Claude]`:
+
+- Ambienti e oggetti fuori dalla vita del target, come la casa da rivista per chi
+  vive in un appartamento normale.
+- Personaggi fuori target per eta', mestiere o famiglia.
+- Momento d'uso che non esiste: il prodotto usato a un'ora, in un posto o con
+  un gesto che nessuno farebbe.
+- Reazioni sproporzionate, miracoli e prima/dopo che la ricerca non conferma.
+- Dialoghi che nessuno direbbe a quel modo, nemmeno tra amici.
+- Cause ed esiti inventati per far funzionare la storia.
+
+Esempio illustrativo, non un fatto su un prodotto. Se la ricerca dice che chi ha il
+problema lo sente la mattina, di corsa, in piedi in cucina, la scena "serata sul
+divano con una tisana" e' irreale per quel target. La scena "in cucina, borsa
+ancora in spalla" regge.
+
+**Se la ricerca non descrive la persona o la situazione**, non la inventi. La cerchi
+nei file (`references/00-brand-lookup.md`), poi lo dici a Matteo e aspetti. Una scena
+che resta senza fonte la vede lui, con la marca. `[proposta di Claude]`
+
+**Format comici** (Skit, Mashup, podcast animato, animazione AI): l'esagerazione sta
+nella battuta e nella recitazione, la situazione di partenza resta una che il target
+vive. `[proposta di Claude]`
+
 ---
 
 ## Dichiarare la scala del pubblico nel parlato
