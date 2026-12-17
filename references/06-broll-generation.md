@@ -7,8 +7,10 @@ quando il format lo richiede davvero.
 ## Distinzione operativa
 
 - **Camera:** il creator parla o agisce direttamente nella take principale.
-- **B-roll separato:** clip silenziosa registrata a parte, montata sopra il
-  parlato o la voce narrante.
+- **Clip a parte:** clip silenziosa registrata a parte, montata sopra il
+  parlato o la voce narrante. Nel brief si segna con `Clip a parte:` all'inizio
+  della cella. Un gesto da fare mentre parla non porta etichetta
+  `[dichiarato: Matteo, 2026-12-17]`.
 - **Note editor:** testo on-screen, effetti, layout, timing, transizioni e
   montaggio. Non appartengono alla shot list creator.
 
@@ -93,7 +95,7 @@ visual generico del body.
 
 Eccezione: nei format deliberatamente raw o camera-led, l'hook puo restare in
 camera. In quel caso cura setting, gesto, oggetto o movimento della take
-principale senza inventare un B-roll separato.
+principale senza inventare una clip a parte.
 
 ## Funzione di ogni clip
 

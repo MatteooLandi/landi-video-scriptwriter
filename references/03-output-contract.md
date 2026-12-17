@@ -290,8 +290,9 @@ applicare durante il parlato. In entrambi i casi:
 - Scrivi direttamente soggetto, gesto e contesto. Non usare il prefisso
   `Camera:`: aggiunge rumore e puo' essere scambiato per un'indicazione del
   luogo. Esempio: `Due speaker ai microfoni. B risponde con aria serissima.`
-- Specifica `B-roll separato:` quando chiedi una clip silenziosa da registrare
-  a parte.
+- Se la clip va registrata a parte, silenziosa, scrivi `Clip a parte:` all'inizio
+  della cella. Se e' un gesto o una movenza da fare mentre parla, non scrivere
+  nessuna etichetta. `[dichiarato: Matteo, 2026-12-17]`
 - Non forzare un B-roll per ogni blocco. La densita dipende dal format secondo
   `references/05-format-selector.md` e `references/06-broll-generation.md`.
 - Nei format raw, piu blocchi consecutivi possono restare in camera. Nei format
@@ -303,6 +304,12 @@ applicare durante il parlato. In entrambi i casi:
   loro. Dai solo indicazioni al creator/attore per un output il piu' vicino
   possibile a cio' che vuoi comunicare.
 - Spiegate brevemente.
+- **Meno testo e' meglio, piu' chiaro e' meglio.** La cella e' gia' scritta per
+  il creator: scrivi l'azione e non chi la compie. "Tiene il biberon con la
+  mano sinistra", non "Il creator tiene il biberon con la mano sinistra".
+  Niente "il creator fa", "il creator deve", "si richiede che".
+  `[dichiarato: Matteo, 2026-12-17]` Regola generale: 19 di
+  `docs/anti-ai-slop-writing-standard.md` nel Brain.
 - **Un luogo per blocco.** Al creator puoi chiedere una o due mini clip nello
   stesso luogo. Non chiedere mai, nello stesso blocco, riprese in due luoghi
   diversi. Se servono altre scene, raccoglile in `B-roll utili extra` alla fine

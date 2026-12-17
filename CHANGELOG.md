@@ -17,6 +17,12 @@ Regola dei numeri:
 
 ## [Unreleased]
 
+### Changed
+- docs(brief): nella cella "Cosa far vedere" una clip silenziosa da registrare a
+  parte si segna `Clip a parte:` (prima `B-roll separato:`), un gesto durante il
+  parlato non porta etichetta. Le indicazioni al creator sono brevi e dicono
+  l'azione, senza ripetere "il creator fa" (`dichiarato: Matteo, 2026-12-17`).
+
 ### Added
 - feat(writing): principio 30, meccanismo con causa e poi azione, test angolo o
   meccanismo, punto debole delle alternative dalle recensioni negative
