@@ -51,6 +51,12 @@ Regola dei numeri:
   il 2026-12-10]`.
 
 ### Changed
+- perf(hook): `hook-swipe-file.md` si legge per parti. Per uno script in italiano si
+  aprono "Come usarlo", i principi e la sezione della categoria del prodotto (`Pet`,
+  `Jewelry`, `Fashion`, `Home`, `Beauty`, `Wellness`), non `General` ne' i dialoghi
+  in inglese; il file non perde testo. Istruzione aggiunta in `SKILL.md` passo 5,
+  `AGENTS.md`, `01-hook-system.md` e nel file stesso. [proposta di Claude, ok di Matteo 2026-12-17: variante B].
+  La prova prima/dopo su due brief non e' ancora stata fatta.
 - perf(guida): `references/formats-guide.md` ha un indice in cima, con le quattro
   sezioni da leggere sempre (2.8, 3.6, 5.5, 6.2) e le altre per compito; il passo 6
   di `SKILL.md` e `AGENTS.md` rimandano all'indice invece delle Parti 2, 3 e 5

@@ -140,7 +140,8 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
    orientati a prodotto e conversione): `references/01-hook-system.md` (+ i 20 tipi in
    `references/hook-types-library.md` + lo swipe file in
    `references/hook-swipe-file.md`, EN da adattare o principi da riusare in
-   italiano, non da tradurre). L'idea e il percorso dei tre hook devono
+   italiano, non da tradurre; in italiano apri solo "Come usarlo", i principi
+   e la sezione della categoria del prodotto, non `General` ne' i dialoghi). L'idea e il percorso dei tre hook devono
    differire, non soltanto il look.
 6. Scrivi il body a selling block: `references/02-writing-principles.md` +
    `references/10-parlato-ritmo-e-ponti.md` (giunture tra blocchi, ponti

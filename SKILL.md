@@ -207,6 +207,7 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
   stato del claim nelle note strategiche e verifica la prova prima di usarlo.
   Fino alla seconda fermata (6b) fissi idea e parlato di ogni hook; testo
   on-screen e dettaglio visivo si scrivono dopo il sì di Matteo.
+  Per l'ispirazione, `references/hook-swipe-file.md` si legge per parti: in italiano apri solo "Come usarlo", i "Principi psicologici" e, se il prodotto rientra in una di queste categorie, la sua sezione: `Pet`, `Jewelry`, `Fashion`, `Home`, `Beauty`, `Wellness`. Non aprire `General` ne' i dialoghi in inglese. Le sezioni inglesi complete servono solo per gli script in inglese US. [proposta di Claude, ok di Matteo 2026-12-17: variante B]
 
 6. **Scrivi il body.** Usa i selling blocks e i principi di scrittura parlata di
    `references/02-writing-principles.md`, piu' i vincoli di continuita' e ritmo
@@ -439,7 +440,7 @@ sociale, CTA, Sintassi italiana, Generale).
 | `references/swipe-video/README.md` | Annunci video che hanno funzionato, come scheletro: indice, regole d'uso e livelli di prova |
 | `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md`, `vincente-04.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |
 | `references/hook-types-library.md` | Libreria dei 20 tipi di hook (preset di apertura) |
-| `references/hook-swipe-file.md` | Swipe file hook in inglese (dialogo per format + ~450 formule per categoria/nicchia) + principi psicologici estratti per scrivere hook italiani nativi (non tradotti alla lettera) |
+| `references/hook-swipe-file.md` | Swipe file hook in inglese (dialogo per format + ~450 formule per categoria/nicchia) + principi psicologici estratti per scrivere hook italiani nativi (non tradotti alla lettera). In italiano si leggono solo "Come usarlo", i principi e la sezione della categoria del prodotto |
 
 Vedi anche `UPDATE-MAP.md` per sapere quale file modificare quando vuoi
 aggiornare qualcosa. Per usare la skill su ChatGPT/Gemini, genera il bundle

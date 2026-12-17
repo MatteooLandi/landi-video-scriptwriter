@@ -18,6 +18,7 @@ dato o output di cliente reale: sono formule generiche con placeholder
 - **Per script in inglese US**: pesca direttamente da queste liste, adatta il
   placeholder al prodotto/brand, verifica il registro nativo con
   `04-bilingual-it-us.md`.
+- **Cosa aprire per uno script in italiano**: apri solo "Come usarlo", i "Principi psicologici" e, se il prodotto rientra in una di queste categorie, la sua sezione: `Pet`, `Jewelry`, `Fashion`, `Home`, `Beauty`, `Wellness`. Non aprire `General` ne' i dialoghi in inglese. Le sezioni inglesi complete servono solo per gli script in inglese US. [proposta di Claude, ok di Matteo 2026-12-17: variante B]
 - **Per script in italiano**: non tradurre la frase. Identifica il
   meccanismo psicologico sottostante (sezione finale), poi scrivi l'hook da
   zero in italiano parlato, con verbatim del target quando disponibile

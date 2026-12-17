@@ -174,7 +174,7 @@ Il testo on-screen dell'hook serve a uno o piu' di questi obiettivi:
   Utile quando manca altro materiale visivo: la routine e' sempre girabile.
 
 Approfondimento con esempi (EN, non da tradurre alla lettera) in
-`hook-swipe-file.md`.
+`hook-swipe-file.md`. Per uno script in italiano apri solo "Come usarlo", i "Principi psicologici" e, se il prodotto rientra in una di queste categorie, la sua sezione: `Pet`, `Jewelry`, `Fashion`, `Home`, `Beauty`, `Wellness`. Non aprire `General` ne' i dialoghi in inglese. Le sezioni inglesi complete servono solo per gli script in inglese US. [proposta di Claude, ok di Matteo 2026-12-17: variante B]
 
 ---
 
