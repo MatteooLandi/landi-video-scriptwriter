@@ -1,5 +1,33 @@
 # GUIDA DEFINITIVA: CREAZIONE DI VIDEO ADS PERFORMANTI IN ITALIANO
 
+## Indice: cosa leggere e quando
+
+Non leggere la guida per intero (circa 90 KB). Leggi le quattro sezioni segnate
+"sempre" e, delle altre, solo quelle che servono al brief. Per aprire una
+sezione cerca il suo titolo (per esempio `## 5.5`) e leggi fino al titolo
+successivo `[proposta di Claude, ok di Matteo 2026-12-17]`.
+
+| Sezione | Quando leggerla | KB |
+|---|---|---|
+| 2.8 Scrittura per il parlato | sempre | 5,2 |
+| 3.6 Checklist sintassi italiana | sempre, solo per script in italiano | 1,1 |
+| 5.5 I 10 selling blocks | sempre, per il body | 4,1 |
+| 6.2 Checklist completa prima di pubblicare | sempre, al controllo finale | 3,1 |
+| 1.1 e 1.3 Psicologia e livelli di consapevolezza | se la ricerca non dice a che livello e' il pubblico | 1,8 |
+| 2.1, 2.3 e 2.4 Struttura delle frasi, pattern ricorrenti, ripetizioni | se il body suona piatto o ripetitivo | 7,3 |
+| 2.2 Uso delle domande | se hook o body usano domande | 4,1 |
+| 2.5, 2.6 e 2.7 Complessita', tono, micro-commitment | per tarare registro e tono sul pubblico | 7,0 |
+| 3.1 a 3.5 Sintassi italiana: congiunzioni, avverbi, ritmo, registro | se il parlato italiano suona tradotto o rigido | 17,2 |
+| 5.1 a 5.4 Principi, specifico, social proof, benefici | se lo script e' generico o senza prova | 2,9 |
+| 5.6 e 5.7 Da 1 a 2 attori, dialoghi naturali | format a due voci (skit, podcast, street interview) | 5,8 |
+| 5.8 e 5.9 Problem stacking, prodotto fantasma | se il pain va accumulato o il prodotto ritardato | 2,6 |
+| 5.10 Scrivi come se non fosse scriptato | UGC e formati raw | 4,2 |
+| 5.11 Bridge educativo | se il meccanismo ritarda il prodotto (vedi anche principio 30 di `02-writing-principles.md`) | 7,0 |
+| 6.1 Struttura ideale di un video ad | per controllare l'arco del video | 5,1 |
+| 6.3, 6.4 e 6.5 Tre hook diversi, template rapido, hook avanzati | al passo 5, quando si scrivono gli hook | 8,7 |
+
+---
+
 ## PREMESSA STRATEGICA
 
 Questa guida integra principi di psicologia della persuasione, neuroscienze cognitive, analisi linguistica avanzata e best practice operative per la creazione di video ads ad alta performance su Meta, TikTok e YouTube.
@@ -327,8 +355,6 @@ Prima di approvare un hook, verifica:
 \- Sembra nativo da Reels/TikTok, non corporate?
 
 ---
-
-## 
 
 ## 2.3 Pattern Linguistici Ricorrenti
 
@@ -2726,8 +2752,6 @@ Perché funziona:
 
 ---
 
-## 
-
 ## 6.4 Template Rapido: Script in 30 Minuti
 
 ### TEMPLATE COMPILABILE
@@ -2797,7 +2821,7 @@ e adesso \[RISULTATO EMOTIVO SPECIFICO\].
 Tempo di compilazione: 20-30 minuti  
 Risultato: Script strutturato pronto per test
 
-## 6.2 HOOK: STRATEGIE AVANZATE DI DIVERSIFICAZIONE
+## 6.5 HOOK: STRATEGIE AVANZATE DI DIVERSIFICAZIONE
 
 ### Oltre la Diversificazione di Angolo e Buyer Persona
 

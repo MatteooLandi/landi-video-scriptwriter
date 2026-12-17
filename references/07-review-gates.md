@@ -28,6 +28,12 @@ Format → Hook → Voice → Grounding
   toccare le stesse righe).
 - **Grounding** è ultimo: giudica dati e fonti su script formattato e voiceato,
   perché una riscrittura voice può togliere una frase inventata.
+- **I due reviewer indipendenti** (Voice e Grounding) partono insieme, in un solo
+  messaggio, dopo che i quattro linter sono puliti. Il motivo dell'ordine qui
+  sopra resta valido: per questo, se uno dei due cambia o rimanda indietro una
+  riga, l'altro la rilegge. In cambio di una rilettura in più, di rado, si
+  risparmia il tempo del più breve dei due nel caso comune, in cui entrambi
+  passano `[proposta di Claude, ok di Matteo 2026-12-17]`.
 
 ---
 
@@ -252,9 +258,11 @@ detto a voce almeno una volta.
 
 ### Lista pattern (bozza, da validare)
 
-Elenco patterns per `voice-lint.py`. **Questa lista è la fonte unica di verità.**
-Modificarla qui = modificare il linter (i pattern nel Python sono generati da
-qui, non duplicare).
+Elenco patterns per `voice-lint.py`. **Questa lista è la fonte di riferimento.**
+I pattern nel Python sono una seconda copia, scritta a mano: si modificano
+insieme. `scripts/check-voice-patterns-sync.py` (lanciato da `evals/run.py`)
+confronta le due copie e segnala ogni differenza `[proposta di Claude, ok di
+Matteo 2026-12-17]`.
 
 #### Vocabolario flaggato (density flag)
 
@@ -377,7 +385,7 @@ qui, non duplicare).
 **Calchi / impalcatura inglese da controllare in output US:**
 - `a good place to start`
 - `start with the...`
-- `take a first look`, `take another look`, `one more look`
+- `take a first look`, `take another look`, `take one more look`
 - `part of your plans`
 - `fits into your trip/journey/routine`
 - `useful information`, `useful updates`

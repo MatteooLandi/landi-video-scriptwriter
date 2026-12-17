@@ -18,7 +18,6 @@ landi-video-scriptwriter/
 ├── CHANGELOG.md                storia delle versioni (SemVer)
 ├── CONTRIBUTING.md             guida per contributor
 ├── UPDATE-MAP.md               come aggiornare la skill (miglioramento continuo)
-├── DEPENDENCIES.md             dipendenze esterne (Python, tool)
 ├── .github/workflows/
 │   └── evals.yml               CI: linter regression a ogni push/PR
 ├── references/                 il cervello: regole complete
@@ -40,7 +39,8 @@ landi-video-scriptwriter/
 │   ├── format-lint.py
 │   ├── hook-lint.py
 │   ├── voice-lint.py
-│   └── grounding-check.py
+│   ├── grounding-check.py
+│   └── check-voice-patterns-sync.py  lista pattern del documento contro il linter
 ├── .claude/
 │   ├── agents/                 reviewer sub-agent indipendenti
 │   ├── hooks/gate-check.py     Stop hook advisory

@@ -3,7 +3,9 @@
 Test regressione per la skill video-ads-script-writer.
 
 Legge tutti i fixture in ../fixtures/, estrae exit code atteso dal frontmatter,
-esegue i 4 linter e verifica che l'exit code combaci.
+esegue i 4 linter e verifica che l'exit code combaci. Nella corsa completa
+verifica anche che la lista pattern di references/07-review-gates.md e
+scripts/voice-lint.py siano allineate (scripts/check-voice-patterns-sync.py).
 
 Uso:
     python3 evals/run.py                 # esegue tutti i test
@@ -122,6 +124,21 @@ def main():
         tot_total += t
         if p < t:
             failed_files.append(fx.name)
+        print()
+
+    if not args:
+        print(f"{BLUE}lista pattern Voice: documento contro linter{RESET}")
+        sync = subprocess.run(
+            ["python3", str(SCRIPTS_DIR / "check-voice-patterns-sync.py"), str(SKILL_ROOT)],
+            capture_output=True, text=True)
+        tot_total += 1
+        if sync.returncode == 0:
+            print(f"  {GREEN}pass{RESET}  check-voice-patterns-sync")
+            tot_passed += 1
+        else:
+            print(f"  {RED}FAIL{RESET}  check-voice-patterns-sync")
+            print("    " + sync.stdout.replace("\n", "\n    "))
+            failed_files.append("lista pattern Voice")
         print()
 
     print("=" * 60)

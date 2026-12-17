@@ -214,8 +214,10 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
    obiettivo narrativo e la sua prima frase nasce dall'ultima del blocco
    precedente. Distingui sempre **script parlato** da **testo on-screen** (le
    regole sono nel contratto di output). Per la sintassi italiana profonda, i
-   selling blocks avanzati e i pattern di scrittura, appoggiati a
-   `references/formats-guide.md` (Parti 2, 3, 5).
+   selling blocks avanzati e i pattern di scrittura apri l'indice in cima a
+   `references/formats-guide.md` (non la guida intera, circa 90 KB): leggi le
+   quattro sezioni segnate "sempre" e, delle altre, solo quelle che servono al
+   brief `[proposta di Claude, ok di Matteo 2026-12-17]`.
 
 6b. **Seconda fermata: lo script va in chat e Matteo lo approva.** Prima di
    compilare qualsiasi altra cosa mostra in chat solo lo script: i 3 hook e i 2
@@ -262,8 +264,12 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
    c. `python3 scripts/voice-lint.py <draft>` — tell AI meccanici (evidenza,
       non verdetto).
    d. `python3 scripts/grounding-check.py <draft> .` — fact vs flavor.
-   e. Spawn agent `grounding-reviewer-landi` (contesto fresco).
-   f. Spawn agent `voice-reviewer-landi` (contesto fresco).
+   e. Spawn insieme, in un solo messaggio, `grounding-reviewer-landi` e
+      `voice-reviewer-landi` (contesto fresco per ciascuno): non usano l'esito
+      l'uno dell'altro e il tempo scende a quello del piu' lento. Se uno dei
+      due cambia o rimanda indietro una riga, l'altro rilegge quella riga
+      `[proposta di Claude, ok di Matteo 2026-12-17]`.
+   f. Agent mancanti:
       Se `grounding-reviewer-landi` o `voice-reviewer-landi` non compaiono tra
       i subagent disponibili nella sessione (il cliente li vede solo se stanno
       in `.claude/agents/` della sua radice), dichiaralo come bounce advisory
@@ -426,7 +432,7 @@ sociale, CTA, Sintassi italiana, Generale).
 | `references/08-anti-patterns.md` | Galleria degli output sbagliati (AP-01 ... AP-24) con ❌ / ✅ / 🔍. Check finale prima di consegnare e sorgente delle fixture di regressione |
 | `references/09-standard-broll-library.md` | Modalita senza concept: libreria B-roll standard permanente del brand |
 | `references/10-parlato-ritmo-e-ponti.md` | Continuita' del discorso: fasi narrative e giunture, lista bianca dei ponti, divieto aforismi, alternanza delle lunghezze, struttura del blocco, passivo e nominale, test di lettura ad alta voce |
-| `references/formats-guide.md` | Strategia, stile, sintassi italiana, selling blocks avanzati, framework operativo, checklist. **Non contiene piu' i format** (spostati in `formats/`). |
+| `references/formats-guide.md` | Strategia, stile, sintassi italiana, selling blocks avanzati, framework operativo, checklist. Si legge dall'indice in cima, per sezioni. **Non contiene piu' i format** (spostati in `formats/`). |
 | `references/formats/*.md` | Un file per format (16 file): Cos'e', Perche' funziona, Come funziona, Struttura, Esempio, Do's & Don'ts. Carica SOLO il file del format scelto. |
 | `references/11-italiano-parlato.md` | Italiano che nessuno direbbe a voce: calchi, burocratese, brochure, grammatica da traduzione. Per output in italiano, in revisione |
 | `references/12-umano-nel-loop.md` | Le due fermate con Matteo: scheda di scelta (angolo, idea, format, struttura) e script in chat da approvare prima di compilare visual, note editor e Notion |

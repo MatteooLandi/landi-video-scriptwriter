@@ -144,7 +144,9 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
    differire, non soltanto il look.
 6. Scrivi il body a selling block: `references/02-writing-principles.md` +
    `references/10-parlato-ritmo-e-ponti.md` (giunture tra blocchi, ponti
-   ammessi, ritmo).
+   ammessi, ritmo). `references/formats-guide.md` si legge dall'indice in
+   cima, per sezioni: le quattro segnate "sempre" e, delle altre, solo
+   quelle utili al brief.
 6b. Seconda fermata. Mostra in chat solo lo script: 3 hook e 2 corti con una
    riga d'idea, parlato e ID della fonte, poi body e CTA. Niente visual, note per
    l'editor, on-screen, B-roll, file o scheda Notion. Prima: lettura ad alta
@@ -165,9 +167,11 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
    b. `python3 scripts/hook-lint.py <draft> .` — regole hook.
    c. `python3 scripts/voice-lint.py <draft>` — tell AI meccanici.
    d. `python3 scripts/grounding-check.py <draft> .` — fact vs flavor.
-   e. Spawn `grounding-reviewer-landi` (agent, contesto fresco).
-   f. Spawn `voice-reviewer-landi` (agent, contesto fresco). Per l'italiano fa
-      anche la passata di `references/11-italiano-parlato.md`.
+   e. Spawn insieme `grounding-reviewer-landi` e `voice-reviewer-landi` (agent,
+      contesto fresco). Se uno dei due cambia o rimanda indietro una riga,
+      l'altro la rilegge.
+   f. Il Voice per l'italiano fa anche la passata di
+      `references/11-italiano-parlato.md`.
    g. Se tutti `ships/grounded` → allega 4 receipts, consegna.
    h. Bounce → rerun mirato del gate.
    Regola cardinale: flavor untraced = label 'illustrativo', non bounce.

@@ -18,6 +18,10 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- test(evals): `scripts/check-voice-patterns-sync.py`, confronta la lista pattern di
+  `07-review-gates.md` con `voice-lint.py` (vocabolario, espressioni letterali e
+  ponti ammessi) e gira dentro `evals/run.py`. `[proposta di Claude, ok di Matteo
+  2026-12-17]`.
 - feat(workflow): `references/12-umano-nel-loop.md`, due fermate obbligatorie con
   Matteo. Prima fermata: se la richiesta non porta angolo, idea e format, scheda
   di scelta in chat con opzioni precompilate da angle bank, pain, hook fatti,
@@ -47,6 +51,20 @@ Regola dei numeri:
   il 2026-12-10]`.
 
 ### Changed
+- perf(guida): `references/formats-guide.md` ha un indice in cima, con le quattro
+  sezioni da leggere sempre (2.8, 3.6, 5.5, 6.2) e le altre per compito; il passo 6
+  di `SKILL.md` e `AGENTS.md` rimandano all'indice invece delle Parti 2, 3 e 5
+  intere, senza togliere testo; nella guida ho corretto due titoli vuoti e un secondo
+  "6.2", ora 6.5. La prova su due brief, con la guida letta intera e per sezioni, non e' ancora stata fatta.
+  `[proposta di Claude, ok di Matteo 2026-12-17]`.
+- perf(gate): i reviewer Voice e Grounding partono insieme (passo 8 di `SKILL.md`,
+  `AGENTS.md`, `07-review-gates.md`); se uno cambia una riga, l'altro la rilegge.
+  `[proposta di Claude, ok di Matteo 2026-12-17]`.
+- fix(voice-lint): tre differenze rispetto alla lista del documento: `offre
+  un'esperienza` e `aggiungilo al tuo itinerario` ora fanno scattare il pattern,
+  `esclusivo` e le sue forme entrano nel vocabolario; nel documento `one more
+  look` diventa `take one more look`. `[proposta di Claude, ok di Matteo
+  2026-12-17]`.
 - feat(workflow): il passo 3 di `SKILL.md` non sceglie piu' l'angolo quando la
   scelta e' delegata: "scegli tu" non salta la prima fermata, si prepara la
   scheda con un consiglio e si aspetta il sì. Passo 6b nuovo (script in chat) e

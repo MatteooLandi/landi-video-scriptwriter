@@ -22,6 +22,7 @@ import sys
 
 # ---- Vocabolario flaggato (density) ---------------------------------
 # Modificare in references/07-review-gates.md prima; sincronizzare qui.
+# scripts/check-voice-patterns-sync.py confronta le due copie.
 
 FLAGGED_WORDS = {
     # importance-inflator
@@ -47,6 +48,7 @@ FLAGGED_WORDS = {
     "pluripremiato", "pluripremiata",
     "straordinario", "straordinaria", "eccezionale", "eccezionali",
     "curato", "curata",
+    "esclusivo", "esclusiva", "esclusivi", "esclusive",
 }
 
 # Espressioni banned multi-parola (case-insensitive).
@@ -149,7 +151,7 @@ PATTERNS = [
         r"|\bsia\s+se\s+\w+[^.\n]{1,60}\s+sia\s+se\s+\w+", re.I),
      "'che tu sia X o Y' — nomina tutti, atterra su nessuno"),
     ("copula avoidance", re.compile(
-        r"\b(?:offr(?:e|ono)\s+(?:un['a']?)\s+(?:esperienza|gamma|selezione|"
+        r"\b(?:offr(?:e|ono)\s+(?:un['’]\s*|una\s+)(?:esperienza|gamma|selezione|"
         r"varietà)"
         r"|garantisc(?:e|ono)\s+risultati"
         r"|fornisc(?:e|ono)\s+(?:una\s+soluzione|un\s+servizio\s+"
@@ -167,7 +169,7 @@ PATTERNS = [
         r"|inizi(?:a|ano)\s+a\s+prendere\s+forma"
         r"|dai\s+(?:una\s+prima|un['’]altra)\s+occhiata"
         r"|fa\s+(?:ancora\s+)?parte\s+dei\s+tuoi\s+programmi"
-        r"|aggiung(?:i|ilo)\s+[^.\n]{0,40}\s+al\s+tuo\s+itinerario)\b", re.I),
+        r"|aggiung(?:i|ilo)(?:\s+[^.\n]{0,40})?\s+al\s+tuo\s+itinerario)\b", re.I),
      "ponte generico — nomina occasione, oggetto e azione concreta"),
     ("specificita' apparente", re.compile(
         r"\b(?:informazioni\s+utili"
