@@ -221,9 +221,10 @@ Colonne: **Module | Cosa devi dire | Cosa far vedere | Note per Editor**
 - **Cosa far vedere:** indicazione visiva per il creator (vedi regole sotto).
   Puo' essere vuota se coincide con quanto ovvio dal parlato.
 - **Note per Editor:** qui va **sempre** il testo on-screen dell'hook, con la
-  dicitura `Testo on-screen:`, piu' eventuali indicazioni di editing (vedi
-  regole). Esempi visti: `Testo on-screen (IG response): "Non sapevo di poter
-  risparmiare cosi' tante tasse sul mio affitto breve"`, `Testo su sfondo: "Stai
+  dicitura `Testo on-screen:`. Per altre aggiunte applica le regole della
+  sezione [Note per Editor](#note-per-editor). Per una risposta a un commento
+  puoi scrivere `Testo on-screen (IG response): "Non sapevo di poter risparmiare
+  cosi' tante tasse sul mio affitto breve"`. Su uno sfondo puoi scrivere `Testo su sfondo: "Stai
   pagando il 20-30% al tuo property manager?"`.
 
 ### Righe di ricombinazione ("per editor")
@@ -260,12 +261,9 @@ Colonne: **Module | Selling Block | Cosa devi dire | Cosa far vedere | Note per 
   colorati). Un blocco puo' avere piu' tag (es. `Showcase` + `Handle objection`).
 - **Cosa devi dire:** il parlato di quel blocco.
 - **Cosa far vedere:** indicazione visiva per il creator (regole sotto).
-- **Note per Editor:** presente **solo quando serve**. Contiene testo on-screen
-  (`Testo on-screen: ...`) per evidenziare un problema/rischio/beneficio/feature,
-  ed eventuali indicazioni di editing (sfx, layout, grafiche).
-
-> La colonna "Note per Editor" nel body non e' obbligatoria riga per riga: si usa
-> nei punti dove un testo a schermo o un'istruzione di montaggio aggiunge valore.
+- **Note per Editor.** Indica la clip, l'overlay o lo split screen da aggiungere
+  secondo le regole della sezione [Note per Editor](#note-per-editor).
+  Lascia la cella vuota quando basta il girato del creator.
 
 ---
 
@@ -359,72 +357,31 @@ ammesso quando Matteo lo chiede esplicitamente o fornisce gli oggetti.
   verde per cio' che si aggiunge in camera. Sotto, una azione per riga. Non
   ripetere qui cio' che sta gia' in `Da fornire al team`.
 
-### Cosa NON va in "Cosa far vedere"
+## Note per Editor
 
-Non vanno qui: grafiche animate, motion graphics, testi che compaiono a
-schermo, split screen, transizioni, sfx, layout di editing, timing di post.
-Tutto questo e' lavoro dell'editor, va in **"Note per Editor"**.
+`[dichiarato: Matteo, 2026-12-18]` Compila la cella solo per queste aggiunte.
 
-Regola pratica: **se non lo puo' fare il creator con la sua camera in quel
-momento, non e' "Cosa far vedere"**.
+- Indica esattamente quale clip o testo deve comparire sopra il girato del
+  creator. Per un testo scrivi le parole da mostrare. Per una clip indica il
+  contenuto e il punto di inserimento, quando serve a individuarlo.
+  Se aggiungi una schermata di prodotto, indica quale schermata reale usare.
+- Proponi uno split screen per sostenere l'attenzione o un B-roll per rendere
+  il passaggio piu' facile da capire solo se il format ammette questi interventi.
+  Se il video deve sembrare un parlato spontaneo in camera, usa il girato del
+  creator per quel passaggio.
+- Se il Drive del brand e' disponibile, metti accanto all'istruzione i link
+  diretti alle clip gia' girate che l'editor puo' usare in quel punto.
 
-### Cosa NON va in "Note per Editor" (`dichiarato: Matteo, 2026-11-20`)
+Lascia la cella vuota quando basta il girato. Tieni il ragionamento negli
+appunti di scrittura e metti le istruzioni da eseguire in ripresa in
+`Cosa far vedere` (`dichiarato: Matteo, 2026-11-20`). Scrivi un'azione per riga.
 
-`Note per Editor` contiene solo azioni in post: selezione e montaggio delle
-clip, testo on-screen, sound design, grafica, transizioni, crop, timing. Tutto
-cio' che il creator deve predisporre o registrare (luce, velocita' del gesto,
-inquadratura, ambiente, setting) va in `Cosa far vedere`, anche se una riga
-sembra "tecnica". La cella editor puo' restare vuota: una riga senza lavoro in
-post non richiede una nota solo per riempirla.
-
-Esempio. `Riprendi una mano che applica il prodotto, con luce calda e gesto
-lento` va in `Cosa far vedere`. `Abbina questa clip a una macro precedente con
-uno stacco netto` va in `Note per Editor`.
-
-Anche le note per l'editor sono corte e schematiche, a capo dopo ogni frase
-(`[dichiarato: Matteo, 2026-11-20]`, regola completa in "Formattazione delle
-celle").
-
-Base: proposta del 2026-10-22 emersa lavorando su un brief video di un cliente
-(regola vincolante dei due ruoli), confermata da Matteo il 2026-11-20. Non e' ancora un controllo del linter: da
-confermare con Matteo se serve un controllo automatico su luce, inquadratura e
-setting nella colonna editor.
-
-Esempi:
-
-| Elemento | Dove va | Perche' |
-|---|---|---|
-| Creator indica una lavagna con due colonne scritte a mano | Cosa far vedere | Lo fa il creator in ripresa |
-| Barra animata che cresce da "3%" a "15,5%" a lato dello schermo | Note per Editor | E' motion graphic in post |
-| Screenshot mostrato sul laptop del creator (schermo acceso in ripresa) | Cosa far vedere | Il laptop c'e' sul set |
-| Screenshot messo in overlay dall'editor sopra la clip | Note per Editor | E' composizione in post |
-| Creator scrive numeri a mano su un blocco, zoom sui numeri | Cosa far vedere | Ripresa reale, lo zoom e' movimento camera |
-| Numeri che pulsano in bold on-screen | Note per Editor | E' motion in post |
-| Il presenter si ferma un beat sui riquadri, cerchia un punto sulla lavagna | Cosa far vedere | Lo fa chi recita in ripresa, anche se sembra un tempo di montaggio |
-
----
-
-## Note per Editor: regole (sono un'altra cosa)
-
-Le note per l'editor sono **diverse** dalle indicazioni visive per il creator.
-L'editor e' una persona diversa dal creator. Le note lo aiutano a migliorare
-l'editing in post-produzione: sfx, layout di schermo, testi on-screen, stile
-grafico.
-
-- Massima precisione con il minimo testo necessario.
-- Ordine consigliato quando serve: **Visual / B-roll > Text overlay > Motion >
-  Timing > Transition.**
-- Non descrivere cinematograficamente ogni secondo se non serve.
-- Quando il format usa un dispositivo visivo ricorrente (per esempio una chat
-  ricreata durante un dialogo), descrivi la regola una volta e indica dove
-  cambia o termina. Specifica se l'audio della battuta successiva anticipa il
-  taglio, senza duplicare l'istruzione in ogni riga.
-- Per screenshot, notifiche e schermate di prodotto, separa la ripresa del
-  creator dall'overlay dell'editor. Nomina l'asset da ricevere, chi lo fornisce
-  e se serve una versione reale e aggiornata. Non rappresentare come interfaccia
-  autentica una schermata ancora ipotetica.
-- Se la gag dipende da un silenzio o da una reazione, segnala il beat: il ritmo
-  veloce non richiede di eliminare ogni pausa.
+- Una reaction puo' richiedere `Mostra in split screen il passaggio in cui si
+  blocca la cerniera.` Se la clip e' gia' nel Drive, collega il file preciso.
+- Una battuta detta guardando in camera puo' bastare da sola. Lascia la cella
+  vuota anche se durante la scrittura hai annotato il motivo della battuta.
+- `Apri la cerniera in primo piano` e' un'istruzione da girare. Sta in
+  `Cosa far vedere`.
 
 ### Pattern per l'editor: overlay stack (una prova visiva per frase)
 
@@ -433,10 +390,10 @@ grafico.
 > `[dichiarato: Matteo, 2026-11-12]`. I tempi dipendono dal ritmo del parlato, non
 > sono una quota.
 
-Si usa nei format con creator in camera che parla (Educational, UGC) quando ogni
-frase ha qualcosa da mostrare. Va sempre in "Note per Editor", mai in "Cosa far
-vedere": il creator gira solo parlato e gesto d'uso, le immagini vengono da
-libreria, stock o AI.
+Si usa nei format che ammettono overlay (per esempio Educational e alcuni
+UGC), quando le immagini aiutano a capire cio' che si dice. Le aggiunte vanno
+in `Note per Editor`. Le riprese del parlato e del gesto d'uso vanno in
+`Cosa far vedere`.
 
 - **Segni.** Ogni segno compare come immagine in un angolo, sulla parola che lo
   dice, e resta a schermo. Al terzo segno ne sono visibili tre. Spariscono al

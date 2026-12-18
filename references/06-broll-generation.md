@@ -11,8 +11,9 @@ quando il format lo richiede davvero.
   parlato o la voce narrante. Nel brief si segna con `Clip a parte:` all'inizio
   della cella. Un gesto da fare mentre parla non porta etichetta
   `[dichiarato: Matteo, 2026-12-17]`.
-- **Note editor:** testo on-screen, effetti, layout, timing, transizioni e
-  montaggio. Non appartengono alla shot list creator.
+- **Note editor.** Indica il B-roll da inserire e collega la clip se e' gia'
+  disponibile nel Drive del brand. Vedi `03-output-contract.md`, sezione
+  "Note per Editor".
 
 Un visual non deve diventare automaticamente un B-roll. In un format raw, una
 persona che parla in camera puo essere il visual corretto per molti blocchi

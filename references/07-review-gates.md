@@ -57,8 +57,13 @@ chiedono conferma.
 ## Gate 1 - Format (contratto tabelle)
 
 **Linter:** `scripts/format-lint.py <draft>`
-**Reviewer indipendente:** non necessario (deterministico, solo tabelle).
+**Reviewer indipendente:** non richiesto.
 **Riferimento regole:** `references/03-output-contract.md`.
+
+**Controllo manuale delle note per l'editor.** Per ogni cella compilata,
+controlla che l'editor sappia quale clip o testo aggiungere. Verifica che split
+screen e B-roll siano adatti al format e che gli eventuali link aprano le clip
+indicate. Svuota le celle dove basta il girato del creator.
 
 **Bounce (finding):**
 - Header Tabella 1 diverso da `Module | Cosa devi dire | Cosa far vedere | Note per Editor`
