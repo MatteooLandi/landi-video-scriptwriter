@@ -87,6 +87,28 @@ Il tuo obiettivo è spostare il pubblico di un solo passo più vicino all'acquis
 ⚠️ Non puoi saltare avanti: portare un Unaware direttamente a Product-Aware lo confonde  
 ⚠️ Non puoi tornare indietro: ripresentare il problema a un Solution-Aware risulta offensivo
 
+### Sequenza del body per livello
+
+Fonte: skill GrowtHub `ad-writing`, `references/structures.md`, tabella "Awareness Level x Brief Structure" (`[dichiarato: GrowtHub, non Matteo]`). Si usa come scheletro del body. L'hook resta quello deciso nel sistema hook.
+
+| Livello | Cosa sa lo spettatore | Sequenza del body | Lunghezza |
+| ----- | ----- | ----- | ----- |
+| Unaware | Al massimo i sintomi, non la causa | Educate (rivela la causa, 1-2 scene) \> Agitate \> Discredit Alternative (la soluzione di superficie) \> Solution + Uniqueness \> Explanation + Showcase \> Benefit \> Social Proof \> Guarantee + Offer \> CTA | La più lunga |
+| Problem Aware | La causa | Agitate \> Discredit Alternative \> Solution + Uniqueness \> Explanation + Showcase \> Benefit \> Feature \> Social Proof \> Guarantee \> CTA + Offer | Lunga |
+| Solution Aware | La causa e la categoria di soluzione | Hook Discredit Alternative (la soluzione rivale) \> Solution + Uniqueness \> Explanation + Showcase \> Benefit \> Feature \> Social Proof \> Guarantee \> CTA + Offer | Media |
+| Product Aware | Il prodotto | Testimonial \> Explanation \> Benefit \> Feature \> Guarantee \> CTA + Offer | Breve |
+| Most Aware | Prodotto e offerta | Guarantee \> Offer \> CTA | La più breve |
+
+Tre regole valide a ogni livello (stessa fonte).
+
+* La spiegazione del meccanismo è quasi sempre obbligatoria, anche per il Solution Aware.
+* Il Discredit Alternative funziona a ogni livello e cambia solo il bersaglio: la soluzione di superficie per l'Unaware, la soluzione rivale per il Solution Aware.
+* La garanzia sta subito prima della CTA.
+
+Il Solution Aware salta problema e agitazione perché li conosce. Il blocco che regge lo script è la Uniqueness: se non c'è una differenza vera da dire, lo script non ha asse.
+
+Definizione di "problema" in questa fonte. Il problema è sempre la causa, mai i sintomi. Chi conosce i sintomi ma non la causa è Unaware. La tabella dei 5 livelli qui sopra usa invece "sa del problema" senza distinguere: in caso di dubbio, scrivi nelle note strategiche quale delle due definizioni hai applicato. `[da definire con Matteo]`
+
 ---
 
 # PARTE 2: ANATOMIA DELLO STILE DI SCRITTURA
@@ -2366,6 +2388,21 @@ Un framework in 4 fasi che ritarda l'introduzione del prodotto, costruendo prima
 * Format brevi (Ugly Ads, POV Ads sotto i 30 secondi)  
 * Pubblico Unaware che non ha ancora provato alternative  
 * Prodotti semplici senza differenziazione tecnica
+
+**Prima di usarla, tre domande** `[proposta di Claude, 2026-12-19]`
+
+1. Il format dura almeno 60 secondi?
+2. Lo spettatore ha già provato una soluzione che non ha funzionato?
+3. Il prodotto ha una differenza tecnica verificabile, e hai 2-3 difetti reali dei concorrenti (dalle recensioni) che quella differenza risolve?
+
+Tre sì, usa il Bridge Educativo. Un no, usa la sequenza base del Solution Aware (sez. 1.3): hook Discredit Alternative, Solution + Uniqueness, Explanation + Showcase, prova, garanzia, CTA.
+
+Casi in cui non va (esempi illustrativi).
+
+* Ad da 20 secondi per uno scaldabiberon portatile. Con quel tempo si dà il discredit nell'hook e la Uniqueness, e tre criteri in fila occuperebbero metà del video.
+* Crema uguale alle altre ma più economica. I criteri varrebbero anche per i concorrenti e la catena si rompe. Lavora l'offerta, non il meccanismo.
+* Spettatore che non ha mai provato alternative. "So cosa stai pensando, ho già provato" suona falso, perché è un Problem Aware.
+* Nessun difetto reale dei concorrenti nelle recensioni. Non inventarli, usa il discredit semplice.
 
 **Principio psicologico**  
  Quando lo spettatore accetta i criteri della Fase 3, rifiutare il prodotto nella Fase 4 crea dissonanza cognitiva, perché il prodotto è l'unica cosa che soddisfa i criteri che ha appena accettato. È una forma avanzata di Accordo Progressivo (vedi 2.7, Tecnica 4).
