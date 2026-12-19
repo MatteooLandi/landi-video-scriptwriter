@@ -42,6 +42,9 @@ esplicito prima di compilare visual, note per l'editor, B-roll e Notion.
 4. Script != testo on-screen. Il testo on-screen va in "Note per Editor" con la
    dicitura "Testo on-screen:".
 5. Ogni hook ha sempre il suo testo on-screen, diverso dal parlato.
+5a. `Note per Editor` contiene solo le aggiunte visive utili al format e i link
+    alle clip riutilizzabili. Lascia vuota la cella quando basta il girato.
+    Applica `references/03-output-contract.md`, sezione "Note per Editor".
 6. Producibilita' prima di tutto. Never write production-blind.
 6a. Per prove visive e metafore, props quotidiani facili da reperire come
     bicchieri, acqua, monete, carta e post-it. Indica quantita' e gesti

@@ -2081,11 +2081,9 @@ fa cosa rende la scena visualizzabile per il creator. *Universale.*
 8\. **Le imperfezioni parlate vanno segnalate quando sono scritte foneticamente
 compresse.** Intercalari, doppioni ("sì sì"), frasi che si aggiustano a metà
 aumentano la naturalezza (vedi principio 13 in `02-writing-principles.md`). Ma
-se le scrivi come suonano ("sisì", "vabbè-dai") aggiungi una nota di delivery
-in "Note per Editor" (tono, velocità, enfasi): senza quella nota l'attore o il
-doppiatore non sa se è un refuso o una scelta, e il brief smette di essere
-eseguibile senza interpretazione (principio 8). *Universale ovunque ci sia una
-voce recitata o doppiata.*
+se le scrivi come suonano ("sisì", "vabbè-dai") indica a chi recita o doppia
+come dirle (tono, velocità, enfasi). *Universale ovunque ci sia una voce
+recitata o doppiata.*
 
 9\. **Un turno comico può chiudersi con un tag retorico sarcastico** ("Chissà
 perché!", "Certo, come no.") per dare un mini punchline alla battuta.

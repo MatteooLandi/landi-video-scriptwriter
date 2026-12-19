@@ -330,6 +330,9 @@ Questi vincono su tutto il resto. Dettaglio in `references/02-writing-principles
   "Testo on-screen:".
 - **Hook = sempre testo on-screen.** Ogni hook ha un testo a schermo, diverso
   dal parlato.
+- **Note per Editor.** Indica solo le aggiunte visive utili al format e i link
+  alle clip riutilizzabili. Lascia vuota la cella quando basta il girato.
+  Applica `references/03-output-contract.md`, sezione "Note per Editor".
 - **Producibilita' prima di tutto.** Uno script performante che non si puo'
   produrre bene non e' performante. Considera creator, take, location, attori,
   materiale, B-roll, budget editing, turnaround.

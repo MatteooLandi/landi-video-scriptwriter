@@ -51,6 +51,10 @@ Regola dei numeri:
   il 2026-12-10]`.
 
 ### Changed
+- docs(brief): le note per l'editor indicano le clip o i testi da aggiungere,
+  gli split screen e i B-roll adatti al format, e i link a clip gia' presenti
+  nel Drive del brand. La cella resta vuota quando basta il girato del creator.
+  `[dichiarato: Matteo, 2026-12-18]`.
 - docs(voice): le tre proposte del 2026-11-20 riviste con Matteo il 2026-12-17
   (`dichiarato: Matteo, 2026-12-17`). (1) Passaggio performer del gate Voice
   tenuto, con rimando a `11-italiano-parlato.md` per i calchi. (2) R8 su modali
