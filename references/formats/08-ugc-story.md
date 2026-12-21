@@ -13,7 +13,7 @@ Un video in stile UGC che non si limita a parlare del prodotto, ma racconta una 
 | Auto-selezione del pubblico | Chi si riconosce nella storia è il cliente perfetto |
 | Engagement più alto | Le storie mantengono l'attenzione meglio delle demo |
 
-Principio psicologico: Narrative Engagement — il cervello è programmato per seguire storie. Una storia ben raccontata bypassa le difese razionali.
+Principio psicologico: Narrative Engagement, il cervello è programmato per seguire storie. Una storia ben raccontata bypassa le difese razionali.
 
 ### Differenza tra UGC Tradizionale e Story UGC
 
@@ -75,7 +75,7 @@ Visual: Creator serena, luce naturale, ambiente accogliente
 
 scrollavo per 30 minuti e iniziavo la giornata già ansiosa."
 
-Visual: Reenactment — sveglia, prende telefono, espressione stressata
+Visual: Reenactment, sveglia, prende telefono, espressione stressata
 
 \[INTEGRAZIONE PRODOTTO \- 10 sec\]
 

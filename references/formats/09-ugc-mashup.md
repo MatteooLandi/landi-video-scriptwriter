@@ -14,7 +14,7 @@ Un video montato unendo tanti piccoli spezzoni di diversi video UGC.
 | Facile da testare | Puoi creare decine di varianti testando hook, messaggi e combinazioni diverse |
 | Scalabilità | Una volta che hai il contenuto, puoi creare infinite varianti |
 
-Principio psicologico: Social Proof Amplification — vedere molte persone diverse che approvano qualcosa attiva il bias del "bandwagon effect" (effetto carrozzone).
+Principio psicologico: Social Proof Amplification, vedere molte persone diverse che approvano qualcosa attiva il bias del "bandwagon effect" (effetto carrozzone).
 
 ### Differenza tra Mashup Ads e UGC Mashup
 
@@ -137,11 +137,11 @@ Durata totale: 47 secondi
 
 Selezione Clip:
 
-* Scegli le clip migliori — Momenti più autentici e d'impatto  
-* Varia i creator — Età, genere, background diversi \= pubblico più ampio  
-* Ritmo veloce — Cambia clip ogni 2-4 secondi  
-* Hook fortissimo — La prima clip deve essere la più coinvolgente  
-* Audio chiaro — Ogni clip deve essere comprensibile
+* Scegli le clip migliori. Momenti più autentici e d'impatto  
+* Varia i creator. Età, genere, background diversi \= pubblico più ampio  
+* Ritmo veloce. Cambia clip ogni 2-4 secondi  
+* Hook fortissimo. La prima clip deve essere la più coinvolgente  
+* Audio chiaro. Ogni clip deve essere comprensibile
 
 Editing:
 

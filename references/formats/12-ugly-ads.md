@@ -15,7 +15,7 @@ Annunci a bassa fedeltà, dall'aspetto volutamente non professionale, che sembra
 | Pattern interrupt | L'aspetto "amatoriale" ferma lo scroll |
 | Riduzione reattanza | Non attivano le difese "è pubblicità" |
 
-Principio psicologico: Fluency Paradox — ciò che è troppo perfetto attiva sospetto. Ciò che è imperfetto ma chiaro viene percepito come autentico.
+Principio psicologico: Fluency Paradox, ciò che è troppo perfetto attiva sospetto. Ciò che è imperfetto ma chiaro viene percepito come autentico.
 
 ### Tipologie di Ugly Ads
 

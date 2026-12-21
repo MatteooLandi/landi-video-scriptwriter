@@ -14,7 +14,7 @@ Video Sales Letter in formato educativo con una figura autorevole (medico, esper
 | Elevano la percezione del brand | Posizionamento come thought leader |
 | Superano obiezioni tecniche | Spiegazioni dettagliate riducono scetticismo |
 
-Principio psicologico: Trust Transfer — gli spettatori trasferiscono la credibilità dell'esperto sul prodotto. Se l'esperto è credibile, il prodotto lo diventa automaticamente.
+Principio psicologico: Trust Transfer, gli spettatori trasferiscono la credibilità dell'esperto sul prodotto. Se l'esperto è credibile, il prodotto lo diventa automaticamente.
 
 ### Come Funziona
 

@@ -3,7 +3,7 @@
 Guida per chi contribuisce alla skill `landi-video-scriptwriter`.
 
 Al momento la skill ha un unico maintainer (Matteo). Questo documento serve per
-quando il team crescera' — cosi' chi entra sa esattamente come muoversi senza
+quando il team crescera', cosi' chi entra sa esattamente come muoversi senza
 dover chiedere.
 
 ---
@@ -28,13 +28,13 @@ qualsiasi cosa.
 
 ## Branching
 
-- **`main`** — sempre stabile. Ogni commit su main deve passare CI.
-- **`feature/<breve-descrizione>`** — nuova feature retro-compatibile (nuovo
+- **`main`**, sempre stabile. Ogni commit su main deve passare CI.
+- **`feature/<breve-descrizione>`**, nuova feature retro-compatibile (nuovo
   format, nuovo linter, nuovo reference).
-- **`fix/<breve-descrizione>`** — bugfix, tuning, typo, aggiornamento fixture.
-- **`docs/<breve-descrizione>`** — modifiche solo a README/CHANGELOG/CONTRIBUTING
+- **`fix/<breve-descrizione>`**, bugfix, tuning, typo, aggiornamento fixture.
+- **`docs/<breve-descrizione>`**, modifiche solo a README/CHANGELOG/CONTRIBUTING
   o commenti.
-- **`refactor/<breve-descrizione>`** — split file, riorganizzazione, senza
+- **`refactor/<breve-descrizione>`**, split file, riorganizzazione, senza
   cambio di comportamento.
 
 Un branch = una PR = una feature/fix. Niente branch giganti che toccano tutto.

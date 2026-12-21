@@ -78,7 +78,7 @@ stesso output.
 
 ## Uso in ChatGPT / Gemini / interfacce web
 
-Le web-UI non hanno filesystem. Serve un **bundle** — skill + reference +
+Le web-UI non hanno filesystem. Serve un **bundle**, skill + reference +
 brand-context concatenati in un unico documento markdown.
 
 Il bundle NON e' in questo repo (evita duplicazione). E' generato on-demand da
@@ -107,7 +107,7 @@ Il file `verbatim.md` (linguaggio reale dell'audience) e' la fonte primaria per
 hook, pain, obiezioni, desideri e claim. Senza verbatim la skill genera con
 warning "illustrativo".
 
-**Dati brand reali NON vanno committati qui** — vanno nel loro brand workspace
+**Dati brand reali NON vanno committati qui**, vanno nel loro brand workspace
 dentro `landi-brain/brands/<nome>/brand-context/` (gitignored).
 
 ---
@@ -116,12 +116,12 @@ dentro `landi-brain/brands/<nome>/brand-context/` (gitignored).
 
 Ogni output passa per **4 gate** (dettaglio in `references/07-review-gates.md`):
 
-1. **Format** — `scripts/format-lint.py`: contratto tabellare Notion.
-2. **Hook** — `scripts/hook-lint.py`: 3 hook + 2 corti, on-screen text, no brand-3s,
+1. **Format**, `scripts/format-lint.py`: contratto tabellare Notion.
+2. **Hook**, `scripts/hook-lint.py`: 3 hook + 2 corti, on-screen text, no brand-3s,
    diversita'.
-3. **Voice** — `scripts/voice-lint.py` + `voice-reviewer-landi` (sub-agent):
+3. **Voice**, `scripts/voice-lint.py` + `voice-reviewer-landi` (sub-agent):
    AI-writing tells, scoring E-R-C.
-4. **Grounding** — `scripts/grounding-check.py` + `grounding-reviewer-landi`
+4. **Grounding**, `scripts/grounding-check.py` + `grounding-reviewer-landi`
    (sub-agent): fact vs flavor, tracciamento verbatim.
 
 Un **Stop hook** (`.claude/hooks/gate-check.py`) in advisory mode segnala brief

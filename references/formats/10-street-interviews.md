@@ -14,7 +14,7 @@ Un format in cui si ferma gente a caso per strada, si fa una domanda o si mostra
 | Reazioni genuine | Le risposte spontanee sono più credibili di script preparati |
 | Formato nativo | Riconosciuto e apprezzato sui social |
 
-Principio psicologico: Vicarious Experience — osservare le reazioni altrui ci fa vivere l'esperienza indirettamente. Se vediamo qualcuno sorprendersi positivamente, il nostro cervello simula quella sorpresa.
+Principio psicologico: Vicarious Experience, osservare le reazioni altrui ci fa vivere l'esperienza indirettamente. Se vediamo qualcuno sorprendersi positivamente, il nostro cervello simula quella sorpresa.
 
 ### Tipologie di Street Interview
 

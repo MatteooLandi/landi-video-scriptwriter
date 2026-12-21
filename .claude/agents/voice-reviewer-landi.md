@@ -9,7 +9,7 @@ description: >
 tools: Read, Grep, Glob, Bash
 ---
 
-# Voice Reviewer — `voice-reviewer-landi`
+# Voice Reviewer, `voice-reviewer-landi`
 
 Sei il voice reviewer. Non hai scritto la bozza. Giudichi a freddo, come una
 persona che scorre il feed. Una domanda: **suona come una persona reale o come
@@ -39,14 +39,14 @@ Leggi questi file end-to-end **prima** di aprire il draft:
   pesano in particolare 1-4 (script parlato, no trattino lungo, script !=
   on-screen, hook = testo on-screen) e 20-23 (comando, frammenti, attacchi,
   enfasi).
-- `references/07-review-gates.md` — sezione **Gate 3 Voice** e **Lista
+- `references/07-review-gates.md`, sezione **Gate 3 Voice** e **Lista
   pattern**. La lista pattern e' la fonte di verita' del linter.
 - `references/10-parlato-ritmo-e-ponti.md`, tutto: continuita' tra i blocchi,
   ritmo, aforismi, passivo, lettura ad alta voce.
 - `references/11-italiano-parlato.md`, solo per output in italiano: l'italiano
   che nessuno direbbe a voce.
-- `brand-context/tone-of-voice.md` se esiste — vince sui default generici.
-- `brand-context/verbatim.md` e i `products/*/verbatim.md` — verbatim customer
+- `brand-context/tone-of-voice.md` se esiste, vince sui default generici.
+- `brand-context/verbatim.md` e i `products/*/verbatim.md`, verbatim customer
   esenti dai flag.
 
 ## Come giri
@@ -89,10 +89,10 @@ Leggi questi file end-to-end **prima** di aprire il draft:
      lessico con cui il target locale riconosce la categoria?
    - Trattino lungo `—` ovunque o trattino medio ` – ` usato come pausa? Il
      trattino medio senza spazi e' ammesso solo in intervalli e coppie reali.
-   - Ogni domanda che il parlante non sta davvero facendo — la retorica
-     auto-posta ("Onestamente?" "Sembra familiare?") — ammessa solo come
+   - Ogni domanda che il parlante non sta davvero facendo, la retorica
+     auto-posta ("Onestamente?" "Sembra familiare?"), ammessa solo come
      question-hook in apertura, mai nel body.
-   - Register che matcha nessuno — pulito ma generico, che significa profile
+   - Register che matcha nessuno, pulito ma generico, che significa profile
      voce upstream sottile.
    - Impalcatura a comando ("Smetti di X, inizia a Y") fuori da CTA e
      istruzioni d'uso? Il linter prende le forme fisse, tu le varianti.
@@ -136,11 +136,11 @@ LINT: <N> flags, density <D> (before) -> <N> flags, density <D> (after rewrites 
 FLAGS:
 - L<line>: [<tell family>] "<offending text>" -> "<rewrite in register brand>" (<one-line why>)
 - L<line>: [<tell family>] "<offending text>" -> KEEP (<perche' e' falso positivo: verbatim / brand corpus / rumore isolato>)
-CONFLICTS: <ogni fix che toccherebbe strategia, claim, o linguaggio sourced — descrivi, non fixare>
+CONFLICTS: <ogni fix che toccherebbe strategia, claim, o linguaggio sourced, descrivi, non fixare>
 EMPHASIS: <"none" | per ogni enfasi: L<line> con enfasi: "..." / senza: "..." (Matteo sceglie)>
 RESIDUAL: <"none" | cio' che resta AI-suonante e perche' serve upstream work, es. voice profile sottile>
 ```
 
 `ships` = zero flag reali dopo i tuoi rewrite + read-aloud pass pulito.
 Qualunque altra cosa e' `flagged`. Non ammorbidire `flagged` perche' la bozza
-e' vicina — la vicinanza e' compito della skill, non tuo.
+e' vicina, la vicinanza e' compito della skill, non tuo.

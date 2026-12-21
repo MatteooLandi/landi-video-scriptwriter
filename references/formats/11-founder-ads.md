@@ -14,7 +14,7 @@ Un video che racconta la storia del fondatore e di come è nato il brand.
 | Trust immediato | Il fondatore che "ci mette la faccia" genera credibilità |
 | Emotional depth | Le storie personali creano connessione emotiva profonda |
 
-Principio psicologico: Founder Effect — i consumatori si fidano di più di brand con una storia personale autentica. Il fondatore diventa il volto umano del brand.
+Principio psicologico: Founder Effect, i consumatori si fidano di più di brand con una storia personale autentica. Il fondatore diventa il volto umano del brand.
 
 ### Quando Usare Founder Ads
 
@@ -81,7 +81,7 @@ Niente funzionava. O mi addormentavo e mi svegliavo dopo 2 ore,
 
 o restavo sveglio tutta la notte."
 
-Visual: B-roll — pillole, notti insonni, frustrazione
+Visual: B-roll, pillole, notti insonni, frustrazione
 
 \[AGITAZIONE \- 8 sec\]
 

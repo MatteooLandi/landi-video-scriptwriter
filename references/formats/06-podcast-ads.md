@@ -5,12 +5,12 @@
 Format che replica l'estetica e la dinamica di un podcast: due o tre
 speaker/soggetti che discutono del prodotto in modo apparentemente spontaneo.
 
-Le regole di scrittura dello script (selling blocks, alternanza, gestione obiezioni) sono **le stesse** in entrambe le varianti. Cambia solo la parte produttiva/registica — chi o cosa interpreta lo script:
+Le regole di scrittura dello script (selling blocks, alternanza, gestione obiezioni) sono **le stesse** in entrambe le varianti. Cambia solo la parte produttiva/registica, chi o cosa interpreta lo script:
 
 1. **Reale**: studio di registrazione vero, attori/host reali, ambiente semi-professionale con microfoni visibili.
-2. **Fake**: soggetti generati con AI o animati, palesemente non umani/non reali — personaggi AI, due oggetti che parlano tra loro, il villain del brand/prodotto che prende voce, o altre animazioni. Non finge di essere reale: gioca sul contrasto tra soggetto assurdo e messaggio credibile.
+2. **Fake**: soggetti generati con AI o animati, palesemente non umani/non reali, personaggi AI, due oggetti che parlano tra loro, il villain del brand/prodotto che prende voce, o altre animazioni. Non finge di essere reale: gioca sul contrasto tra soggetto assurdo e messaggio credibile.
 
-Il tono/registro (formale vs ultra-colloquiale) e il tipo di hook (chiaro vs in medias res) si scelgono in base a soggetti, stile e target — non sono legati alla variante Reale/Fake in sé.
+Il tono/registro (formale vs ultra-colloquiale) e il tipo di hook (chiaro vs in medias res) si scelgono in base a soggetti, stile e target, non sono legati alla variante Reale/Fake in sé.
 
 ### Perché Funziona
 
@@ -24,9 +24,9 @@ Il tono/registro (formale vs ultra-colloquiale) e il tipo di hook (chiaro vs in 
 
 Principi psicologici:
 
-* **Format Familiarity** (entrambe le varianti) — il cervello abbassa le difese quando riconosce un formato familiare e non pubblicitario.
-* **Eavesdropping Effect** (se il hook è in medias res) — ascoltare una conversazione "non per noi" aumenta l'attenzione.
-* **Pattern Interrupt** (variante Fake con soggetti palesemente artificiali) — l'assurdità del soggetto (un oggetto che parla, il villain del prodotto) cattura attenzione mentre il messaggio resta credibile perché segue le regole del dialogo naturale.
+* **Format Familiarity** (entrambe le varianti), il cervello abbassa le difese quando riconosce un formato familiare e non pubblicitario.
+* **Eavesdropping Effect** (se il hook è in medias res), ascoltare una conversazione "non per noi" aumenta l'attenzione.
+* **Pattern Interrupt** (variante Fake con soggetti palesemente artificiali), l'assurdità del soggetto (un oggetto che parla, il villain del prodotto) cattura attenzione mentre il messaggio resta credibile perché segue le regole del dialogo naturale.
 
 ### Le Due Varianti Produttive
 
@@ -35,7 +35,7 @@ Principi psicologici:
 | Reale | Studio vero, attori/host reali, microfoni visibili | Trust building, traffico freddo, target che valorizza credibilità umana |
 | Fake (AI/Animata) | Personaggi AI, oggetti animati che dialogano, villain del brand/prodotto, altre animazioni palesemente finte | Pattern interrupt, contenuti nativi social, produzione a basso costo/scala, target che reagisce a formati ironici/assurdi |
 
-Nota: non produrre la variante Fake cercando di *sembrare* reale (niente studio finto, niente finta spontaneità recitata) — l'artificialità è dichiarata ed è parte dell'hook.
+Nota: non produrre la variante Fake cercando di *sembrare* reale (niente studio finto, niente finta spontaneità recitata), l'artificialità è dichiarata ed è parte dell'hook.
 
 ### Come Funziona
 
@@ -51,8 +51,8 @@ meccanica:
 
 Apertura (indipendente dalla variante):
 
-* **Hook chiaro** — vedi tabella tipologie sotto (Intrigue, Benefit, Desired Outcome, Problem)
-* **In medias res / mid-conversation** — es. "...e poi mi ha detto di provare questa cosa..." — sfrutta l'eavesdropping effect, utile sia con attori reali sia con soggetti AI/animati
+* **Hook chiaro**, vedi tabella tipologie sotto (Intrigue, Benefit, Desired Outcome, Problem)
+* **In medias res / mid-conversation**, es. "...e poi mi ha detto di provare questa cosa...", sfrutta l'eavesdropping effect, utile sia con attori reali sia con soggetti AI/animati
 
 Regola d'oro: battute brevi (1-2 frasi), alternanza costante, zero monologhi.
 
@@ -143,7 +143,7 @@ Prima di chiudere il copione, rispondi:
 | Elemento | Descrizione | Importanza |
 | ----- | ----- | ----- |
 | Soggetti | Due o tre personaggi AI-generated, oggetti animati, villain del brand, character design coerente col brand | Definisce il pattern interrupt |
-| Setting | Libero, non serve uno studio — la coerenza è nello stile visivo/animazione | Meno vincoli produttivi, più scalabile |
+| Setting | Libero, non serve uno studio, la coerenza è nello stile visivo/animazione | Meno vincoli produttivi, più scalabile |
 | Segnale "podcast" | Microfoni stilizzati o iconografia podcast anche su soggetto animato/oggetto | Ancora il formato al genere riconoscibile |
 | Tono visivo | Palesemente artificiale, non cerca di ingannare | Gioca sul contrasto assurdo/credibile |
 
@@ -192,7 +192,7 @@ Essere vaghi uccide le conversioni. Essere specifici rende lo script reale, rico
 
 | Brand | Principio chiave | Applicazione |
 | ----- | ----- | ----- |
-| Eight (materasso) | Linguaggio audace come prova sociale | "It's a f***ing game changer" — approvazione diffusa, impatto amplificato dal tono tabù |
+| Eight (materasso) | Linguaggio audace come prova sociale | "It's a f***ing game changer", approvazione diffusa, impatto amplificato dal tono tabù |
 | Just Thrive (integratore) | Approccio educativo | Spiega la scienza (nervo vago) prima di vendere, costruisce curiosità e credibilità |
 | Snow (sbiancamento denti) | Storia personale come hook | Il percorso dello speaker cattura attenzione prima ancora del prodotto |
 | Bettersleep (app) | Myth-busting | Sfida una credenza comune (8 ore di sonno) per rompere il pattern e catturare attenzione |
@@ -216,13 +216,13 @@ Essere vaghi uccide le conversioni. Essere specifici rende lo script reale, rico
 
 ---
 
-## Esempio Completo 1 — Hook Chiaro (adatto a variante Reale o Fake)
+## Esempio Completo 1, Hook Chiaro (adatto a variante Reale o Fake)
 
 Prodotto generico: Integratore naturale per cani
 
 Target Audience: Dog owners
 Main Angle: Trattamento perfetto per cani che masticano aggressivamente
-Format: Podcast con 2 speaker (A: Brandon, B: Ceri) — script identico sia con attori reali sia con soggetti AI/animati coerenti col brand
+Format: Podcast con 2 speaker (A: Brandon, B: Ceri), script identico sia con attori reali sia con soggetti AI/animati coerenti col brand
 
 [HOOK - 4 varianti da testare]
 
@@ -230,13 +230,13 @@ H1 - INTRIGUE
 
 A: "Questi non sono come i normali snack per cani"
 
-Visual: Yak chews — Headline: "Snack premium a lunga durata"
+Visual: Yak chews, Headline: "Snack premium a lunga durata"
 
 H2 - BENEFIT
 
 A: "Il mio modo preferito di viziare il mio cane Jack è dargli snack"
 
-Visual: Foto del cane — Headline: "Mostra amore al tuo cane"
+Visual: Foto del cane, Headline: "Mostra amore al tuo cane"
 
 H3 - DESIRED OUTCOME
 
@@ -248,7 +248,7 @@ H4 - INTRIGUE
 
 A: "Il mio cane Jack non ne ha mai abbastanza di questi nuovi yak chews aromatizzati"
 
-Visual: Foto del cane — Headline: "La scelta preferita dai padroni"
+Visual: Foto del cane, Headline: "La scelta preferita dai padroni"
 
 [BODY - Dialogo Alternato]
 
@@ -256,19 +256,19 @@ Visual: Foto del cane — Headline: "La scelta preferita dai padroni"
 
 B: "Luna è una masticatrice aggressiva, e gli snack che le do durano tipo 15 minuti."
 
-Visual: Cane con yak chew — Introduce il pain point
+Visual: Cane con yak chew, Introduce il pain point
 
 #2 - FEATURE + SOLUTION
 
 A: "Beh, a differenza di altri snack, questo riesce a durare oltre una settimana"
 
-Visual: Yak chew — Soluzione diretta
+Visual: Yak chew, Soluzione diretta
 
 #3 - HANDLE OBJECTION
 
 B: "Oh davvero? Ma è sicuro? Ho paura che possa farsi male"
 
-Visual: Espressione preoccupata — Obiezione naturale sulla sicurezza
+Visual: Espressione preoccupata, Obiezione naturale sulla sicurezza
 
 #4 - BENEFIT + FEATURE + HANDLE OBJECTION
 
@@ -276,17 +276,17 @@ A: "Questo snack non si scheggia affatto. La terrà intrattenuta in modo sicuro 
 
 quindi non preoccuparti!"
 
-Visual: Close-up yak chew — Rassicurazione completa
+Visual: Close-up yak chew, Rassicurazione completa
 
 #5 - REACTION
 
 B: "È fantastico"
 
-Visual: Reazione positiva — Transizione
+Visual: Reazione positiva, Transizione
 
 #6 - PROBLEM
 
-A: "E posso chiederti—come odora l'alito di Luna?"
+A: "E posso chiederti, come odora l'alito di Luna?"
 
 Visual: Introduce nuovo pain point
 
@@ -302,7 +302,7 @@ A: "Beh, questo snack rimuove anche tartaro e placca,
 
 quindi non soffrirà più di alito cattivo"
 
-Visual: Denti puliti — Beneficio inaspettato
+Visual: Denti puliti, Beneficio inaspettato
 
 #9 - BENEFIT + FEATURE
 
@@ -310,7 +310,7 @@ A: "È facile da digerire, viene in diversi gusti,
 
 ed è la mia raccomandazione principale per qualsiasi padrone di cane"
 
-Visual: Yak chews aromatizzati — Stack di benefici
+Visual: Yak chews aromatizzati, Stack di benefici
 
 #10 - VERBALIZED DESIRE
 
@@ -324,7 +324,7 @@ Visual: Reazione che rispecchia lo spettatore
 
 A: "Sono scontati del 15%!"
 
-Visual: CTA + incentivo — Chiusura con offerta
+Visual: CTA + incentivo, Chiusura con offerta
 
 Durata totale: 65 secondi
 
@@ -332,16 +332,16 @@ Durata totale: 65 secondi
 
 Perché funziona:
 
-1. Alternanza costante — Nessun monologo, ogni battuta è breve (1-2 frasi)
-2. B rappresenta lo spettatore — Esprime dubbi, obiezioni e reazioni che il pubblico ha in mente
-3. A è l'autorità gentile — Non vende aggressivamente, risponde con naturalezza
-4. Gestione obiezioni integrata — "È sicuro?" viene affrontata prima che lo spettatore la pensi
-5. Benefici inaspettati — Il passaggio da "durata" a "alito fresco" sorprende e aggiunge valore
-6. Chiusura con desiderio — "Ne ho bisogno" verbalizza ciò che lo spettatore dovrebbe sentire
+1. Alternanza costante. Nessun monologo, ogni battuta è breve (1-2 frasi)
+2. B rappresenta lo spettatore. Esprime dubbi, obiezioni e reazioni che il pubblico ha in mente
+3. A è l'autorità gentile. Non vende aggressivamente, risponde con naturalezza
+4. Gestione obiezioni integrata, "È sicuro?" viene affrontata prima che lo spettatore la pensi
+5. Benefici inaspettati. Il passaggio da "durata" a "alito fresco" sorprende e aggiunge valore
+6. Chiusura con desiderio, "Ne ho bisogno" verbalizza ciò che lo spettatore dovrebbe sentire
 
 ---
 
-## Esempio Completo 2 — Hook In Medias Res (adatto a variante Reale o Fake)
+## Esempio Completo 2, Hook In Medias Res (adatto a variante Reale o Fake)
 
 Prodotto generico: Software di gestione progetti
 

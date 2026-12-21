@@ -169,10 +169,10 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
       (`references/10-parlato-ritmo-e-ponti.md` R10). Riscrivi prima dei linter.
       Esito nella ricevuta Voice: `Lettura ad alta voce: eseguita su N blocchi,
       M riscritti`.
-   a. `python3 scripts/format-lint.py <draft>` — contratto tabelle.
-   b. `python3 scripts/hook-lint.py <draft> .` — regole hook.
-   c. `python3 scripts/voice-lint.py <draft>` — tell AI meccanici.
-   d. `python3 scripts/grounding-check.py <draft> .` — fact vs flavor.
+   a. `python3 scripts/format-lint.py <draft>`. Contratto tabelle.
+   b. `python3 scripts/hook-lint.py <draft> .`. Regole hook.
+   c. `python3 scripts/voice-lint.py <draft>`. Tell AI meccanici.
+   d. `python3 scripts/grounding-check.py <draft> .`. Fact vs flavor.
    e. Spawn insieme `grounding-reviewer-landi` e `voice-reviewer-landi` (agent,
       contesto fresco). Se uno dei due cambia o rimanda indietro una riga,
       l'altro la rilegge.

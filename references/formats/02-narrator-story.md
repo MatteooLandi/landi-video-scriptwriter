@@ -17,7 +17,7 @@ Un formato narrativo con voiceover esterna (narratore) che racconta la storia di
 | Gestione obiezioni organica | Lo scetticismo viene espresso da un attore, risolto dall'altro |
 | Emotional engagement | La storia attiva empatia e identificazione |
 
-Principio psicologico: Narrative Transportation — quando siamo immersi in una storia, le nostre difese cognitive si abbassano e diventiamo più persuadibili.
+Principio psicologico: Narrative Transportation, quando siamo immersi in una storia, le nostre difese cognitive si abbassano e diventiamo più persuadibili.
 
 ### Perché 2 Attori Sono Superiori a 1
 
@@ -101,7 +101,7 @@ Psicologia: Curiosity Gap \+ Hope Injection
 
 #### Fase 4: Dialogo di Scoperta
 
-Il protagonista non accetta tutto subito — rappresenta lo scetticismo dello spettatore.
+Il protagonista non accetta tutto subito, rappresenta lo scetticismo dello spettatore.
 
 Esempio:
 
@@ -270,7 +270,7 @@ Hook 5	Problem	N: This is Julie, she can transform anyone's skin in 60 minutes. 
 
 Body
 
-Body 1	Desired Outcome	C: It’s my dream—to have my own clients.
+Body 1	Desired Outcome	C: It’s my dream, to have my own clients.
 
 Body 2	Problem	N: She’s stuck and doesn’t know where to start. She’s been saying she’ll go solo for a year now... and still hasn’t done it.
 
@@ -280,11 +280,11 @@ Body 4	Problem	N: Really? Online videos? The truth is, she feels lost. She lacks
 
 Body 5		C: That sounds sad… but it’s true.
 
-Body 6	Feature,Solution	N: Then Julie found the Foundation Membership—the only course designed to help estheticians launch their solo business with confidence, attract their first 10 clients, and get real, tangible results within a supportive, inspiring community. She had never seen anything like it.
+Body 6	Feature,Solution	N: Then Julie found the Foundation Membership, the only course designed to help estheticians launch their solo business with confidence, attract their first 10 clients, and get real, tangible results within a supportive, inspiring community. She had never seen anything like it.
 
 Body 7	Handle objection	C: Wait, does it include financial and marketing advice?
 
-Body 8	Feature	N: Everything\! Marketing visibility, direction, branding, studio setup, support, how to price your services, sales and consulting training, mindset, confidence—you name it.
+Body 8	Feature	N: Everything\! Marketing visibility, direction, branding, studio setup, support, how to price your services, sales and consulting training, mindset, confidence, you name it.
 
 Body 9	Handle objection	C: Amazing\! But does it offer real-time feedback?
 
@@ -302,7 +302,7 @@ Hook 2	Problem	N: Ella es Daniela, y es una mujer muy insegura, ya que sufre de 
 
 Hook 3	Problem	N: Daniela sueña con tener un ciclo regular, pero el síndrome de ovario poliquístico no se lo permite
 
-Hook 4	Problem	N: Daniela tiene SOP, y por si no sabes qué es, significa síndrome de ovario poliquístico — o sea, un desequilibrio en las hormonas
+Hook 4	Problem	N: Daniela tiene SOP, y por si no sabes qué es, significa síndrome de ovario poliquístico, o sea, un desequilibrio en las hormonas
 
 Body  
 Body 1	Problem	N: Aparte, siempre tiene poca energía y su metabolismo es como el de una tortuga.

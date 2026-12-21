@@ -55,22 +55,22 @@ Questa skill genera **script/brief per video ads short-form** (UGC, VSL, Founder
 Ad, Skit, Mashup, Us-vs-Them, ecc., 15-90s). NON attivarla quando la richiesta
 riguarda:
 
-- **Blog post, articoli, contenuti long-form scritti** — questa skill assume
+- **Blog post, articoli, contenuti long-form scritti**. Questa skill assume
   cadenza parlata, non prosa scritta.
-- **Copy statici per ad** (headline + subhead, senza script) — craft diverso,
+- **Copy statici per ad** (headline + subhead, senza script). Craft diverso,
   nessun hook system, nessun B-roll.
-- **Email marketing / sequenze DM** — struttura e pacing diversi.
-- **Landing page SEO / product description e-commerce** — scritte per la
+- **Email marketing / sequenze DM**. Struttura e pacing diversi.
+- **Landing page SEO / product description e-commerce**. Scritte per la
   ricerca, non per il parlato.
-- **Caption organiche non-ad** (post social organici puri) — intent diverso, no
+- **Caption organiche non-ad** (post social organici puri). Intent diverso, no
   framing direct-response.
-- **Script video long-form > 90s** (documentario, tutorial, podcast, webinar) —
-  la format library di questa skill copre solo ads short-form.
-- **Lingue diverse da IT o US-EN** — `references/04-bilingual-it-us.md` copre
-  solo queste due.
-- **Post-production / editing brief timeline** — la skill produce script +
+- **Script video long-form > 90s** (documentario, tutorial, podcast, webinar).
+  La format library di questa skill copre solo ads short-form.
+- **Lingue diverse da IT o US-EN** (`references/04-bilingual-it-us.md` copre
+  solo queste due).
+- **Post-production / editing brief timeline**. La skill produce script +
   hint B-roll, non timeline editoriali.
-- **Strategia ads / media planning / segmentazione audience** — la skill
+- **Strategia ads / media planning / segmentazione audience**. La skill
   esegue su un angle gia' definito, non pianifica la campagna.
 
 La generazione della libreria scene per un brief prodotto finale e un'eccezione
@@ -81,7 +81,7 @@ video-ads-script-writer, la skill non aiuta" e suggerisci l'approccio giusto
 (altra skill, lavoro manuale, altro tool). Non forzare il contratto di output
 della skill sul tipo di contenuto sbagliato.
 
-**Edge case — attiva con warning:**
+**Edge case, attiva con warning:**
 - Script video 90-180s → attiva ma nota che la format library punta a durate
   minori, alcune sezioni possono non tornare.
 - Script per contenuto organic-looking ma pagato → attiva (e' ancora un ad).
@@ -187,7 +187,7 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    narratore,
    creator che testimonia davvero o creator che interpreta un cliente. La prima
    persona non e' il default. Il dettaglio completo di ogni format e' in
-   `references/formats/<nome-format>.md` — carica SOLO il file del format scelto,
+   `references/formats/<nome-format>.md`. Carica SOLO il file del format scelto,
    non tutti.
 
 **Prima di scrivere hook e body** apri `references/swipe-video/README.md` e
@@ -266,13 +266,13 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
       (nel Brain: `scripts/ai-slop-lint.py`). Controllo comune a ogni testo
       scritto: riscrivi le righe B e R prima dei gate. Non sostituisce
       `voice-lint.py`, che resta il gate sulle regole del parlato.
-   a. `python3 scripts/format-lint.py <draft>` — contratto tabelle. Bounce
+   a. `python3 scripts/format-lint.py <draft>`. Contratto tabelle. Bounce
       qui ferma la catena.
-   b. `python3 scripts/hook-lint.py <draft> .` — regole hook (3 hook,
+   b. `python3 scripts/hook-lint.py <draft> .`. Regole hook (3 hook,
       testo on-screen, brand nei primi 3s, diversita').
-   c. `python3 scripts/voice-lint.py <draft>` — tell AI meccanici (evidenza,
+   c. `python3 scripts/voice-lint.py <draft>`. Tell AI meccanici (evidenza,
       non verdetto).
-   d. `python3 scripts/grounding-check.py <draft> .` — fact vs flavor.
+   d. `python3 scripts/grounding-check.py <draft> .`. Fact vs flavor.
    e. Spawn insieme, in un solo messaggio, `grounding-reviewer-landi` e
       `voice-reviewer-landi` (contesto fresco per ciascuno): non usano l'esito
       l'uno dell'altro e il tempo scende a quello del piu' lento. Se uno dei

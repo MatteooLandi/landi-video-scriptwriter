@@ -14,7 +14,7 @@ Un annuncio che confronta direttamente il tuo prodotto con quello di un concorre
 | Obiezione gestita | Risponde a "perché dovrei scegliere te?" |
 | Differenziazione immediata | Mostra in modo tangibile cosa ti rende diverso |
 
-Principio psicologico: Contrast Effect — percepiamo le differenze più che i valori assoluti. Mostrare il contrasto amplifica la percezione del vantaggio.
+Principio psicologico: Contrast Effect, percepiamo le differenze più che i valori assoluti. Mostrare il contrasto amplifica la percezione del vantaggio.
 
 ### Tipologie di Confronto
 
@@ -98,7 +98,7 @@ Secondo: sensazione di plastica. Scomoda.
 
 Terzo: 11.000 assorbenti in discarica in una vita. 11.000."
 
-Visual: Montaggio — soldi, disagio, immagine discarica
+Visual: Montaggio, soldi, disagio, immagine discarica
 
 \[INTRODUZIONE "US" \- 3 sec\]
 

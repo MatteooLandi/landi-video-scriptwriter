@@ -28,7 +28,7 @@ Anche se in calo rispetto ad altri format, è ancora efficace per demo di prodot
 | Flessibilità | Adattabile a qualsiasi prodotto |
 | Scalabilità | Puoi produrre decine di varianti rapidamente |
 
-Principio psicologico: Peer Influence — siamo più influenzati da persone simili a noi che da autorità o celebrity.
+Principio psicologico: Peer Influence, siamo più influenzati da persone simili a noi che da autorità o celebrity.
 
 ### La Regola d'Oro: Il Casting
 

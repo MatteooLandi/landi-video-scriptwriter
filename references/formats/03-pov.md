@@ -14,7 +14,7 @@ Video in formato "Point of View" che immergono lo spettatore in una situazione s
 | Connessione Emotiva | Crea identificazione e coinvolgimento |
 | Nativo TikTok/Reels | Formato riconosciuto e apprezzato dal pubblico social |
 
-Principio psicologico: Immersive Identification — quando il cervello elabora un'esperienza in prima persona (POV), attiva le stesse aree neurali come se la stesse vivendo realmente.
+Principio psicologico: Immersive Identification, quando il cervello elabora un'esperienza in prima persona (POV), attiva le stesse aree neurali come se la stesse vivendo realmente.
 
 ### Come Funziona
 
@@ -25,7 +25,7 @@ Meccanismo:
 3. Lo spettatore si immedesima immediatamente  
 4. Il prodotto appare come soluzione naturale nella situazione
 
-Regola d'oro: I primi 3-10 secondi devono essere organici — sembrano contenuto reale, non ads.
+Regola d'oro: I primi 3-10 secondi devono essere organici, sembrano contenuto reale, non ads.
 
 ### 3 Tipologie di POV
 

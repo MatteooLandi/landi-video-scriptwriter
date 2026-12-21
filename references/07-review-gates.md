@@ -7,7 +7,7 @@ in ordine, ognuno ha un linter meccanico + un reviewer che giudica. Design:
 > **Regola cardinale del gate Grounding:** `fact` vs `flavor`. I prezzi, gli
 > spec e i claim di prodotto inventati tracciano o fanno bounce. I **numeri e le
 > percentuali senza fonte** non fanno piu' bounce silenzioso: attivano il
-> **claim flag** (due versioni, scelta a Matteo — vedi Gate 4 e
+> **claim flag** (due versioni, scelta a Matteo, vedi Gate 4 e
 > `docs/claim-strategy.md` del Brain). Il linguaggio del cliente non tracciato è
 > solo un warning con label "illustrativo", **non** blocca la consegna. Una
 > singola frase parlata non perfettamente coperta da `verbatim.md` non ferma
@@ -299,7 +299,7 @@ Matteo 2026-12-17]`.
 
 #### Pattern regex
 
-**Negative parallelism** ("non è solo X, è Y" — non-negoziabile #1 bis):
+**Negative parallelism** ("non è solo X, è Y", non-negoziabile #1 bis):
 - `non è solo`, `non è soltanto`
 - `non solo ... ma anche`
 - `non solo ... ma addirittura`
@@ -484,9 +484,9 @@ reviewer.
 
 ### Pattern da NON flaggare (falsi positivi comuni italiano)
 
-- `praticamente`, `sostanzialmente`, `letteralmente` — spesso naturali nel
+- `praticamente`, `sostanzialmente`, `letteralmente`. Spesso naturali nel
   parlato spontaneo, flaggare solo se in cluster
-- `insomma`, `comunque` — legittimi nel parlato, warning solo se apertura di un
+- `insomma`, `comunque`. Legittimi nel parlato, warning solo se apertura di un
   hook da narratore o educational
 - Verbatim customer che contengono parole flaggate → esente per definizione
 - Trattino medio in un intervallo o in una coppia reale (`15–20`,
@@ -563,7 +563,7 @@ Se `brand-context/verbatim.md` (e i `products/*/verbatim.md`) hanno **meno di
 > I **numeri/percentuali senza fonte** non sono piu' qui: vanno al claim flag
 > sotto (non bounce).
 
-### Claim flag — numeri senza fonte (claim-strategy attivo)
+### Claim flag, numeri senza fonte (claim-strategy attivo)
 
 Quando un numero o una percentuale nel brief non ha fonte in `brand-context`, il
 gate **non lo spedisce in silenzio e non lo cancella**: emette un **claim flag**
@@ -572,7 +572,7 @@ gate **non lo spedisce in silenzio e non lo cancella**: emette un **claim flag**
 - scrive **due versioni** della riga: quella **sicura** (qualitativa, senza il
   numero) come default, e quella **aggressiva** con il numero, marcata;
 - se il claim regge come esperienza in prima persona, aggiunge una terza
-  versione **come testimonianza / commento cliente** — solo con verbatim reale
+  versione **come testimonianza / commento cliente**, solo con verbatim reale
   (`brand-context/verbatim.md`): un numero inventato resta inventato anche tra
   virgolette di un cliente;
 - spiega in **una frase semplice** perche' lo segnala (niente gergo, niente

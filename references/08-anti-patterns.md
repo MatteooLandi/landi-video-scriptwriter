@@ -6,7 +6,7 @@ di regressione in `fixtures/`.
 
 > **Come leggere questo file.** Ogni voce ha tre blocchi:
 > `❌ Sbagliato` (l'output problematico), `✅ Giusto` (versione corretta),
-> `🔍 Perche'` (la regola sottostante — il valore didattico e' qui).
+> `🔍 Perche'` (la regola sottostante, il valore didattico e' qui).
 
 ---
 
@@ -119,7 +119,7 @@ con verbi concreti dell'italiano parlato.
 
 ---
 
-## AP-07: Puffery vuoto — "il migliore", "rivoluzionario", "unico"
+## AP-07: Puffery vuoto, "il migliore", "rivoluzionario", "unico"
 
 **❌ Sbagliato**
 > "La nostra crema rivoluzionaria e' l'unica sul mercato che davvero funziona."
@@ -135,7 +135,7 @@ attivano il BS-detector del viewer. Mostra il cambiamento, non nominarlo.
 
 ---
 
-## AP-08: CTA generica finale — "Scopri di piu'"
+## AP-08: CTA generica finale, "Scopri di piu'"
 
 **❌ Sbagliato**
 > "Scopri di piu' sul nostro sito."

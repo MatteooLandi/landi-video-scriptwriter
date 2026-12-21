@@ -14,7 +14,7 @@ Una conversazione sceneggiata tra 2 persone che sembra naturale e spontanea. A d
 | Formato nativo | Sembra contenuto organico captato per caso |
 | Emotional engagement | La dinamica tra i due crea coinvolgimento |
 
-Principio psicologico: Social Learning — impariamo osservando le interazioni altrui. Vedere qualcuno "come noi" scoprire una soluzione è più persuasivo di un pitch diretto.
+Principio psicologico: Social Learning, impariamo osservando le interazioni altrui. Vedere qualcuno "come noi" scoprire una soluzione è più persuasivo di un pitch diretto.
 
 ### Differenza tra Podcast Ad e Skit Conversation
 
@@ -94,17 +94,17 @@ H1: "La maggior parte degli imprenditori non ha preso una VERA vacanza
 
 da anni perché il loro business muore quando non sono presenti."
 
-Visual: Selfie style — Headline: "Quando smetti di lavorare, il business muore."
+Visual: Selfie style, Headline: "Quando smetti di lavorare, il business muore."
 
 H2: "Il tuo business è a una vacanza di distanza dalla morte."
 
-Visual: Selfie style — Headline: "Quando smetti di lavorare, il business muore."
+Visual: Selfie style, Headline: "Quando smetti di lavorare, il business muore."
 
 H3: "Gli imprenditori che 'non possono staccare' guardano le loro famiglie 
 
 andare in vacanza SENZA di loro."
 
-Visual: Selfie style — Headline: "Quando smetti di lavorare, il business muore."
+Visual: Selfie style, Headline: "Quando smetti di lavorare, il business muore."
 
 \[BODY \- Dialogo Alternato\]
 
@@ -130,7 +130,7 @@ andare in vacanza SENZA di loro. Nel frattempo, altri hanno impostato questo sis
 
 una volta e i loro contenuti performano MEGLIO mentre sono via."
 
-Visual: Contrasto — famiglia in vacanza vs imprenditore al computer
+Visual: Contrasto, famiglia in vacanza vs imprenditore al computer
 
 \#4 \- SOLUTION
 
@@ -180,7 +180,7 @@ A: "Letteralmente 30 minuti. Vai su \[Nome App\], prendi la prova gratuita di 7 
 
 e costruisci il tuo sistema di contenuti a prova di vacanza. La tua famiglia ti ringrazierà."
 
-Visual: Overlay con CTA — "\[NOME APP\] \- IL BUSINESS CRESCE. ANCHE SENZA DI TE."
+Visual: Overlay con CTA, "\[NOME APP\] \- IL BUSINESS CRESCE. ANCHE SENZA DI TE."
 
 Durata totale: 70 secondi
 
@@ -188,7 +188,7 @@ Durata totale: 70 secondi
 
 | \# | Selling Block | Struttura | Note |
 | ----- | ----- | ----- | ----- |
-| H | Hook (Agitate) | A: \[Pain point del target\] | 3 varianti da testare — Visual: selfie style |
+| H | Hook (Agitate) | A: \[Pain point del target\] | 3 varianti da testare, Visual: selfie style |
 | 1 | Intrigue | A: \[Mostra risultato inaspettato\] | A è già nella trasformazione |
 | 2 | Intrigue | B: \[Come è possibile?\] | Esprime confusione dello spettatore |
 | 3 | Intrigue \+ Agitate | A: \[Contrasto vecchio modo vs nuovo modo\] | Amplifica il gap |
@@ -254,7 +254,7 @@ Due varianti:
 
 Le obiezioni vengono espresse e risolte nel dialogo |
 
-Principio psicologico: Format Familiarity — il cervello abbassa le difese quando riconosce un formato familiare e non pubblicitario. I podcast sono associati a contenuto educativo/intrattenimento, non a vendita.
+Principio psicologico: Format Familiarity, il cervello abbassa le difese quando riconosce un formato familiare e non pubblicitario. I podcast sono associati a contenuto educativo/intrattenimento, non a vendita.
 
 ### Differenza tra Podcast Ad e Fake Podcast Ad
 

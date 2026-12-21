@@ -20,7 +20,7 @@ Asset utilizzabili:
 | Testabilità | Puoi creare decine di varianti rapidamente |
 | Visual-first | Perfetto per piattaforme dove il visual domina |
 
-Principio psicologico: Visual Dominance — il cervello elabora immagini 60.000 volte più velocemente del testo. Mostrare \> Spiegare.
+Principio psicologico: Visual Dominance, il cervello elabora immagini 60.000 volte più velocemente del testo. Mostrare \> Spiegare.
 
 ### Requisiti
 
