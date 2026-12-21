@@ -66,6 +66,8 @@ col fatto che si vede.
 
 Chi guarda il video non puo' tornare indietro, quindi una frase che rinvia a qualcosa di non detto prima suona come uscita dal nulla.
 
+La regola generale e' il principio 33 di `02-writing-principles.md`: quello che non e' stato detto prima non si dà per noto.
+
 Per ogni frase ci si chiede se chi ascolta sa gia' a cosa o a chi ci si riferisce, e gli esempi stanno nella tabella in fondo.
 
 - Un gesto, un oggetto o una marca citati come gia' noti si presentano alla prima menzione, con cosa sono e a cosa servono.

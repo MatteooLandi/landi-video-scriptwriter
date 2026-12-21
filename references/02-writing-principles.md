@@ -804,6 +804,24 @@ nel brand restano fuori (Gate 4).
 
 ---
 
+## 33. Quello che non è stato detto prima non si dà per noto
+
+`[dichiarato: Matteo, 2026-12-21]` "Se una cosa non viene citata prima, dopo non ha senso parlarne come se l'utente sapesse già cosa si intende."
+
+Chi guarda non può tornare indietro e non ha il brief.
+
+Prima di scrivere un rinvio ("quello", "l'altro", "anche il tuo", "la prova", "un'altra marca"), cerca nello script il punto in cui la cosa è già stata detta, anche solo nell'hook.
+
+Se non c'è, la dici lì, con cosa è e a cosa serve, oppure cambi la frase.
+
+Vale per il parlato, per il testo a schermo e per la CTA, in ogni format e in ogni lingua.
+
+Fa eccezione ciò che il target conosce davvero per mestiere (principio 27). `[inferito, base: principio 27]`
+
+Le forme che questo errore prende in italiano stanno nella famiglia 5 di `references/11-italiano-parlato.md`.
+
+---
+
 ## Dichiarare la scala del pubblico nel parlato
 
 `[dichiarato: Matteo, 2026-11-19]` Quando lo script deve escludere chi non e' il

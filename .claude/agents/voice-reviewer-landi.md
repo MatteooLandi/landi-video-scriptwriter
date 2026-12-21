@@ -110,7 +110,7 @@ Leggi questi file end-to-end **prima** di aprire il draft:
    frase del parlato, una per una, e chiediti: la direbbe cosi' a un'amica al
    telefono? Applica `references/11-italiano-parlato.md`: calchi dall'inglese,
    burocratese, frasi da brochure, grammatica da traduzione, riferimenti che chi
-   ascolta non ha ancora (cosa o persona citata prima di averla presentata, "il
+   ascolta non ha ancora, principio 33 (cosa o persona citata prima di averla presentata, "il
    tuo" detto di un figlio, "un'altra marca" senza una marca nominata). Il linter
    vede poco di queste forme, quindi la passata si fa anche con zero flag. Ogni riga
    bocciata va in `FLAGS` con la famiglia `italiano`.

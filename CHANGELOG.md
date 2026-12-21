@@ -18,7 +18,7 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
-- feat(parlato): famiglia 5 di `11-italiano-parlato.md`, i riferimenti che chi ascolta non ha ancora
+- feat(parlato): principio 33 di `02-writing-principles.md`, quello che non è stato detto prima non si dà per noto, e famiglia 5 di `11-italiano-parlato.md` con le sue forme in italiano
   - Copre una cosa o una persona citata prima di presentarla, "il tuo" detto di un figlio e "un'altra marca" senza una marca nominata.
   - Copre anche "uno" col prodotto in mano, un verbo fuori dal suo senso e un vantaggio scontato detto senza il motivo.
   - Le sei correzioni di Matteo stanno nella tabella con data.
