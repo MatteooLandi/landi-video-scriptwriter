@@ -180,8 +180,11 @@ riscrive `[proposta di Claude]`:
    `02-writing-principles.md`: persona, luogo, ora, oggetti e reazioni stanno
    nella ricerca. Le scene senza fonte portano la marca "proposta, senza fonte
    nella ricerca" e Matteo le vede nella bozza `[dichiarato: Matteo, 2026-12-17]`.
+5. Per uno script completo, la review dell'esperto di vendita
+   (`14-review-esperto-vendita.md`, in BOZZA). Il report va in chat sotto la bozza e
+   Matteo sceglie quali proposte accettare `[dichiarato: Matteo, 2026-12-22]`.
 
-I reviewer indipendenti e i linter di Format e Hook girano dopo la compilazione,
+I reviewer Voice e Grounding e i linter di Format e Hook girano dopo la compilazione,
 nella catena di `07-review-gates.md`.
 
 ### Risposta di Matteo

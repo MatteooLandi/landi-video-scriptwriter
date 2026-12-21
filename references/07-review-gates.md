@@ -46,6 +46,11 @@ fact vs flavor a mano e da un controllo di realismo delle scene (Gate 4):
 `grounding-check.py` legge solo le righe delle tabelle e sulla bozza non
 analizza nulla.
 
+Per uno script completo, prima di mostrarlo gira anche l'esperto di vendita
+(`14-review-esperto-vendita.md`, in BOZZA). Sta fuori dai 4 gate, perché consiglia e
+non boccia, e non ha una ricevuta `[dichiarato: Matteo, 2026-12-22]` per l'aggiunta,
+`[proposta di Claude]` per la collocazione.
+
 La catena sotto gira per intero sul brief compilato, dopo il sì. Se un gate chiede
 di cambiare una riga di parlato approvata, la riga com'era e com'e' diventata va a Matteo e non
 si riscrive in silenzio. Le correzioni che non cambiano parole (punteggiatura,

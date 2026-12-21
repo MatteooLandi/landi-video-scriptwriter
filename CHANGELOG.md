@@ -18,6 +18,12 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(vendita): review dell'esperto di vendita sullo script completo, in BOZZA
+  - Reference nuovo `14-review-esperto-vendita.md`, con 11 regole di Stefan Georgi e le pagine pubbliche da cui vengono.
+  - Agente nuovo `sales-reviewer-landi`, che legge e propone al massimo 3 correzioni senza modificare file.
+  - Gira prima della seconda fermata, così Matteo approva il parlato già corretto e i gate lo controllano una volta sola.
+  - `[dichiarato: Matteo, 2026-12-22]` l'aggiunta e la prova sul prossimo script completo.
+  - `[proposta di Claude]` momento in cui gira, casi in cui non gira, forma del report, adattamento al video breve.
 - feat(parlato): principio 33 di `02-writing-principles.md`, quello che non è stato detto prima non si dà per noto, e famiglia 5 di `11-italiano-parlato.md` con le sue forme in italiano
   - Copre una cosa o una persona citata prima di presentarla, "il tuo" detto di un figlio e "un'altra marca" senza una marca nominata.
   - Copre anche "uno" col prodotto in mano, un verbo fuori dal suo senso e un vantaggio scontato detto senza il motivo.

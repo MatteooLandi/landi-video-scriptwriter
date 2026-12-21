@@ -124,6 +124,10 @@ Ogni output passa per **4 gate** (dettaglio in `references/07-review-gates.md`):
 4. **Grounding**, `scripts/grounding-check.py` + `grounding-reviewer-landi`
    (sub-agent): fact vs flavor, tracciamento verbatim.
 
+Prima dei gate, su uno script completo, passa l'esperto di vendita
+`sales-reviewer-landi` (sub-agent, in BOZZA). Propone al massimo 3 correzioni e le
+decide Matteo. Dettaglio in `references/14-review-esperto-vendita.md`.
+
 Un **Stop hook** (`.claude/hooks/gate-check.py`) in advisory mode segnala brief
 consegnati senza receipts di review.
 

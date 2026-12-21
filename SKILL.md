@@ -204,7 +204,11 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
    e CTA. Niente Cosa far vedere, niente Note per Editor, niente testo
    on-screen, niente B-roll, niente file e niente scheda Notion. Prima di
    mostrarlo: lettura ad alta voce, `voice-lint.py` su un file temporaneo,
-   controllo fact vs flavor a mano e controllo di realismo di ogni scena. Poi chiedi se lo approva e aspetta un sì
+   controllo fact vs flavor a mano e controllo di realismo di ogni scena. Se lo
+   script è completo, lancia anche `sales-reviewer-landi` e mostra il suo report
+   sotto la bozza: propone al massimo 3 correzioni, le decide Matteo
+   (`references/14-review-esperto-vendita.md`, in BOZZA)
+   `[dichiarato: Matteo, 2026-12-22]`. Poi chiedi se lo approva e aspetta un sì
    esplicito: il silenzio non vale come sì. Forma, correzioni e regole sul testo
    dopo l'approvazione: `references/12-umano-nel-loop.md`
    `[dichiarato: Matteo, 2026-12-17]`.
@@ -345,6 +349,7 @@ Relevance, Compression) del Voice Reviewer e le checklist di
 | `references/formats/*.md` | Un file per format (16 file): Cos'e', Perche' funziona, Come funziona, Struttura, Esempio, Do's & Don'ts. Carica SOLO il file del format scelto. |
 | `references/11-italiano-parlato.md` | Italiano che nessuno direbbe a voce: calchi, burocratese, brochure, grammatica da traduzione, riferimenti non introdotti. Per output in italiano, in revisione |
 | `references/12-umano-nel-loop.md` | Le due fermate con Matteo: scheda di scelta (angolo, idea, format, struttura) e script in chat da approvare prima di compilare visual, note editor e Notion |
+| `references/14-review-esperto-vendita.md` | In BOZZA. Review dell'esperto di vendita sullo script completo, prima della seconda fermata: regole di Stefan Georgi con le fonti, quando gira, cosa consegna |
 | `references/swipe-video/README.md` | Annunci video che hanno funzionato, come scheletro: indice, regole d'uso e livelli di prova |
 | `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md`, `vincente-04.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |
 | `references/hook-types-library.md` | Libreria dei 20 tipi di hook (preset di apertura) |
