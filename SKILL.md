@@ -262,6 +262,10 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
       Voice come riga `Lettura ad alta voce: eseguita su N blocchi, M riscritti`.
       Per l'italiano, nella stessa lettura applica
       `references/11-italiano-parlato.md`: il linter vede poco di quelle forme.
+   0b. `python3 landi-system/scripts/ai-slop-lint.py --tipo video <draft>`
+      (nel Brain: `scripts/ai-slop-lint.py`). Controllo comune a ogni testo
+      scritto: riscrivi le righe B e R prima dei gate. Non sostituisce
+      `voice-lint.py`, che resta il gate sulle regole del parlato.
    a. `python3 scripts/format-lint.py <draft>` — contratto tabelle. Bounce
       qui ferma la catena.
    b. `python3 scripts/hook-lint.py <draft> .` — regole hook (3 hook,

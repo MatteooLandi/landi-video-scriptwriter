@@ -18,6 +18,11 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(qa): passo 0b della catena, `ai-slop-lint.py --tipo video` del Brain prima
+  dei gate. Le costruzioni che `voice-lint.py` vedeva e il linter del Brain no sono
+  ora nel linter del Brain (regole `VOI`); le regole del parlato restano qui.
+  `[dichiarato: Matteo, 2026-12-21]` che i testi di scrittura vanno controllati,
+  collocazione del passo `[proposta di Claude]`.
 - feat(scrittura): principio 32, il blocco prodotto dice cosa è, come funziona e
   perché funziona in poche righe; se il prodotto ha best performer nell'archivio,
   i loro blocchi prodotto e "perché funziona" si copiano identici o si ritoccano
