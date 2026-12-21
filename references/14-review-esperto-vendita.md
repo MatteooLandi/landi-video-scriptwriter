@@ -24,7 +24,7 @@ Quattro principi reggono tutto il resto.
 1. **L'esperto propone e Matteo decide.** Angolo e parlato sono scelte sue, quindi
    l'agente non modifica nessun file.
 2. **La review arriva prima del sì sullo script.** Dopo il sì il parlato è fermo, e
-   ogni riga cambiata dopo i gate va ricontrollata.
+   ogni riga cambiata dopo i gate va ricontrollata `[dichiarato: Matteo, 2026-12-22]`.
 3. **I fatti vincono sulla vendita.** Se una riga più forte va contro il registro dei
    claim, si propone la versione che regge.
 4. **Un parere si chiama parere.** L'agente attribuisce a Georgi solo le regole qui
@@ -42,6 +42,9 @@ Quattro principi reggono tutto il resto.
 | Traduzione o adattamento di uno script già approvato | No |
 | Compilazione di uno script già approvato in chat | No |
 | Matteo la chiede | Sì, sempre |
+
+Matteo ha confermato i "No" su hook singoli, varianti di una riga, traduzioni e piccole
+correzioni `[dichiarato: Matteo, 2026-12-22]`.
 
 Il motivo dei "No" è il costo.
 
@@ -109,7 +112,7 @@ Su questi temi valgono il registro dei claim e gli altri reference della skill.
 ## Come si applicano a un video breve
 
 - **L'obiezione resta prima della CTA.** `georgi-09` riguarda le pagine di vendita. In un
-  video, dopo la CTA molti hanno già smesso di guardare.
+  video l'obiezione si risolve prima dell'invito a comprare `[dichiarato: Matteo, 2026-12-22]`.
 - **Un dato educativo non deve rendere superfluo il prodotto.** Se il video dice che una
   cosa non è necessaria, poi mostra perché a questa persona serve lo stesso.
   - Prima "Il caffè si può bere anche freddo. Io però lo preferisco caldo."
