@@ -86,7 +86,7 @@ Prima di ogni `git push`, corri questi:
 python3 evals/run.py
 
 # 2. Se hai modificato SKILL.md o AGENTS.md, verifica coerenza tra i due
-diff <(grep -E "^##" SKILL.md) <(grep -E "^##" AGENTS.md)
+# AGENTS.md e' un rimando a SKILL.md: non serve alcun confronto
 
 # 3. Se hai aggiunto un file in references/, aggiornalo nella mappa in SKILL.md
 grep -c "$(basename references/nuovo-file.md)" SKILL.md

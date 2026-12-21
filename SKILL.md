@@ -1,16 +1,14 @@
 ---
 name: video-ads-script-writer
 description: >
-  Scrive script e brief per video ads (IT + EN US) da concept/angle assegnato
-  oppure proposto dalla mappa di ricerca e scelto da Matteo (due fermate
-  obbligatorie: scelta di angolo, idea, format e struttura, poi approvazione
-  dello script in chat prima di compilare visual, note editor e Notion),
-  con framework Matteo Landi: hook multi-layer, selling blocks, scrittura
-  parlata anti-AI, output tabellare pronto per creator ed editor. Genera anche
-  librerie B-roll standard quando richieste da build-broll-library. Attiva su
-  richieste di script, hook, brief video, scene creator, shot list B-roll,
-  sceneggiatura, varianti, traduzione EN o nomi dei 16 format supportati. NON
-  usare per copy statici, caption o email.
+  Scrive script e brief per VIDEO ads (IT e EN US) con il framework di Matteo
+  Landi: hook multi-layer, selling blocks, parlato anti-AI, tabelle pronte per
+  creator ed editor. Due fermate con Matteo (scelta di angolo e format, poi
+  approvazione dello script in chat). Genera anche la libreria B-roll standard
+  su richiesta di build-broll-library. Usala solo quando c'e' un video da
+  registrare: script, hook video, brief per creator, shot list, sceneggiatura,
+  varianti o traduzione EN di uno script. NON per static ads, caption, email,
+  landing o traduzioni di copy statico.
 ---
 
 # Video Ads Script Writer
@@ -51,42 +49,17 @@ Eccezione: in modalita `libreria B-roll standard`, applica esclusivamente
 
 ## Quando NON usare questa skill
 
-Questa skill genera **script/brief per video ads short-form** (UGC, VSL, Founder
-Ad, Skit, Mashup, Us-vs-Them, ecc., 15-90s). NON attivarla quando la richiesta
-riguarda:
+La skill scrive **script/brief per video ads short-form** (15-90s). Non attivarla per:
 
-- **Blog post, articoli, contenuti long-form scritti**. Questa skill assume
-  cadenza parlata, non prosa scritta.
-- **Copy statici per ad** (headline + subhead, senza script). Craft diverso,
-  nessun hook system, nessun B-roll.
-- **Email marketing / sequenze DM**. Struttura e pacing diversi.
-- **Landing page SEO / product description e-commerce**. Scritte per la
-  ricerca, non per il parlato.
-- **Caption organiche non-ad** (post social organici puri). Intent diverso, no
-  framing direct-response.
-- **Script video long-form > 90s** (documentario, tutorial, podcast, webinar).
-  La format library di questa skill copre solo ads short-form.
-- **Lingue diverse da IT o US-EN** (`references/04-bilingual-it-us.md` copre
-  solo queste due).
-- **Post-production / editing brief timeline**. La skill produce script +
-  hint B-roll, non timeline editoriali.
-- **Strategia ads / media planning / segmentazione audience**. La skill
-  esegue su un angle gia' definito, non pianifica la campagna.
+- Copy statici, caption organiche, email e DM, blog, landing e schede prodotto (altra cadenza, nessun hook system).
+- Video long-form oltre 90s (documentario, tutorial, webinar) e lingue diverse da IT o EN US.
+- Timeline di montaggio e strategia ads o media planning (la skill esegue su un angolo gia' definito).
 
-La generazione della libreria scene per un brief prodotto finale e un'eccezione
-esplicita: resta lavoro video-produttivo e segue il contratto dedicato.
-
-**Se la richiesta rientra qui:** rispondi in chiaro "questa non e' una task da
-video-ads-script-writer, la skill non aiuta" e suggerisci l'approccio giusto
-(altra skill, lavoro manuale, altro tool). Non forzare il contratto di output
-della skill sul tipo di contenuto sbagliato.
-
-**Edge case, attiva con warning:**
-- Script video 90-180s → attiva ma nota che la format library punta a durate
-  minori, alcune sezioni possono non tornare.
-- Script per contenuto organic-looking ma pagato → attiva (e' ancora un ad).
-- Rewrite di script esistente → attiva, tratta l'input come draft e applica i
-  review gate.
+In questi casi rispondi "questa non e' una task da video-ads-script-writer" e
+suggerisci l'approccio giusto. Eccezioni: la libreria scene per un brief finale e'
+lavoro video-produttivo e resta ammessa. Script di 90-180s: attiva e avvisa che i
+format puntano a durate minori. Contenuto organic-looking ma pagato e rewrite di
+uno script esistente: attiva (il rewrite si tratta come draft e passa dai gate).
 
 ---
 
@@ -210,7 +183,8 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
   Per l'ispirazione, `references/hook-swipe-file.md` si legge per parti: in italiano apri solo "Come usarlo", i "Principi psicologici" e, se il prodotto rientra in una di queste categorie, la sua sezione: `Pet`, `Jewelry`, `Fashion`, `Home`, `Beauty`, `Wellness`. Non aprire `General` ne' i dialoghi in inglese. Le sezioni inglesi complete servono solo per gli script in inglese US. [proposta di Claude, ok di Matteo 2026-12-17: variante B]
 
 6. **Scrivi il body.** Usa i selling blocks e i principi di scrittura parlata di
-   `references/02-writing-principles.md`, piu' i vincoli di continuita' e ritmo
+   `references/02-writing-principles.md` (per sezioni: l'indice in cima dice quali
+   principi leggere sempre), piu' i vincoli di continuita' e ritmo
    di `references/10-parlato-ritmo-e-ponti.md`: ogni blocco tiene il suo
    obiettivo narrativo e la sua prima frase nasce dall'ultima del blocco
    precedente. Distingui sempre **script parlato** da **testo on-screen** (le
@@ -297,98 +271,32 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
 
 ## I non-negoziabili (valgono sempre, ovunque)
 
-Questi vincono su tutto il resto. Dettaglio in `references/02-writing-principles.md`.
+Questi vincono su tutto il resto. Elenco completo, con il testo di ogni regola:
+`references/13-non-negoziabili.md` (leggilo prima di scrivere il parlato). Fonte a
+monte: `landi-system/docs/anti-ai-slop-writing-standard.md`; i file da riallineare
+quando cambia sono in `UPDATE-MAP.md`. In caso di conflitto vale la versione piu'
+restrittiva.
 
-> **Fonte a monte.** Questi vincoli sono la specializzazione per il parlato
-> dello standard di scrittura del Brain,
-> `landi-system/docs/anti-ai-slop-writing-standard.md`. Quando lo standard
-> cambia, i file da riallineare qui sono elencati in `UPDATE-MAP.md`. In caso
-> di conflitto vale la versione piu' restrittiva.
-
-- **Mai i tratti tipici dell'AI.** Nessun trattino lungo (—), nessuna
-  punteggiatura o simmetria "da modello". Vale per script, visual e note editor.
-  Usa punteggiatura naturale (virgole, punti, due punti, parentesi, frasi
-  separate).
-- **Category entry point esplicito quando regge il messaggio.** Se lo script
-  dipende da un'occasione, un problema o un momento d'uso, nomina il contesto
-  che permette anche a un neofita di capire "per cosa?". `Viaggio`, `percorso`,
-  `esperienza`, `programmi`, `opzioni` e `dettagli` senza referente concreto non
-  bastano.
-- **Zero impalcatura da assistente.** Taglia formule intercambiabili come "un
-  buon punto di partenza", "e' il momento giusto", "inizia a prendere forma",
-  "dai un'occhiata" e promesse vaghe come "informazioni utili". Porta in primo
-  piano occasione, oggetto e azione concreta.
-- **Virgolette negli script.** Usa sempre virgolette doppie dritte ("testo") per battute, citazioni e testo on-screen. Le caporali e le virgolette curve sono AI slop: sostituiscile anche quando riporti parole gia' scritte, senza cambiare il contenuto.
-- **Script = parlato.** Scrivi cio' che una persona reale direbbe a voce. Test:
-  "una persona reale direbbe questa frase parlando?". Se no, riscrivi.
-- **Obiezione centrale e primo incontro col prodotto.** Se un confronto lascia
-  un dubbio pratico capace di ribaltarlo, metti la domanda nello script e
-  rispondi con il meccanismo reale. Alla prima menzione di un controllo spiega
-  cosa puo' impostare la persona: "prezzo minimo e massimo", non solo "limiti".
-  Se il prodotto automatizza una routine, racconta prima il lavoro che svolge
-  da solo, poi le poche indicazioni generali e l'intervento solo quando serve.
-  Vedi `references/02-writing-principles.md` principio 28.
-- **Persona del parlato scelta, non preimpostata.** Prima di scrivere definisci
-  chi parla. Brand, narratore, founder, creator che testimonia e creator che
-  interpreta un cliente non usano automaticamente la stessa persona. La prima
-  persona vale solo quando e' coerente con un'esperienza attribuibile a chi la
-  pronuncia; vedi `references/02-writing-principles.md` §1.1.
-- **Script != testo on-screen.** Sono due cose diverse, non copiare l'uno
-  nell'altro. Il testo on-screen va in "Note per Editor" con la dicitura
-  "Testo on-screen:".
-- **Hook = sempre testo on-screen.** Ogni hook ha un testo a schermo, diverso
-  dal parlato.
-- **Note per Editor.** Indica solo le aggiunte visive utili al format e i link
-  alle clip riutilizzabili. Lascia vuota la cella quando basta il girato.
-  Applica `references/03-output-contract.md`, sezione "Note per Editor".
-- **Producibilita' prima di tutto.** Uno script performante che non si puo'
-  produrre bene non e' performante. Considera creator, take, location, attori,
-  materiale, B-roll, budget editing, turnaround.
-- **Props comuni per prove visive e metafore.** Di default usa oggetti d'uso
-  quotidiano, facili da reperire e spiegati con quantita' e gesti precisi.
-  Set o oggetti piu' elaborati solo su richiesta esplicita di Matteo. Evita
-  sprechi inutili di cibo. Dettaglio in `references/03-output-contract.md`.
-- **Brief scannerizzabile.** Una informazione per riga. Niente paragrafoni,
-  niente placeholder vuoti, niente aria da template auto-compilato.
-- **Concept != Format.** Prima Message/Angle/Concept, poi si sceglie il format
-  di esecuzione.
-- **Afferma, non comandare.** Fuori dalla CTA e dalle istruzioni, niente
-  impalcatura `Smetti di X, inizia a Y`. Chi parla dice cosa ha visto e cosa
-  gli e' successo, e lascia la conclusione a chi guarda.
-- **Frammenti solo se il montaggio li regge.** Il vincolo scatta da tre frasi
-  senza verbo di fila ("Niente X. Niente Y. Niente Z."): passano se ogni
-  frammento e' uno stacco, una clip o un beat dichiarato nelle note, altrimenti
-  si ricuce. Un frammento singolo dentro una battuta e' libero.
-- **Lo script e' un discorso, non un elenco.** Le fasi narrative restano (il
-  problema, il nemico comune, lo screditamento delle alternative, la soluzione,
-  il prodotto), ma le cuciture non si devono sentire: la prima frase di ogni
-  blocco nasce dall'ultima del blocco precedente. Test: copri la colonna
-  `Selling Block` e leggi il parlato di fila.
-- **Niente aforismi nel body.** Le frasi a effetto, corte e simmetriche, che
-  sembrano una citazione ("Il rischio non cresce con te. Si moltiplica per
-  te.") restano fuori. Si sostituiscono col fatto concreto che volevano
-  riassumere. Restano ammesse nella CTA che chiude un open loop e nel tag comico
-  di un personaggio con quella voce.
-- **Ritmo alternato.** Frasi brevi e frasi lunghe si alternano, dentro il blocco
-  e tra blocchi. Quattro frasi della stessa misura di fila sono un metronomo.
-- **Passivo e nominalizzazione fuori dal parlato.** "Viene applicato" e "la
-  gestione comporta" sono forme scritte: rimetti il soggetto che agisce.
-- **Test di lettura ad alta voce obbligatorio.** Nessuno script si consegna
-  senza essere stato detto a voce, blocco per blocco. La ricevuta Voice lo
+- **Mai i tratti tipici dell'AI.** Niente trattino lungo, niente caporali o
+  virgolette curve: sempre virgolette doppie dritte ("testo"), anche per il testo
+  on-screen.
+- **Script = parlato.** Test: "una persona reale direbbe questa frase parlando?".
+- **Afferma, non comandare.** Fuori dalla CTA, niente `Smetti di X, inizia a Y`.
+- **Niente aforismi nel body** e niente quattro frasi della stessa misura di fila.
+- **Lettura ad alta voce obbligatoria**, blocco per blocco; la ricevuta Voice la
   dichiara.
-- **Storia e scene verosimili per il target.** Copy e Cosa far vedere non
-  possono essere irrealistici: il target se ne accorge, non si sente chiamato
-  in causa e non compra. Prima di scrivere leggi la ricerca, la buyer persona e
-  le situazioni trigger; ogni scena ha una fonte o la marca "proposta, senza
-  fonte nella ricerca". Se la ricerca non descrive la persona o la situazione,
-  non la inventi: lo dici a Matteo. Test e dettagli: principio 31 di
-  `references/02-writing-principles.md` `[dichiarato: Matteo, 2026-12-17]`.
-- **Umano nel loop, due fermate.** Se la richiesta non porta angolo, idea e
-  format, Matteo li sceglie da una scheda di opzioni prima che tu scriva. Lo
-  script esce prima in chat e Matteo lo approva prima che tu compili visual,
-  note per l'editor e Notion. Un "scegli tu" non salta la prima fermata e il
-  silenzio non salta la seconda. Dettaglio in `references/12-umano-nel-loop.md`
-  `[dichiarato: Matteo, 2026-12-17]`.
+- **Persona del parlato scelta, non preimpostata.** Prima di scrivere definisci chi parla.
+- **Script != testo on-screen.** Ogni hook ha il suo testo a schermo, diverso dal
+  parlato, in "Note per Editor" con la dicitura "Testo on-screen:".
+- **Producibilita' prima di tutto**, con props quotidiani e brief scannerizzabile.
+- **Lo script e' un discorso, non un elenco**: la prima frase di ogni blocco nasce
+  dall'ultima del precedente.
+- **Storia e scene verosimili per il target**, con fonte nella ricerca o marca
+  "proposta, senza fonte nella ricerca" (principio 31).
+- **Category entry point, obiezione centrale e primo incontro col prodotto** si
+  esplicitano nel parlato (principio 28).
+- **Umano nel loop, due fermate.** "Scegli tu" non salta la prima, il silenzio non
+  salta la seconda (`references/12-umano-nel-loop.md`).
 
 ---
 
@@ -407,25 +315,13 @@ Sono invece obbligatori ricerca completata e brand context consolidato.
 
 ## Controllo qualita'
 
-Enforcement completo in `references/07-review-gates.md` (catena 4 gate:
-Format → Hook → Voice → Grounding, con linter Python + reviewer agent
-indipendenti). Lo Stop hook advisory (`.claude/hooks/gate-check.py`)
-segnala i brief consegnati senza receipts.
-
-La ricevuta Voice contiene sempre la riga `Lettura ad alta voce: eseguita su N
-blocchi, M riscritti`. Senza quella riga il brief non e' consegnabile, anche con
-tutti i linter clean.
-
-Sotto la catena, ogni script/concept deve comunque superare lo scoring E-R-C
-applicato dal Voice Reviewer:
-
-- **Emotion:** genera una reazione?
-- **Relevance:** quella reazione porta naturalmente al prodotto?
-- **Compression:** posso dire la stessa cosa con meno parole senza perdere forza?
-
-E le checklist di `references/formats-guide.md` (sezione 6.2: Hook, Body,
-Problema/Agitazione, Soluzione/Meccanismo, Benefici, Obiezioni, Prova
-sociale, CTA, Sintassi italiana, Generale).
+Enforcement in `references/07-review-gates.md` (catena Format, Hook, Voice,
+Grounding, con linter e reviewer indipendenti; lo Stop hook
+`.claude/hooks/gate-check.py` segnala i brief senza ricevute). Senza la riga
+`Lettura ad alta voce: eseguita su N blocchi, M riscritti` nella ricevuta Voice il
+brief non e' consegnabile. Ogni script supera lo scoring E-R-C (Emotion,
+Relevance, Compression) del Voice Reviewer e le checklist di
+`references/formats-guide.md` sezione 6.2.
 
 ---
 
@@ -437,6 +333,7 @@ sociale, CTA, Sintassi italiana, Generale).
 | `references/01-hook-system.md` | Sistema hook completo: layer, tipi, archetipi, open loop, testo on-screen, ricombinazione hook>body |
 | `references/02-writing-principles.md` | Scrittura parlata, anti-AI, script vs on-screen, scoring E-R-C, producibilita', concept!=format, verbatim-first |
 | `references/03-output-contract.md` | Formato di output tabellare (3 tabelle Notion), colonne, selling block, note editor vs visual creator, override per-format |
+| `references/13-non-negoziabili.md` | Testo completo dei non-negoziabili (SKILL.md ne riporta la sintesi) |
 | `references/04-bilingual-it-us.md` | Regole italiano nativo + inglese US nativo (keyword, unita', phrasal verb, slang, modali) |
 | `references/05-format-selector.md` | I 16 format: quando usarli, obiettivo, chi interpreta, durata, costo, dove approfondire |
 | `references/06-broll-generation.md` | B-roll on richiesta: indicazioni semplici per creator oppure prompt AI |

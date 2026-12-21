@@ -18,6 +18,23 @@ contiene i principi operativi e i non-negoziabili.
 > intonazione, montaggio e durata. Se lo standard cambia, `UPDATE-MAP.md` dice
 > quali file di questa skill riallineare.
 
+> **Si legge per sezioni, non per intero.** Leggi sempre i principi 1, 1.1, 2, 3, 5,
+> 31 e 33. Gli altri solo se il brief li chiama in causa, usando questo indice.
+>
+> | Principio | Si legge quando |
+> |---|---|
+> | 4 Scoring E-R-C | si prepara la ricevuta Voice |
+> | 6 Concept != Format, 7 Verbatim-first | si sceglie il concept e si pescano le frasi |
+> | 8-10 Eseguibilita', scannerizzabilita', CTA | si compila il brief e la CTA |
+> | 11-16, 22 Concretezza, chiarezza, imperfezione, genericita', neofita, specificita', attacchi di frase | si scrive o si rivede il body |
+> | 17-19 Transcreation, lessico di personaggio, imperfezioni fonetiche | si traduce o c'e' un personaggio con voce propria |
+> | 20, 21, 23 Afferma, frammenti, enfasi | il testo ha comandi, frammenti o maiuscole |
+> | 24-27 Emozione nella scena, promesse di scopo, risposta alla domanda, personaggio di settore | skit, interviste, storie |
+> | 28-30 Obiezione, quattro mosse, meccanismo | angolo basato sul problema o confronto |
+> | 32 Blocco prodotto e riuso dei best performer | si scrive il blocco che presenta il prodotto |
+> | 33 Quello che non e' stato detto prima non si da' per noto | si nomina un termine, un luogo o una persona per la prima volta |
+> | Scala del pubblico | lo script nomina numeri di persone |
+
 ---
 
 ## 1. Script = parlato. Sempre.
