@@ -446,7 +446,7 @@ sociale, CTA, Sintassi italiana, Generale).
 | `references/10-parlato-ritmo-e-ponti.md` | Continuita' del discorso: fasi narrative e giunture, lista bianca dei ponti, divieto aforismi, alternanza delle lunghezze, struttura del blocco, passivo e nominale, test di lettura ad alta voce |
 | `references/formats-guide.md` | Strategia, stile, sintassi italiana, selling blocks avanzati, framework operativo, checklist. Si legge dall'indice in cima, per sezioni. **Non contiene piu' i format** (spostati in `formats/`). |
 | `references/formats/*.md` | Un file per format (16 file): Cos'e', Perche' funziona, Come funziona, Struttura, Esempio, Do's & Don'ts. Carica SOLO il file del format scelto. |
-| `references/11-italiano-parlato.md` | Italiano che nessuno direbbe a voce: calchi, burocratese, brochure, grammatica da traduzione. Per output in italiano, in revisione |
+| `references/11-italiano-parlato.md` | Italiano che nessuno direbbe a voce: calchi, burocratese, brochure, grammatica da traduzione, riferimenti non introdotti. Per output in italiano, in revisione |
 | `references/12-umano-nel-loop.md` | Le due fermate con Matteo: scheda di scelta (angolo, idea, format, struttura) e script in chat da approvare prima di compilare visual, note editor e Notion |
 | `references/swipe-video/README.md` | Annunci video che hanno funzionato, come scheletro: indice, regole d'uso e livelli di prova |
 | `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md`, `vincente-04.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |

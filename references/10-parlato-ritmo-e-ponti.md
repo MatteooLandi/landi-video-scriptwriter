@@ -289,6 +289,8 @@ una volta sola, senza fermarsi.
 - Se devi riprendere fiato a meta' frase, quella frase si spezza.
 - Se non ti viene naturale dirlo, si riscrive.
 - Se suona come uno spot, si riscrive.
+- Se chi ascolta non sa a cosa o a chi ti riferisci, lo dici prima (famiglia 5 di
+  `11-italiano-parlato.md`, `[dichiarato: Matteo, 2026-12-21]`).
 
 Il test e' parte del Gate Voice e lascia una riga nella ricevuta
 (`07-review-gates.md`, Gate 3). Non e' un controllo opzionale: senza quella

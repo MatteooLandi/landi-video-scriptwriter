@@ -18,6 +18,15 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(parlato): famiglia 5 di `11-italiano-parlato.md`, i riferimenti che chi ascolta non ha ancora
+  - Copre una cosa o una persona citata prima di presentarla, "il tuo" detto di un figlio e "un'altra marca" senza una marca nominata.
+  - Copre anche "uno" col prodotto in mano, un verbo fuori dal suo senso e un vantaggio scontato detto senza il motivo.
+  - Le sei correzioni di Matteo stanno nella tabella con data.
+  - La prova `evals/italiano-parlato/` ha cinque righe sbagliate e due buone in più.
+  - Una riga nuova sta nel test R10, nel Gate 3 e nel reviewer Voice.
+  - `[dichiarato: Matteo, 2026-12-21]` le correzioni e "applica miglioramenti alla skill generale".
+  - Scriverle come famiglia nuova è `[inferito]`, perché le prime quattro erano già per famiglie.
+  - Nel linter non c'è nessuna regola `[proposta di Claude]`, perché un rinvio non presentato non si riconosce con una regex.
 - feat(qa): passo 0b della catena, `ai-slop-lint.py --tipo video` del Brain prima
   dei gate. Le costruzioni che `voice-lint.py` vedeva e il linter del Brain no sono
   ora nel linter del Brain (regole `VOI`); le regole del parlato restano qui.

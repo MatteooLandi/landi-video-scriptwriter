@@ -2,8 +2,11 @@
 
 Serve al Voice reviewer e a chi scrive, per gli output in italiano. La richiesta
 e' di Matteo `[dichiarato: Matteo, 2026-12-02]`: "come facciamo ad assicurarci che
-i principi di scrittura in italiano vengano seguiti?". Le quattro famiglie e gli
-esempi qui sotto sono una prima stesura `[proposta di Claude]`.
+i principi di scrittura in italiano vengano seguiti?". Le prime quattro famiglie
+e i loro esempi sono una prima stesura `[proposta di Claude]`.
+
+La quinta viene dalle correzioni di Matteo su una prova prima/dopo
+`[dichiarato: Matteo, 2026-12-21]`.
 
 La domanda per ogni frase del parlato: **la direbbe cosi' a un'amica al
 telefono?** Se no, si riscrive con le parole che userebbe.
@@ -59,6 +62,19 @@ col fatto che si vede.
 - Avverbio messo dove lo mette l'inglese: "Ha davvero totalmente cambiato" diventa
   "E' cambiato tutto", oppure il fatto che e' cambiato.
 
+## 5. Riferimenti che chi ascolta non ha ancora
+
+Chi guarda il video non puo' tornare indietro, quindi una frase che rinvia a qualcosa di non detto prima suona come uscita dal nulla.
+
+Per ogni frase ci si chiede se chi ascolta sa gia' a cosa o a chi ci si riferisce, e gli esempi stanno nella tabella in fondo.
+
+- Un gesto, un oggetto o una marca citati come gia' noti si presentano alla prima menzione, con cosa sono e a cosa servono.
+- "Un'altra marca", "un altro modello" e "anche l'altro" presuppongono un primo nominato, e se nello script non c'e' si nomina o si scrive "una marca specifica".
+- Una persona si nomina, perche' "il tuo" o "il mio" detti di un figlio suonano riferiti a un oggetto e "tuo figlio" no.
+- Col prodotto in mano si dice "questo", perche' "uno" ha il tono di un catalogo.
+- Un verbo si usa nel senso che ha con quel soggetto.
+- Un vantaggio che chi ascolta da' per scontato si dice con il motivo per cui scontato non e', senza nominare marche concorrenti, e il claim sul prodotto passa dal Gate 4.
+
 ## Cosa non si tocca
 
 - Le parole vere dei clienti presenti in `verbatim.md` (si puo' ritmarle per la
@@ -76,3 +92,12 @@ frase simile entra nella prova in `evals/italiano-parlato/`.
 
 | Data | Prima | Dopo | Perche' |
 |---|---|---|---|
+| 2026-12-21 | "Poi aspetto che la zuppa scenda." | "Poi aspetto che la zuppa si raffreddi." | Il verbo non esiste con quel soggetto e chi ascolta non capisce. |
+| 2026-12-21 | "La prova del cucchiaino la faccio lo stesso." | "Assaggio un cucchiaino per sentire se scotta, e lo faccio lo stesso." | Un gesto detto come gia' noto sembra uscito dal nulla. Alla prima menzione si dice cos'e' e a cosa serve. |
+| 2026-12-21 | "Ho preso uno scaldavivande portatile." | "Ho preso questo scaldavivande portatile." | Col prodotto in mano si indica, "uno" e' da catalogo. |
+| 2026-12-21 | "E se il tuo termos e' di un'altra marca?" | "E se il tuo termos e' di una marca specifica?" | "Un'altra" presuppone una marca gia' nominata, e nello script non c'e'. |
+| 2026-12-21 | "Se anche il tuo rifiuta il pranzo freddo, scrivimi." | "Se anche tuo figlio rifiuta il pranzo freddo, scrivimi." | "Il tuo" riferito a una persona suona come un oggetto. Le persone si nominano. |
+| 2026-12-21 | "La temperatura sul display e' quella del cibo." | "La temperatura sul display e' esattamente quella del cibo. Sembra scontato, ma non tutti i prodotti sono affidabili, segnano una temperatura e il cibo e' qualche grado sotto." | Un vantaggio che sembra scontato si dice con il motivo per cui non lo e'. La frase sugli altri prodotti e' di Matteo e nei file non ha una fonte, il claim sul prodotto va verificato al Gate 4. |
+
+Le righe del 2026-12-21 vengono da una prova prima/dopo su due brief veri e sono
+generalizzate, senza dati del cliente.

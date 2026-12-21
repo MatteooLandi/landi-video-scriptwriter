@@ -24,3 +24,10 @@ Script di un testimonial in prima persona, formato UGC.
 | Body 16 | Showcase | Uguale. Resto uguale tutto l'anno. | Persona in camera | |
 | Body 17 | Showcase | Ti spiego come funziona, ci vuole un secondo. | Persona in camera | |
 | Body 18 | Showcase | Lo metti in borsa e te lo dimentichi finché non ti serve. | Persona in camera | |
+| Body 19 | Showcase | Poi aspetto che la zuppa scenda. | Persona in camera | |
+| Body 20 | Showcase | La prova del cucchiaino la faccio lo stesso. | Persona in camera | |
+| Body 21 | Showcase | Ho preso uno scaldavivande portatile. | Persona con il prodotto in mano | |
+| Body 22 | Showcase | E se il tuo termos è di un'altra marca? | Persona in camera | |
+| Body 23 | Showcase | Se anche il tuo rifiuta il pranzo freddo, scrivimi. | Persona in camera | |
+| Body 24 | Showcase | Assaggio un cucchiaino per sentire se scotta, e lo faccio lo stesso. | Persona in camera | |
+| Body 25 | Showcase | Quando esco lo scaldo con questo, e il pranzo è pronto prima che mi sieda. | Persona con il prodotto in mano | |

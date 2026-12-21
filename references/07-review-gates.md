@@ -129,7 +129,8 @@ non ha scritto il draft).
 `references/10-parlato-ritmo-e-ponti.md` (continuita', ponti, ritmo, aforismi,
 passivo, lettura ad alta voce) e, per l'italiano,
 `references/11-italiano-parlato.md` (calchi, burocratese, brochure, grammatica da
-traduzione: giudizio del reviewer, il linter ne vede poche).
+traduzione, riferimenti non introdotti: giudizio del reviewer, il linter ne vede
+poche).
 
 ### Soglie
 

@@ -70,5 +70,33 @@
  "Body 18": {
   "gruppo": "buona",
   "frase": "Lo metti in borsa e te lo dimentichi finché non ti serve."
+ },
+ "Body 19": {
+  "gruppo": "correzione",
+  "frase": "Poi aspetto che la zuppa scenda."
+ },
+ "Body 20": {
+  "gruppo": "correzione",
+  "frase": "La prova del cucchiaino la faccio lo stesso."
+ },
+ "Body 21": {
+  "gruppo": "correzione",
+  "frase": "Ho preso uno scaldavivande portatile."
+ },
+ "Body 22": {
+  "gruppo": "correzione",
+  "frase": "E se il tuo termos è di un'altra marca?"
+ },
+ "Body 23": {
+  "gruppo": "correzione",
+  "frase": "Se anche il tuo rifiuta il pranzo freddo, scrivimi."
+ },
+ "Body 24": {
+  "gruppo": "buona",
+  "frase": "Assaggio un cucchiaino per sentire se scotta, e lo faccio lo stesso."
+ },
+ "Body 25": {
+  "gruppo": "buona",
+  "frase": "Quando esco lo scaldo con questo, e il pranzo è pronto prima che mi sieda."
  }
 }

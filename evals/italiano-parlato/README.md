@@ -14,6 +14,13 @@ Le frasi sono inventate. Le "correzioni" derivano dal principio 27 di
 gia' scritto. Le "mai viste" dicono se generalizza, quindi non vanno copiate in
 `11-italiano-parlato.md`.
 
+## Righe aggiunte il 2026-12-21
+
+- Body 19-23 sono cinque correzioni di Matteo della famiglia 5 di `11-italiano-parlato.md`, generalizzate senza dati del cliente.
+- Body 24-25 sono due frasi buone, per misurare i falsi allarmi.
+- `voice-lint.py` da solo trova 0 su 5 delle nuove sbagliate e segnala 0 su 2 delle nuove buone.
+- La misura con il Voice reviewer in cieco sulla bozza aggiornata non e' ancora stata rifatta `[sconosciuto]`.
+
 ## Ultima misura
 
 2026-12-02 `[verificato: una sola esecuzione]`. Reviewer Voice: 8 su 8 mai viste,
