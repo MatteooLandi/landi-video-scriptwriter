@@ -18,6 +18,13 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(scrittura): principio 32, il blocco prodotto dice cosa è, come funziona e
+  perché funziona in poche righe; se il prodotto ha best performer nell'archivio,
+  i loro blocchi prodotto e "perché funziona" si copiano identici o si ritoccano
+  nella forma, soprattutto se stavano a metà video o dopo. `[dichiarato: Matteo,
+  2026-12-18]`. Il blocco copiato vale a prescindere dalla consapevolezza del
+  pubblico, cambia solo il punto del video in cui arriva `[dichiarato: Matteo,
+  2026-12-18]`.
 - test(evals): `scripts/check-voice-patterns-sync.py`, confronta la lista pattern di
   `07-review-gates.md` con `voice-lint.py` (vocabolario, espressioni letterali e
   ponti ammessi) e gira dentro `evals/run.py`. `[proposta di Claude, ok di Matteo

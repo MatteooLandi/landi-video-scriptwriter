@@ -29,6 +29,15 @@ Esempi veri da cui la skill prende il meccanismo prima di scrivere.
 4. Ogni "l'unico", percentuale o numero di clienti va provato per il brand su cui
    scrivi (regola dei claim).
 
+## Blocchi prodotto dei vincenti dello stesso prodotto `[dichiarato: Matteo, 2026-12-18]`
+
+Se la scheda parla dello stesso prodotto su cui scrivi, i blocchi che spiegano
+cosa è, come funziona e perché funziona si possono copiare uguali o ritoccare
+nella forma (più corti, più chiari, più distintivi), a prescindere dalla
+consapevolezza del pubblico: cambia solo dove il blocco cade nel video. Per un
+prodotto diverso vale il punto 3 qui sopra. Regola completa: principio 32 di
+`../02-writing-principles.md`.
+
 ## Come si aggiunge `[proposta di Claude]`
 
 Matteo manda il link o il testo e scrive "salva come reference". La scheda viene

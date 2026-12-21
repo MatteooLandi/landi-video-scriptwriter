@@ -219,6 +219,10 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
    `references/formats-guide.md` (non la guida intera, circa 90 KB): leggi le
    quattro sezioni segnate "sempre" e, delle altre, solo quelle che servono al
    brief `[proposta di Claude, ok di Matteo 2026-12-17]`.
+   Il blocco che presenta il prodotto dice cosa è, come funziona e perché
+   funziona, in poche righe. Se il prodotto ha best performer nell'archivio,
+   riusa o ritocca i loro blocchi prodotto e "perché funziona": principio 32 di
+   `references/02-writing-principles.md` `[dichiarato: Matteo, 2026-12-18]`.
 
 6b. **Seconda fermata: lo script va in chat e Matteo lo approva.** Prima di
    compilare qualsiasi altra cosa mostra in chat solo lo script: i 3 hook e i 2

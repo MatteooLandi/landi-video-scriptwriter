@@ -767,6 +767,41 @@ che resta senza fonte la vede lui, con la marca. `[proposta di Claude]`
 nella battuta e nella recitazione, la situazione di partenza resta una che il target
 vive. `[proposta di Claude]`
 
+## 32. Il blocco prodotto dice cosa è, come funziona e perché funziona
+
+`[dichiarato: Matteo, 2026-12-18]` Quando lo script presenta il prodotto, non
+basta nominarlo. Il blocco dice in poche righe tre cose: cosa è, come funziona e
+perché funziona. Il "perché" sta in una frase e riprende la causa del problema
+(principio 30). Esempio con segnaposto, "[Prodotto] è [cosa è]. Fa [azione
+concreta]. Funziona perché [causa che il prodotto toglie]."
+
+**Se il prodotto ha già best performer nell'archivio** `[dichiarato: Matteo,
+2026-12-18]`:
+
+1. Cerca i blocchi in `products/<prodotto>/<prodotto>-learnings.md` (sezione
+   "Blocchi vincenti"), che segue la catena grezzo, analisi, apprendimento della
+   logica Parker (`docs/parker-architecture-audit.md` del Brain): lo script
+   vincente intero sta nelle fonti del brand, e nel learnings ogni blocco
+   prodotto e "perché funziona" è scritto col testo, lo script di origine, il
+   punto del video, l'esito e la data. In mancanza guarda le schede di
+   `swipe-video/`. `[proposta di Claude, base: il metodo Parker; da confermare
+   con Matteo]`
+2. Puoi copiarli identici. Se un blocco aveva un buco, puoi migliorarlo nella
+   forma: più corto, più chiaro, più distintivo. I fatti, i numeri e i claim
+   restano quelli dell'originale.
+3. Un blocco che ha funzionato a metà video o dopo si replica volentieri. Ha già
+   retto lo spettatore che era arrivato fin lì.
+4. In nota interna scrivi da quale script viene e se è copiato o ritoccato, così
+   chi legge il brief vede cosa è stato riusato.
+
+**Il blocco copiato vale a prescindere dalla consapevolezza** `[dichiarato:
+Matteo, 2026-12-18]`. La spiegazione del prodotto arriva quando la persona è già
+pronta a riceverla. Cambia solo il momento: in un video per un pubblico solution
+aware arriva presto, in uno per un pubblico unaware arriva più tardi. Da lì può
+essere abbastanza standard, perché serve a posizionare il prodotto nel lungo
+termine e a sfruttare le leve e le spiegazioni che funzionano. I claim senza prova
+nel brand restano fuori (Gate 4).
+
 ---
 
 ## Dichiarare la scala del pubblico nel parlato

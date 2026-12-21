@@ -150,7 +150,9 @@ riallineare qui sono elencati in `UPDATE-MAP.md`.
    `references/10-parlato-ritmo-e-ponti.md` (giunture tra blocchi, ponti
    ammessi, ritmo). `references/formats-guide.md` si legge dall'indice in
    cima, per sezioni: le quattro segnate "sempre" e, delle altre, solo
-   quelle utili al brief.
+   quelle utili al brief. Il blocco prodotto dice cosa è, come funziona e perché
+   funziona; se ci sono best performer dello stesso prodotto, riusa o ritocca i
+   loro blocchi (principio 32).
 6b. Seconda fermata. Mostra in chat solo lo script: 3 hook e 2 corti con una
    riga d'idea, parlato e ID della fonte, poi body e CTA. Niente visual, note per
    l'editor, on-screen, B-roll, file o scheda Notion. Prima: lettura ad alta
