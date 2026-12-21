@@ -289,7 +289,7 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero.
    h. Se un gate bouncia → rerun mirato solo del gate affetto, torna al
       passo affetto.
    i. **Regola cardinale grounding:** flavor untraced non e' bounce, aggiungi
-      label `Tono: illustrativo — non verbatim verificato`.
+      label `Tono: illustrativo, non verbatim verificato`.
    j. Lo scoring E-R-C (Emotion, Relevance, Compression) resta parte del
       Voice Review, non ripeterlo separatamente.
 

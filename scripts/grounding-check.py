@@ -210,7 +210,7 @@ def main(argv):
     print(f"grounding-check: brand vault = {len(vault)} file, "
           f"verbatim populated = {verbatim_ok}")
     if not verbatim_ok:
-        print("  NOTE: verbatim sottopopolato — controllo flavor saltato; "
+        print("  NOTE: verbatim sottopopolato, controllo flavor saltato; "
               "solo fact-check attivo")
 
     spoken = extract_spoken_lines(text)

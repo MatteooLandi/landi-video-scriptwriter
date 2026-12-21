@@ -104,7 +104,7 @@ Visual: Animazione meccanismo, molecole, recettori
 
 \[BENEFICI \- 15 sec\]
 
-Esperto: "Il risultato? Ti addormenti in 20 minuti. 
+Esperto: "Così ti addormenti in 20 minuti. 
 
 Raggiungi sonno profondo per 3-4 ore. 
 

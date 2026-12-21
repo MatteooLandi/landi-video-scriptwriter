@@ -505,7 +505,7 @@ reviewer.
 
 - **FLAVOR** (linguaggio, tono, modo di dire, frase "sounds like customer"):
   se non traccia a `verbatim.md` → **WARNING**, aggiungi label
-  `Tono: illustrativo — non verbatim verificato` sulla riga. Non blocca.
+  `Tono: illustrativo, non verbatim verificato` sulla riga. Non blocca.
 - **PROMESSA DI SCOPO** (a cosa serve il prodotto, quale problema affronta, come
   lo fa in termini generali; opinione qualitativa di clienti sostenuta da molte
   recensioni; funzioni che Matteo o il cliente hanno confermato): e' libera, non
@@ -547,7 +547,7 @@ Se `brand-context/verbatim.md` (e i `products/*/verbatim.md`) hanno **meno di
 ~20 righe utili di contenuto** o sono al livello template `(compilare)`:
 
 - Il gate **salta** il controllo flavor.
-- Emette nota: `verbatim sottopopolato — controllo flavor saltato; solo
+- Emette nota: `verbatim sottopopolato, controllo flavor saltato; solo
   fact-check attivo`.
 - Nessun bounce per assenza tracciamento flavor.
 - Reviewer segnala nel receipt: `UNVERIFIED VOICE: skipped (verbatim empty)`.

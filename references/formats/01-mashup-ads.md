@@ -119,7 +119,7 @@ Visual: 3 clip che mostrano ogni feature
 
 \[BENEFITS \- 8 sec\]
 
-VO: "Il risultato? 2 ore in più al giorno. Meno stress. Più controllo."
+VO: "Così hai 2 ore in più al giorno, meno stress e più controllo."
 
 Visual: Persona che lavora serena, chiude laptop presto, tempo con famiglia
 

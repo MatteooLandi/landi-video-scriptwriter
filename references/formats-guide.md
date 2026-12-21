@@ -1640,9 +1640,9 @@ ovvero la forma più biodisponibile di magnesio,
 
 che agisce direttamente sui recettori GABA del cervello.
 
-Il risultato? Non solo ti addormenti più velocemente, 
+Così ti addormenti più velocemente, 
 
-ma raggiungi le fasi di sonno profondo necessarie per un vero recupero."
+e arrivi alle fasi di sonno profondo che servono per recuperare davvero."
 
 Perché funziona:
 
@@ -2412,7 +2412,7 @@ Casi in cui non va (esempi illustrativi).
 | Fase | Funzione | Formula |
 | ----- | ----- | ----- |
 | **1\. Obiezione Riconosciuta** | Validare lo scetticismo | "So cosa stai pensando: ho già provato \[categoria\] e non ha funzionato" |
-| **2\. Screditamento Alternative** | Spiegare perché ha fallito (2-3 motivi specifici) | "La maggior parte dei \[categoria\] sul mercato \[problema 1\], \[problema 2\], \[problema 3\]. Il risultato? \[conseguenza\]" |
+| **2\. Screditamento Alternative** | Spiegare perché ha fallito (2-3 motivi specifici) | "La maggior parte dei \[categoria\] sul mercato \[problema 1\], \[problema 2\], \[problema 3\]. E alla fine \[conseguenza\]" |
 | **3\. Definizione Soluzione Ideale** | Creare i criteri di valutazione PRIMA del prodotto | "Quello che ti serve è \[criterio 1\], \[criterio 2\], e \[criterio 3\]" |
 | **4\. Prodotto come Conseguenza** | Il prodotto entra come unica risposta ai criteri | "Ed è esattamente per questo che \[prodotto\] è \[claim\]" |
 
@@ -2435,7 +2435,7 @@ Se screditi la biodisponibilità, devi definire "ti serve alta biodisponibilità
 
 Fase 1: "So cosa stai pensando: ho già provato integratori per le articolazioni e non ha funzionato. La domanda è: cosa conteneva, e in che forma?"
 
-Fase 2: "Perché la maggior parte degli integratori sul mercato usa curcuma in forma standard, che il corpo elimina prima ancora che arrivi dove serve. Mette insieme ingredienti senza pensare a come interagiscono. E usa titolazioni basse o non dichiarate. Il risultato? Prendi qualcosa ogni giorno, ma le articolazioni non lo sentono."
+Fase 2: "Perché la maggior parte degli integratori sul mercato usa curcuma in forma standard, che il corpo elimina prima ancora che arrivi dove serve. Mette insieme ingredienti senza pensare a come interagiscono. E usa titolazioni basse o non dichiarate. Quindi prendi qualcosa ogni giorno e le articolazioni non lo sentono."
 
 Fase 3: "La biodisponibilità non è un dettaglio. È la differenza tra un integratore che assorbi e uno che elimini. Quello che ti serve è una formula dove ogni principio attivo è nella forma più assorbibile, con titolazioni reali, e dove gli ingredienti lavorano insieme come un sistema."
 
@@ -2445,7 +2445,7 @@ Fase 4: "Vuoi sapere perché Artro è il primo prodotto che consiglio per la rig
 
 Fase 1: "So cosa stai pensando: ho già provato tool di produttività e alla fine li ho abbandonati tutti."
 
-Fase 2: "Perché la maggior parte dei tool sul mercato ti chiede di adattarti al loro sistema invece di adattarsi al tuo. Ti obbliga a configurare tutto manualmente. E aggiunge complessità invece di toglierla. Il risultato? Passi più tempo a gestire il tool che a lavorare."
+Fase 2: "Perché la maggior parte dei tool sul mercato ti chiede di adattarti al loro sistema invece di adattarsi al tuo. Ti obbliga a configurare tutto manualmente. E aggiunge complessità invece di toglierla. E finisce che passi più tempo a gestire il tool che a lavorare."
 
 Fase 3: "Quello che ti serve è un sistema che impara il tuo modo di lavorare, si configura da solo, e ti dice cosa fare. Non il contrario."
 
@@ -2455,7 +2455,7 @@ Fase 4: "Ed è esattamente il motivo per cui abbiamo creato \[Prodotto\]."
 
 Fase 1: "So cosa stai pensando: ho già speso centinaia di euro in creme e sieri e la mia pelle è uguale."
 
-Fase 2: "Perché la maggior parte dei prodotti skincare usa percentuali di principio attivo troppo basse per fare effetto. Aggiunge profumazioni e conservanti che irritano più di quanto trattano. E non considera che la pelle ha bisogno di principi attivi che lavorano in sinergia, non in competizione. Il risultato? Applichi prodotti ogni giorno, ma la pelle non cambia."
+Fase 2: "Perché la maggior parte dei prodotti skincare usa percentuali di principio attivo troppo basse per fare effetto. Aggiunge profumazioni e conservanti che irritano più di quanto trattano. E non considera che la pelle ha bisogno di principi attivi che lavorano in sinergia, non in competizione. E così applichi prodotti ogni giorno e la pelle non cambia."
 
 Fase 3: "Quello che ti serve è una formula con concentrazioni clinicamente efficaci, senza irritanti, dove ogni ingrediente potenzia l'azione dell'altro."
 
