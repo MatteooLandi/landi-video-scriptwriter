@@ -79,6 +79,14 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    skill.
 
 2. **Carica il contesto brand + info topic.** 
+   a0. Se lavori nel Landi Brain o in un cliente collegato, per prima cosa
+      lancia `scripts/contesto-brand.py <cartella cliente> --prodotto <nome>
+      --materiale annunci` (nei clienti sta in `landi-system/scripts/`) e leggi
+      i file che elenca: cause, posizionamento, personas, scheda prodotto,
+      parole dei clienti, angoli, annunci dei competitor, video migliori,
+      YouTube. Che cosa prendere da ognuno sta in `docs/leggere-il-brand.md`
+      `[dichiarato: Matteo, 2026-12-27]`. Da `_video-migliori.md` e
+      `_youtube.md` prendi formule degli hook, primi secondi e scene.
    a. Cerca prima brand-context, ricerca e input gia' forniti. Chiedi
       positioning, verbatim o dettagli topic solo se indispensabili e assenti;
       se l'utente non li ha, valuta la ricerca web secondo le autorizzazioni.
