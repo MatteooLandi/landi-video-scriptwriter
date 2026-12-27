@@ -165,7 +165,7 @@ specificity.
 **🔍 Perche'**
 Il format Founder Ad richiede founder reale con storia reale. Senza founder
 identificabile e' un UGC generico travestito. Vedi
-`references/formats/09-founder-ad.md`.
+`references/formats/11-founder-ads.md`.
 
 ---
 
