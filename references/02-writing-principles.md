@@ -796,6 +796,13 @@ perché funziona. Il "perché" sta in una frase e riprende la causa del problema
 (principio 30). Esempio con segnaposto, "[Prodotto] è [cosa è]. Fa [azione
 concreta]. Funziona perché [causa che il prodotto toglie]."
 
+**Nel "come funziona" si nominano gli ingredienti** `[dichiarato: Matteo,
+2026-12-28]`: "inseriamo anche i nomi di alcuni ingredienti pertinenti per
+rendere tutto più credibile e concreto come meccanismo della soluzione". Quando
+ingredienti, materiali o parti spiegano il funzionamento, lo script ne nomina
+alcuni, ognuno con quello che fa. Si scelgono dalla lista completa del prodotto,
+e l'effetto attribuito è quello che il brand dichiara (Gate 4).
+
 **Se il prodotto ha già best performer nell'archivio** `[dichiarato: Matteo,
 2026-12-18]`:
 
