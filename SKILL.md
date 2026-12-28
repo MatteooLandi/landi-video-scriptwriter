@@ -68,6 +68,11 @@ uno script esistente: attiva (il rewrite si tratta come draft e passa dai gate).
 
 Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
 
+**Leggi per fase.** `references/16-lettura-per-fase.md` dice che cosa aprire in ogni
+fase, che cosa lasciare chiuso e quale controllo fare prima di passare alla successiva.
+Aprilo per primo. Dove un passo qui sotto cita un file intero, valgono le sezioni di quella
+tabella.
+
 0. **Rileva la modalita.** Se la richiesta arriva da `build-broll-library` o
    chiede la footage library standard del brand, leggi
    `references/09-standard-broll-library.md`, produci quel solo output e salta i
@@ -368,6 +373,7 @@ Relevance, Compression) del Voice Reviewer e le checklist di
 | `references/12-umano-nel-loop.md` | Le due fermate con Matteo: scheda di scelta (angolo, idea, format, struttura) e script in chat da approvare prima di compilare visual, note editor e Notion |
 | `references/14-review-esperto-vendita.md` | In BOZZA. Review dell'esperto di vendita sullo script completo, prima della seconda fermata: regole di Stefan Georgi con le fonti, quando gira, cosa consegna |
 | `references/15-pattern-dai-brief.md` | Scelte che tornano nei brief video andati bene e in quelli andati male, con i soli conteggi e i limiti del campione |
+| `references/16-lettura-per-fase.md` | In prova. Cosa aprire in ogni fase e quale controllo fare prima di passare alla successiva |
 | `references/swipe-video/README.md` | Annunci video che hanno funzionato, come scheletro: indice, regole d'uso e livelli di prova |
 | `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md`, `vincente-04.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |
 | `references/swipe-video/studio-brand.md` | BOZZA. Come si studiano le ads dei brand scelti da Matteo per ricavarne strutture |

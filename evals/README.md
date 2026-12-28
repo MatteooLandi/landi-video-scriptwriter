@@ -47,3 +47,14 @@ Per ogni fixture in `fixtures/`:
 3. Lancia `python3 evals/run.py fixtures/NN-descrizione.md` e verifica risultato.
 4. Se atteso ≠ effettivo, decidi: e' un bug del linter (fixa) o l'atteso e'
    sbagliato (aggiorna frontmatter).
+
+## Confronto alla cieca fra due versioni
+
+Serve quando cambia cosa si legge o come è scritta la skill, perché i linter non vedono la qualità dello script.
+
+1. Ogni versione scrive gli stessi brief in una chat o in un agente nuovo, con lo stesso modello e con angolo, format e struttura già scelti. Nessuno dei due sa che è una prova.
+2. Gli script, solo hook, body e CTA, vanno in `prima/` e `dopo/` dentro una cartella fuori da questo repository.
+3. `python3 evals/prova-cieca.py <cartella>` li mischia in A e B.
+4. Matteo vota, poi `--voti A,B,pari` apre la chiave.
+
+Per esempio, con tre brief e i voti `A,B,A` lo script dice quante volte ha vinto ogni versione.
