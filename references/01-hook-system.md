@@ -20,7 +20,9 @@ testo on-screen, hook visuali "furbi", segnali di filtro audience, regole
 ## 1. Il sistema a 4 layer (la base di ogni hook)
 
 Un hook completo e' sempre la somma di quattro layer. Parti sempre da WHO e
-WHAT STAGE, poi scegli l'attacco copy e il visual.
+WHAT STAGE, poi scegli l'attacco copy. Quando scrivi il parlato (prima della
+seconda fermata) bastano i primi tre; il visual e il testo on-screen si definiscono
+dopo il sì di Matteo (`SKILL.md`, passo 5).
 
 - **WHO (filtro audience).** Chi deve fermarsi. Un hook che attira il pubblico
   sbagliato brucia ogni euro speso dopo.
@@ -62,6 +64,20 @@ sopra sono cio' che rende l'attenzione qualificata.
 6. Filtra l'audience (vedi segnali sopra).
 7. Scrivi 10, scegline 3 (default brief) o 5. Il primo hook non e' mai il
    migliore.
+8. **Scritto per essere detto.** `[dichiarato: Matteo, 2026-12-28]` Il parlato
+   dell'hook si scrive come lo direbbe una persona, una frase che si capisce al
+   primo ascolto. Una domanda con un numero da stimare o due verbi di fila si
+   riscrive. Una formula che va bene su una static ("Basta con il latte freddo")
+   nel parlato non suona bene: resta come testo on-screen, dove si legge in un
+   attimo. Nel parlato si racconta quello che e' successo.
+9. **Precisione e immediatezza dipendono dal mercato.** `[dichiarato: Matteo,
+   2026-12-28]` In un mercato molto sofisticato, con un target gia' consapevole
+   (per esempio Solution Aware), si puo' essere piu' precisi e restringere il
+   pubblico, anche se alcune parole richiamano meno facilmente chi guarda. In ogni
+   caso chi scorre vede l'ad in mezzo a tanti video: deve trovarla interessante in
+   pochissimo tempo. Le parole sono quelle del target (esempio dalla correzione
+   di Matteo su un hook per uno scaldabiberon: "latte", perche' "bottiglia" non
+   rende chiaro di cosa si parla).
 
 ---
 
@@ -587,26 +603,24 @@ Un loop rotto e' peggio di nessun loop: sembra manipolatorio.
 
 ---
 
-## 10. Checklist hook (dalla guida, 6.2)
+## 10. Checklist hook
 
-- Il visual e' in movimento o ha un'espressione facciale forte?
-- Le prime parole identificano il target O creano curiosita'?
-- C'e' un gap informativo che richiede risoluzione?
+- Si capisce al primo ascolto, detto a voce (regola 8, sez. 2)?
+- E' specifico, e le prime parole fanno riconoscere il target o creano curiosita'
+  con almeno un segnale tra Target, Problema, Categoria (meglio combinati)?
 - Il prodotto NON appare nei primi 3 secondi (o l'hook e' organico)? La
   categoria in mano nella situazione d'uso e' ammessa solo negli hook corti
   problem o solution aware (sez. 5).
-- L'hook e' specifico, non generico?
-- Ha almeno un segnale tra Target, Problema, Categoria (meglio combinati)?
-- Ha il suo testo on-screen, diverso dal parlato?
+- Ha il suo testo on-screen, diverso dal parlato, e funziona muto (sound-off test)?
+  Il visual e' in movimento o ha un'espressione facciale forte?
 - Ha un framework diverso dagli altri 2 (ossatura con le parti tra parentesi
-  quadre)? E' diverso anche per visual, entry point, emozione o awareness?
-- Hai guardato i contenuti organici della ricerca prima di inventarlo (sez. 6.0)?
-- L'ossatura viene da qualcosa che esiste già, e la fonte è scritta accanto (sez. 6.0a)?
+  quadre), e un entry point, un'emozione o una awareness diversi (sez. 3)?
+- L'ossatura viene da qualcosa che esiste gia' (ricerca organica, sez. 6.0, o
+  sez. 6.0a), con la fonte scritta accanto?
 - Se racconta un momento preciso, la scena finisce o continua nel body (sez. 6.0a)?
-- Il dubbio cade sugli altri prodotti e mai sul nostro (principio 34)?
-- Funziona muto (sound-off test)?
+  Il dubbio cade sugli altri prodotti e mai sul nostro (principio 34)?
 - Aggancia Body 1 senza stacchi bruschi (letto ad alta voce)? Se no, il taglio
-  e' scritto in "Note per Editor" della sua riga (vedi §8a)?
+  e' scritto in "Note per Editor" della sua riga (vedi §8a).
 
 ---
 

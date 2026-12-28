@@ -66,7 +66,10 @@ Questi vincono su tutto il resto. Dettaglio in `references/02-writing-principles
   di esecuzione.
 - **Afferma, non comandare.** Fuori dalla CTA e dalle istruzioni, niente
   impalcatura `Smetti di X, inizia a Y`. Chi parla dice cosa ha visto e cosa
-  gli e' successo, e lascia la conclusione a chi guarda.
+  gli e' successo, e lascia la conclusione a chi guarda. Eccezione: "Smetti di X" e "Basta con X"
+  vanno bene come testo on-screen dell'hook, se la riga e' breve, non aggressiva e
+  dentro il tono di voce del brand. Nel parlato restano da riscrivere
+  `[dichiarato: Matteo, 2026-12-28]`.
 - **Frammenti solo se il montaggio li regge.** Il vincolo scatta da tre frasi
   senza verbo di fila ("Niente X. Niente Y. Niente Z."): passano se ogni
   frammento e' uno stacco, una clip o un beat dichiarato nelle note, altrimenti

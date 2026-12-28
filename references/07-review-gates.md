@@ -107,15 +107,13 @@ indicate. Svuota le celle dove basta il girato del creator.
 - Testo on-screen identico tra due hook base: ogni variante porta un on-screen
   diverso e coerente con il suo parlato (`hook-lint.py`, `AP-02`)
   `[dichiarato: Matteo, 2026-11-19]`
-- Due hook base con la stessa ossatura, anche se parole e visual cambiano
-  (`01-hook-system.md` §3) `[dichiarato: Matteo, 2026-12-28]`. Lo controlla chi
-  rilegge, il linter non riconosce l'ossatura
-- Hook che racconta un momento preciso e lo interrompe a metà con il prodotto,
-  quando il body non continua quel racconto (`01-hook-system.md` §6.0a,
-  `[dichiarato: Matteo, 2026-12-28]`). Lo controlla chi rilegge
-- Hook che mette in dubbio il nostro prodotto (principio 34 di
-  `02-writing-principles.md`) `[dichiarato: Matteo, 2026-12-28]`. Si riscrive
-  prima della consegna, e lo controlla chi rilegge
+- **Rilettura a voce alta** `[proposta di Claude, da confermare con Matteo]`.
+  Un solo passaggio, fatto da chi rilegge, al posto di tre controlli separati
+  che il linter non sa fare: l'hook si capisce al primo ascolto; non ha la stessa
+  ossatura di un altro hook (`01-hook-system.md` §3, `[dichiarato: Matteo,
+  2026-12-28]`); non racconta un momento preciso interrotto a meta' dal prodotto
+  (§6.0a); non mette in dubbio il nostro prodotto (principio 34 di
+  `02-writing-principles.md`). Si riscrive prima della consegna.
 - Segnali audience assenti (nessun marker Target/Problema/Categoria)
 - Prime 3 parole da throat-clearing italiano ("allora", "quindi", "insomma",
   "beh"), solo per hook da narratore ed educational VSL

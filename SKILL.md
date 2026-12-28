@@ -181,21 +181,23 @@ formato: da lì si prende la mossa, le frasi si scrivono da zero. Apri anche
 brief video di Matteo. Consiglia, non vieta `[dichiarato: Matteo, 2026-12-28]`.
 
 5. **Genera i 3 hook e i 2 hook corti** (`_short`, problem o solution aware,
-   orientati a prodotto e conversione). Applica il sistema completo in
-   `references/01-hook-system.md`: layer WHO + WHAT STAGE + HOW-Copy + HOW-Visual,
-   tipi/archetipi/open-loop, testo on-screen obbligatorio per ogni hook, segnali
-   Target+Problema+Categoria, regole "non sembrare una pubblicita' nei primi 3s",
-  logica di ricombinazione hook>body per creare varianti. Distingui l'idea dei tre
-  hook, non soltanto il look. Ogni hook parte da un'ossatura che esiste già, con
-  la fonte scritta accanto, e la scena non si ferma a metà per il prodotto
-  (§6.0a) `[dichiarato: Matteo, 2026-12-28, i passi proposta di Claude]`. Usa gli hook e gli snippet della mappa come
-  materiale di partenza: sviluppa tre aperture video con idee o percorsi
-  diversi, testo a schermo distinto dal parlato e gesto visivo producibile.
-  Non copiare meccanicamente una headline statica nel parlato; conserva ID e
-  stato del claim nelle note strategiche e verifica la prova prima di usarlo.
-  Fino alla seconda fermata (6b) fissi idea e parlato di ogni hook; testo
-  on-screen e dettaglio visivo si scrivono dopo il sì di Matteo.
-  Per l'ispirazione, `references/hook-swipe-file.md` si legge per parti: in italiano apri solo "Come usarlo", i "Principi psicologici" e, se il prodotto rientra in una di queste categorie, la sua sezione: `Pet`, `Jewelry`, `Fashion`, `Home`, `Beauty`, `Wellness`. Non aprire `General` ne' i dialoghi in inglese. Le sezioni inglesi complete servono solo per gli script in inglese US. [proposta di Claude, ok di Matteo 2026-12-17: variante B]
+   orientati a prodotto e conversione), con `references/01-hook-system.md`.
+   - **Parti da qualcosa che esiste.** Ricerca organica, hook e snippet della
+     mappa, schede vincenti: l'ossatura ha la fonte scritta accanto, e la scena
+     non si ferma a metà per il prodotto (§6.0a)
+     `[dichiarato: Matteo, 2026-12-28, i passi proposta di Claude]`. Una headline
+     statica non si copia nel parlato; ID e stato del claim restano nelle note
+     strategiche e la prova si verifica prima di usarla.
+   - **Tre idee diverse, scritte per essere dette.** Ognuno ha un'idea e un
+     framework diversi, e il parlato si capisce al primo ascolto (regola 8, §2).
+     Cambia l'idea d'ingresso, non soltanto il look. `[dichiarato: Matteo, 2026-12-28]`
+   - **Prima della seconda fermata (6b)** fissi idea e parlato. Testo on-screen,
+     visual e gesto producibile si scrivono dopo il sì di Matteo.
+   - **Ispirazione.** `references/hook-swipe-file.md` si legge per parti: in
+     italiano apri "Come usarlo", i "Principi psicologici" e la sezione della
+     categoria (`Pet`, `Jewelry`, `Fashion`, `Home`, `Beauty`, `Wellness`), mai
+     `General` né i dialoghi in inglese; le sezioni inglesi servono solo per gli
+     script in inglese US. `[proposta di Claude, ok di Matteo 2026-12-17: variante B]`
 
 6. **Scrivi il body.** Usa i selling blocks e i principi di scrittura parlata di
    `references/02-writing-principles.md` (per sezioni: l'indice in cima dice quali
