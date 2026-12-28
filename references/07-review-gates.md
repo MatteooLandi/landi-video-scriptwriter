@@ -110,6 +110,9 @@ indicate. Svuota le celle dove basta il girato del creator.
 - Due hook base con la stessa ossatura, anche se parole e visual cambiano
   (`01-hook-system.md` §3) `[dichiarato: Matteo, 2026-12-28]`. Lo controlla chi
   rilegge, il linter non riconosce l'ossatura
+- Hook che racconta un momento preciso e lo interrompe a metà con il prodotto,
+  quando il body non continua quel racconto (`01-hook-system.md` §6.0a,
+  `[dichiarato: Matteo, 2026-12-28]`). Lo controlla chi rilegge
 - Hook che mette in dubbio il nostro prodotto (principio 34 di
   `02-writing-principles.md`) `[dichiarato: Matteo, 2026-12-28]`. Si riscrive
   prima della consegna, e lo controlla chi rilegge

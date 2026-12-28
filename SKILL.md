@@ -186,7 +186,9 @@ brief video di Matteo. Consiglia, non vieta `[dichiarato: Matteo, 2026-12-28]`.
    tipi/archetipi/open-loop, testo on-screen obbligatorio per ogni hook, segnali
    Target+Problema+Categoria, regole "non sembrare una pubblicita' nei primi 3s",
   logica di ricombinazione hook>body per creare varianti. Distingui l'idea dei tre
-  hook, non soltanto il look. Usa gli hook e gli snippet della mappa come
+  hook, non soltanto il look. Ogni hook parte da un'ossatura che esiste già, con
+  la fonte scritta accanto, e la scena non si ferma a metà per il prodotto
+  (§6.0a) `[dichiarato: Matteo, 2026-12-28, i passi proposta di Claude]`. Usa gli hook e gli snippet della mappa come
   materiale di partenza: sviluppa tre aperture video con idee o percorsi
   diversi, testo a schermo distinto dal parlato e gesto visivo producibile.
   Non copiare meccanicamente una headline statica nel parlato; conserva ID e
@@ -366,6 +368,7 @@ Relevance, Compression) del Voice Reviewer e le checklist di
 | `references/15-pattern-dai-brief.md` | Scelte che tornano nei brief video andati bene e in quelli andati male, con i soli conteggi e i limiti del campione |
 | `references/swipe-video/README.md` | Annunci video che hanno funzionato, come scheletro: indice, regole d'uso e livelli di prova |
 | `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md`, `vincente-04.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |
+| `references/swipe-video/studio-brand.md` | BOZZA. Come si studiano le ads dei brand scelti da Matteo per ricavarne strutture |
 | `references/hook-types-library.md` | Libreria dei 20 tipi di hook (preset di apertura) |
 | `references/hook-swipe-file.md` | Swipe file hook in inglese (dialogo per format + ~450 formule per categoria/nicchia) + principi psicologici estratti per scrivere hook italiani nativi (non tradotti alla lettera). In italiano si leggono solo "Come usarlo", i principi e la sezione della categoria del prodotto |
 

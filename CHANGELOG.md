@@ -18,6 +18,9 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(hook): sezione 6.0a, prima la struttura e poi le parole. Un momento preciso non si interrompe a metà con il prodotto (`dichiarato: Matteo, 2026-12-28`), con ordine delle fonti e tre test (`proposta di Claude`)
+- fix(hook): quando il livello di consapevolezza scende non si aggiunge più una frase ponte se il body si apre già con il passaggio al prodotto (`inferito`, dalla stessa correzione)
+- docs(swipe): `swipe-video/studio-brand.md`, come si studiano le ads dei brand scelti da Matteo per ricavarne strutture di hook e di annuncio (`dichiarato: Matteo, 2026-12-28` lo studio, i passi `proposta di Claude`), in BOZZA
 - feat(hook): quando si aggiunge un hook a un video che funziona si scrive il livello di consapevolezza di quello vecchio e di quello nuovo, e per scalare se ne prevede uno problem aware o unaware (`dichiarato: Matteo, 2026-12-28`)
 - docs(principi): confermato il personaggio scettico in podcast e skit, se dubita per colpa dei prodotti provati prima (`dichiarato: Matteo, 2026-12-28`)
 - feat(hook): i 3 hook base cambiano anche framework, cioè la composizione della frase, con il test dell'ossatura (`dichiarato: Matteo, 2026-12-28`, il test è `proposta di Claude`)

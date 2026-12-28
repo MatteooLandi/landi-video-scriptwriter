@@ -8,8 +8,10 @@ Esempi veri da cui la skill prende il meccanismo prima di scrivere.
   "Scheletro nel Brain"]`: `[prodotto]` al posto di marca e categoria, esito "ha
   funzionato", nessun numero, nessun cliente nominato. Il testo originale e i
   risultati stanno fuori dal Brain.
-- **Annunci pubblici di altri brand** `[proposta di Claude]`: testo come
-  pubblicato, grezzo in `sources/video-ads-swipe/<ID>/` del Brain.
+- **Annunci pubblici di altri brand** `[dichiarato: Matteo, 2026-12-28]`: i brand
+  li sceglie Matteo, entrano le strutture con il link all'annuncio. Passi in
+  [studio-brand.md](studio-brand.md), grezzo in `sources/video-ads-swipe/<brand>/`
+  del Brain.
 
 ## Livello di prova `[proposta di Claude]`
 

@@ -109,9 +109,11 @@ Quando si aggiunge un hook a un video che funziona, accanto a quello vecchio e a
 quello nuovo si scrive il livello di consapevolezza. Un hook sul difetto di un
 altro prodotto parla a chi conosce già la categoria (solution aware) o il
 prodotto (product aware). Per scalare ancora lo stesso video se ne prevede
-almeno un altro problem aware o unaware. Se il livello scende, prima di
-riprendere il body serve la frase che porta dal problema al prodotto (sequenza
-per livello in `formats-guide.md` 1.3).
+almeno un altro problem aware o unaware. Se il livello scende, lo spettatore deve
+passare dal problema al prodotto (sequenza per livello in `formats-guide.md`
+1.3). Spesso quel passaggio lo fa già la prima frase del body, per esempio
+"Invece [prodotto] è perfetto per". In quel caso l'hook si ferma al problema
+`[inferito: dalla correzione di Matteo del 2026-12-28, sez. 6.0a]`.
 
 Non tutti gli hook devono legarsi all'intero body. Puoi creare varianti con punti
 di ingresso diversi o concetti simili ma non uguali, che si connettono a pezzi
@@ -296,6 +298,48 @@ sorprendenti da guardare.
 Hai tre livelli di libreria, dal piu' operativo al piu' fine. Usali insieme:
 scegli un archetipo, poi un tipo specifico, poi verifica il meccanismo di
 curiosita'.
+
+### 6.0a Prima la struttura, poi le parole
+
+`[dichiarato: Matteo, 2026-12-28]` Un hook può avere il concetto giusto e la forma
+sbagliata. L'errore corretto da Matteo è una scena che succede in un momento
+preciso, interrotta a metà da una frase col prodotto.
+
+I passi e i test qui sotto sono `[proposta di Claude]`.
+
+1. Rileggi il body. Se contiene già quel concetto, parti da come lo dice.
+2. Scegli un'ossatura che esiste già, in quest'ordine
+   - hook andati bene dello stesso brand
+   - schede dei vincenti in `swipe-video/`
+   - contenuti organici della ricerca (sez. 6.0)
+   - annunci dei brand studiati (`swipe-video/studio-brand.md`)
+   - librerie (sez. 6a, 6c e 7)
+3. Scrivi l'ossatura con le parti tra parentesi quadre, poi riempila con le parole
+   del target.
+4. Accanto all'hook scrivi da dove viene l'ossatura. Se l'hai inventata, scrivi
+   "ossatura nuova, mai provata".
+5. Leggi hook e prima frase del body di seguito, ad alta voce.
+
+Tre test prima di consegnare.
+
+- **La scena finisce?** Un momento preciso ("ero in fila al bar") promette un
+  racconto. O il body lo continua, o si racconta un'abitudine ("ogni volta che
+  uscivo").
+- **Il prodotto arriva una volta sola?** Se il body si apre presentando il
+  prodotto, l'hook non lo anticipa con "adesso uso questo".
+- **Il tempo dei verbi regge?** Passare da "piangeva" ad "adesso" nella stessa
+  battuta chiude la storia prima che interessi.
+
+Esempio illustrativo, per una borraccia termica. Il body comincia con "Invece
+questa resta fredda fino a sera".
+
+| Versione | Hook | Perché |
+|---|---|---|
+| Da riscrivere | "Ero in treno e la mia acqua era già calda. Adesso la tengo fredda io, con questa." | la scena si ferma a metà e il prodotto arriva due volte |
+| Riscritta | "Ogni volta che prendevo il treno, dopo un'ora bevevo acqua calda." | abitudine completa, il body risponde con "Invece" |
+
+Ossatura della seconda versione: [ogni volta che] + [situazione] + [cosa andava
+storto].
 
 ### 6.0 I contenuti organici della ricerca
 
@@ -549,6 +593,8 @@ Un loop rotto e' peggio di nessun loop: sembra manipolatorio.
 - Ha un framework diverso dagli altri 2 (ossatura con le parti tra parentesi
   quadre)? E' diverso anche per visual, entry point, emozione o awareness?
 - Hai guardato i contenuti organici della ricerca prima di inventarlo (sez. 6.0)?
+- L'ossatura viene da qualcosa che esiste già, e la fonte è scritta accanto (sez. 6.0a)?
+- Se racconta un momento preciso, la scena finisce o continua nel body (sez. 6.0a)?
 - Il dubbio cade sugli altri prodotti e mai sul nostro (principio 34)?
 - Funziona muto (sound-off test)?
 - Aggancia Body 1 senza stacchi bruschi (letto ad alta voce)? Se no, il taglio
