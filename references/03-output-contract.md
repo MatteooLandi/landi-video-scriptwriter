@@ -57,7 +57,7 @@ Them e il risultato e' il modello.
 | Campo | Cosa contiene |
 |---|---|
 | Winning ads / Video reference | Il link al video di riferimento dello stile, se esiste. |
-| Target Audience | Una frase. |
+| Target Audience | Il nome della buyer persona, copiato com'è in `products/{prodotto}/buyer-personas.md` e nella ricerca. Esempio: `Si depila spesso e vuole la pelle liscia senza puntini`. `[dichiarato: Matteo, 2026-12-28]` Se il file manca, una frase, e in chat si dice che manca. `[proposta di Claude]` |
 | Angle | Una frase sola, la tesi senza il suo sviluppo. Esempio: `La stessa camera non dovrebbe avere sempre lo stesso prezzo.` |
 | Format | Il nome del format e, se serve, la forma. Esempio: `Us vs Them in forma di intervista`. |
 | Note di editing | Prima riga in grassetto con il dispositivo visivo ricorrente (`Split-screen verticale: ...`). Poi una riga per regola, una sola informazione per riga: scritte fisse, chi parla, quando compare il testo, tag di target. Se qualcosa si regola solo al bisogno, una riga con freccia: `→ Se serve, rallentiamo le pause dei due attori mentre l'altro parla.` |

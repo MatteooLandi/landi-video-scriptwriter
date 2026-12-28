@@ -18,6 +18,7 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(brief): nella testata, `Target Audience` è il nome della buyer persona copiato dal file delle buyer persona (`dichiarato: Matteo, 2026-12-28`)
 - feat(body): nel "come funziona" del blocco prodotto si nominano gli ingredienti o le parti pertinenti, ognuno con quello che fa (`dichiarato: Matteo, 2026-12-28`)
 - feat(hook): se il creator legge il commento di un utente, il brief separa `Legge il commento` da `Parla di sé` e dice il gesto (`dichiarato: Matteo, 2026-12-28`). `hook-lint.py` in questo caso non segnala più il commento a schermo come copia né come troppo lungo (`proposta di Claude`), nuova fixture 10
 - feat(hook): sezione 6.0a, prima la struttura e poi le parole. Un momento preciso non si interrompe a metà con il prodotto (`dichiarato: Matteo, 2026-12-28`), con ordine delle fonti e tre test (`proposta di Claude`)
