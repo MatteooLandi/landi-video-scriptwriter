@@ -111,7 +111,9 @@ Leggi questi file end-to-end **prima** di aprire il draft:
    telefono? Applica `references/11-italiano-parlato.md`: calchi dall'inglese,
    burocratese, frasi da brochure, grammatica da traduzione, riferimenti che chi
    ascolta non ha ancora, principio 33 (cosa o persona citata prima di averla presentata, "il
-   tuo" detto di un figlio, "un'altra marca" senza una marca nominata). Il linter
+   tuo" detto di un figlio, "un'altra marca" senza una marca nominata, "il numero" al
+   posto di "la temperatura"). Segna anche ogni battuta che fa dubitare del prodotto
+   venduto (principio 34), con la riscrittura che sposta il dubbio sugli altri. Il linter
    vede poco di queste forme, quindi la passata si fa anche con zero flag. Ogni riga
    bocciata va in `FLAGS` con la famiglia `italiano`.
 

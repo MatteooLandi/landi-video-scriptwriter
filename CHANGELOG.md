@@ -18,6 +18,10 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(hook): i 3 hook base cambiano anche framework, cioè la composizione della frase, con il test dell'ossatura (`dichiarato: Matteo, 2026-12-28`, il test è `proposta di Claude`)
+- feat(hook): sezione 6.0, i contenuti organici della ricerca si guardano per primi e si possono replicare (`dichiarato: Matteo, 2026-12-28`)
+- feat(principi): principio 34, il dubbio cade sugli altri prodotti e mai sul nostro (`dichiarato: Matteo, 2026-12-28`)
+- feat(parlato): un numero o una scritta si chiamano con quello che indicano, "la temperatura" (`dichiarato: Matteo, 2026-12-28`)
 - feat(pattern): reference nuovo `15-pattern-dai-brief.md`, scelte che tornano nei video andati bene e in quelli andati male, con i soli conteggi (`dichiarato: Matteo, 2026-12-28`)
 - feat(hook): il problema si chiama come lo chiama il pubblico, il termine clinico è una variante. Un espediente che ferma lo scroll si segnala e si giudica sul costo per acquisto (`dichiarato: Matteo, 2026-12-28`)
 - feat(hook): chi fa un hook. Il creator registra solo un parlato inedito o un visual nuovo, l'editor monta ciò che riusa hook e body (`dichiarato: Matteo, 2026-12-28`). Sostituisce il punto aperto sui due hook corti

@@ -107,6 +107,12 @@ indicate. Svuota le celle dove basta il girato del creator.
 - Testo on-screen identico tra due hook base: ogni variante porta un on-screen
   diverso e coerente con il suo parlato (`hook-lint.py`, `AP-02`)
   `[dichiarato: Matteo, 2026-11-19]`
+- Due hook base con la stessa ossatura, anche se parole e visual cambiano
+  (`01-hook-system.md` §3) `[dichiarato: Matteo, 2026-12-28]`. Lo controlla chi
+  rilegge, il linter non riconosce l'ossatura
+- Hook che mette in dubbio il nostro prodotto (principio 34 di
+  `02-writing-principles.md`) `[dichiarato: Matteo, 2026-12-28]`. Si riscrive
+  prima della consegna, e lo controlla chi rilegge
 - Segnali audience assenti (nessun marker Target/Problema/Categoria)
 - Prime 3 parole da throat-clearing italiano ("allora", "quindi", "insomma",
   "beh"), solo per hook da narratore ed educational VSL

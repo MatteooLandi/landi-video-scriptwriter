@@ -78,7 +78,31 @@ stesso hook, non un nuovo hook. Il nome della riga `Module` segue
 Genera sempre **3 hook diversi** che:
 
 - funzionano **concettualmente** con lo stesso body, e
-- differiscono per **visual, entry point, emozione o livello di consapevolezza**.
+- hanno ognuno un **framework diverso**, cioe' una composizione diversa
+  dell'hook, e
+- differiscono anche per **visual, entry point, emozione o livello di consapevolezza**.
+
+**Il framework cambia da un hook all'altro.** `[dichiarato: Matteo, 2026-12-28]`:
+"gli hook devono differire anche per framework (composizione dell'hook)". Il
+framework e' l'ossatura della frase, cioe' con che cosa apre, che cosa mette
+dopo e dove si ferma. I framework da cui scegliere stanno nella sez. 6 e nella
+sez. 7 (archetipi, 20 tipi, formula vault).
+
+Test `[proposta di Claude]`: riscrivi ogni hook con le parti variabili tra
+parentesi quadre. Se due ossature coincidono, uno dei due si riscrive, anche
+quando parole e visual sono diversi. Quando lo script esce in chat, accanto a
+ogni hook c'e' il suo framework in due o tre parole.
+
+Esempio illustrativo, per una borraccia termica:
+
+| Hook | Ossatura | Framework |
+|---|---|---|
+| "Alle undici il mio caffe' era gia' freddo, tutte le mattine." | [ora] + [cosa andava storto] + [quanto spesso] | racconto |
+| "Quante volte hai buttato il caffe' perche' era freddo?" | [domanda] + [gesto] + [motivo] | domanda |
+| "Ho versato il caffe' alle sette. Adesso sono le tre." | [azione] + [ora] + [seconda ora] | prova in corso |
+
+"Alle dieci la mia tisana era gia' fredda, ogni sera" ha la stessa ossatura del
+primo, quindi non conta come hook nuovo.
 
 Non tutti gli hook devono legarsi all'intero body. Puoi creare varianti con punti
 di ingresso diversi o concetti simili ma non uguali, che si connettono a pezzi
@@ -263,6 +287,32 @@ sorprendenti da guardare.
 Hai tre livelli di libreria, dal piu' operativo al piu' fine. Usali insieme:
 scegli un archetipo, poi un tipo specifico, poi verifica il meccanismo di
 curiosita'.
+
+### 6.0 I contenuti organici della ricerca
+
+`[dichiarato: Matteo, 2026-12-28]` Prendere spunto dai contenuti organici
+analizzati in ricerca e' ottimo, anche replicandoli. Si guardano prima delle
+librerie qui sotto, perche' hanno gia' fermato quel pubblico su quel problema
+`[inferito]`.
+
+1. Apri `_video-migliori.md` e `_youtube.md` della ricerca piu' recente.
+2. Scegli i video che parlano del problema del prodotto, partendo dalle formule
+   che tornano nei video migliori e mancano nei meno visti.
+3. Replica quello che ha funzionato, cioe' la prima inquadratura, il gesto,
+   l'ossatura della frase e il ritmo dei primi secondi.
+4. Nella nota dell'hook metti il link al video di partenza, cosi' il creator lo
+   guarda prima di girare.
+
+Due cautele `[proposta di Claude]`. Il video si rigira con il nostro creator,
+perche' clip, audio e volto sono di chi li ha pubblicati. Risultati, numeri e
+affermazioni dell'altro video valgono per noi solo dopo il Gate 4.
+
+Esempio illustrativo. Nella ricerca un video molto visto apre con qualcuno che
+capovolge la borsa e fa cadere tutto sul letto, poi dice "Porto tutto questo per
+stare fuori due ore". L'hook replicato tiene il gesto e l'ossatura, con gli
+oggetti del nostro target.
+
+Se la ricerca non c'e' o non ha video, dillo a Matteo e usa le librerie.
 
 ### 6a. I 5 archetipi di base (adatta, non copiare)
 
@@ -487,7 +537,10 @@ Un loop rotto e' peggio di nessun loop: sembra manipolatorio.
 - L'hook e' specifico, non generico?
 - Ha almeno un segnale tra Target, Problema, Categoria (meglio combinati)?
 - Ha il suo testo on-screen, diverso dal parlato?
-- E' diverso dagli altri 2 per visual, entry point, emozione o awareness?
+- Ha un framework diverso dagli altri 2 (ossatura con le parti tra parentesi
+  quadre)? E' diverso anche per visual, entry point, emozione o awareness?
+- Hai guardato i contenuti organici della ricerca prima di inventarlo (sez. 6.0)?
+- Il dubbio cade sugli altri prodotti e mai sul nostro (principio 34)?
 - Funziona muto (sound-off test)?
 - Aggancia Body 1 senza stacchi bruschi (letto ad alta voce)? Se no, il taglio
   e' scritto in "Note per Editor" della sua riga (vedi §8a)?

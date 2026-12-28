@@ -36,6 +36,10 @@ Questi vincono su tutto il resto. Dettaglio in `references/02-writing-principles
   Se il prodotto automatizza una routine, racconta prima il lavoro che svolge
   da solo, poi le poche indicazioni generali e l'intervento solo quando serve.
   Vedi `references/02-writing-principles.md` principio 28.
+- **Il dubbio cade sugli altri prodotti, mai sul nostro.** Nessuna battuta fa
+  sospettare che il prodotto venduto possa sbagliare, nemmeno per poi smentirlo.
+  Vedi `references/02-writing-principles.md` principio 34 `[dichiarato: Matteo,
+  2026-12-28]`.
 - **Persona del parlato scelta, non preimpostata.** Prima di scrivere definisci
   chi parla. Brand, narratore, founder, creator che testimonia e creator che
   interpreta un cliente non usano automaticamente la stessa persona. La prima

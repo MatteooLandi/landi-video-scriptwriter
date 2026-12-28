@@ -172,7 +172,7 @@ Per ogni tipo: cosa fa, perché funziona, e due esempi (lead generation B2B/serv
 1. Definisci **WHO** e **WHAT STAGE** del concept (questo vincola le opzioni disponibili).
 2. Scorri questi 20 tipi e seleziona gli attacchi coerenti con angle e awareness.
 3. Genera 10+ hook, poi scegli le **5 varianti** finali (default per brief).
-4. Le 5 varianti devono essere diverse per **copy, visual E text overlay**: non lo stesso hook con una parola cambiata.
+4. Le 5 varianti devono essere diverse per **framework, copy, visual E text overlay** (`01-hook-system.md` §3): non lo stesso hook con una parola cambiata.
 5. Per ogni hook abbina un **HOW-Visual** e verifica la transizione hook-body (vedi `ad-writing.md`).
 
 ### Abbinamento tipo di hook ↔ awareness (linea guida)

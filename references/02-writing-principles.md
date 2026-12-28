@@ -843,6 +843,36 @@ Le forme che questo errore prende in italiano stanno nella famiglia 5 di `refere
 
 ---
 
+## 34. Il dubbio cade sugli altri prodotti, mai sul nostro
+
+`[dichiarato: Matteo, 2026-12-28]` "Non dobbiamo suscitare mai dubbi sul nostro
+prodotto, solo sugli altri."
+
+Chi parla non dice di non essersi fidato del prodotto che vende, nemmeno per poi
+ricredersi. Se la prova serve perche' il pubblico non si fida, la sfiducia viene
+da quello che ha usato prima.
+
+| Prima | Dopo |
+|---|---|
+| "Non mi fidavo del numero sul display, cosi' ho messo un termometro nella zuppa." | "Con quello che avevo prima la zuppa restava tiepida. Con questo ho misurato la temperatura, ed e' giusta." |
+
+La prima versione fa pensare che il nostro prodotto possa sbagliare. La seconda
+mostra la stessa prova e lascia l'errore agli altri. Le frasi sono `[proposta di
+Claude]`.
+
+- Il difetto degli altri viene da una recensione o da una prova con la fonte, e
+  nell'ad si dice "quello che avevo prima", senza la marca `[inferito, base: la
+  regola sulle marche concorrenti in 11-italiano-parlato.md]`.
+- L'obiezione del principio 28 resta. La fa chi guarda e la risposta arriva
+  subito, dentro lo stesso blocco `[inferito]`.
+- Nei format con un personaggio scettico (podcast, skit) il suo scetticismo nasce
+  dai prodotti gia' provati `[inferito]`.
+
+Test: leggi l'hook da solo, senza il body. Se fa venire un sospetto sul nostro
+prodotto, si riscrive.
+
+---
+
 ## Dichiarare la scala del pubblico nel parlato
 
 `[dichiarato: Matteo, 2026-11-19]` Quando lo script deve escludere chi non e' il

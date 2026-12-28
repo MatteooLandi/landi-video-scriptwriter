@@ -37,7 +37,8 @@ tabellari pronti per la produzione, non semplici bozze di testo.
 
 ## Output di default
 
-Salvo diversa richiesta: **3 varianti di Hook diverse + 2 hook corti (`_short`)
+Salvo diversa richiesta: **3 varianti di Hook diverse, ognuna con un framework
+diverso + 2 hook corti (`_short`)
 + 1 Body completo**, pronto all'uso, nel formato di
 `references/03-output-contract.md`. La tabella
 B-roll si popola **solo se richiesta**.
@@ -86,7 +87,9 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
       parole dei clienti, angoli, annunci dei competitor, video migliori,
       YouTube. Che cosa prendere da ognuno sta in `docs/leggere-il-brand.md`
       `[dichiarato: Matteo, 2026-12-27]`. Da `_video-migliori.md` e
-      `_youtube.md` prendi formule degli hook, primi secondi e scene.
+      `_youtube.md` prendi formule degli hook, primi secondi e scene. Un
+      contenuto organico che ha funzionato si puo' anche replicare
+      (`references/01-hook-system.md` §6.0) `[dichiarato: Matteo, 2026-12-28]`.
    a. Cerca prima brand-context, ricerca e input gia' forniti. Chiedi
       positioning, verbatim o dettagli topic solo se indispensabili e assenti;
       se l'utente non li ha, valuta la ricerca web secondo le autorizzazioni.

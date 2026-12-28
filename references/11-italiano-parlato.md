@@ -74,6 +74,7 @@ Per ogni frase ci si chiede se chi ascolta sa gia' a cosa o a chi ci si riferisc
 
 - Un gesto, un oggetto o una marca citati come gia' noti si presentano alla prima menzione, con cosa sono e a cosa servono.
 - "Un'altra marca", "un altro modello" e "anche l'altro" presuppongono un primo nominato, e se nello script non c'e' si nomina o si scrive "una marca specifica".
+- Un numero, una spia o una scritta si chiamano con quello che indicano, quindi "la temperatura" e non "il numero sul display". `[dichiarato: Matteo, 2026-12-28]`
 - Una persona si nomina, perche' "il tuo" o "il mio" detti di un figlio suonano riferiti a un oggetto e "tuo figlio" no.
 - Col prodotto in mano si dice "questo", perche' "uno" ha il tono di un catalogo.
 - Un verbo si usa nel senso che ha con quel soggetto.
@@ -102,6 +103,7 @@ frase simile entra nella prova in `evals/italiano-parlato/`.
 | 2026-12-21 | "E se il tuo termos e' di un'altra marca?" | "E se il tuo termos e' di una marca specifica?" | "Un'altra" presuppone una marca gia' nominata, e nello script non c'e'. |
 | 2026-12-21 | "Se anche il tuo rifiuta il pranzo freddo, scrivimi." | "Se anche tuo figlio rifiuta il pranzo freddo, scrivimi." | "Il tuo" riferito a una persona suona come un oggetto. Le persone si nominano. |
 | 2026-12-21 | "La temperatura sul display e' quella del cibo." | "La temperatura sul display e' esattamente quella del cibo. Sembra scontato, ma non tutti i prodotti sono affidabili, segnano una temperatura e il cibo e' qualche grado sotto." | Un vantaggio che sembra scontato si dice con il motivo per cui non lo e'. La frase sugli altri prodotti e' di Matteo e nei file non ha una fonte, il claim sul prodotto va verificato al Gate 4. |
+| 2026-12-28 | "Non mi fidavo del numero sul display, cosi' ho messo un termometro nella zuppa." | "Con quello che avevo prima la zuppa restava tiepida. Con questo ho misurato la temperatura, ed e' giusta." | "Il numero" non dice che cosa indica. In piu' la frase mette in dubbio il nostro prodotto (principio 34). La correzione e' di Matteo, la frase nuova e' `[proposta di Claude]`. |
 
 Le righe del 2026-12-21 vengono da una prova prima/dopo su due brief veri e sono
 generalizzate, senza dati del cliente.
