@@ -18,6 +18,7 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(angoli): una zona o un uso che il brand non dichiara si segna come opportunità da verificare (`dichiarato: Matteo, 2026-12-28`)
 - feat(brief): nella testata, `Target Audience` è il nome della buyer persona copiato dal file delle buyer persona (`dichiarato: Matteo, 2026-12-28`)
 - feat(body): nel "come funziona" del blocco prodotto si nominano gli ingredienti o le parti pertinenti, ognuno con quello che fa (`dichiarato: Matteo, 2026-12-28`)
 - feat(hook): se il creator legge il commento di un utente, il brief separa `Legge il commento` da `Parla di sé` e dice il gesto (`dichiarato: Matteo, 2026-12-28`). `hook-lint.py` in questo caso non segnala più il commento a schermo come copia né come troppo lungo (`proposta di Claude`), nuova fixture 10

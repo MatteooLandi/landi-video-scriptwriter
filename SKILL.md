@@ -149,6 +149,9 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
    Aspetta la risposta. La presenza di un angolo nella ricerca lo rende una
    proposta, non una decisione strategica già presa da Matteo
    `[dichiarato: Matteo, 2026-12-17]`.
+   Se un angolo mostra una zona o un uso che il brand non dichiara, nella scheda
+   si segna come opportunità da verificare (`docs/claim-strategy.md`, "Zone e usi
+   che il brand non dichiara").
    Per un angolo basato sul problema, dopo la scelta di Matteo, individua il
    pain e il meccanismo che spiega meglio quel pain, tra i candidati della
    ricerca. Usa una causa e
