@@ -12,6 +12,7 @@ I passi sono `proposta di Claude` e non sono ancora stati provati.
 2. **Una struttura vale se torna.** Un'ossatura vista in un annuncio solo è uno spunto. Diventa un modello quando compare in almeno due brand.
 3. **La Libreria inserzioni non mostra le vendite.** Un annuncio acceso da mesi e molto visto dà un segnale pubblico, i risultati li conosce solo il brand.
 4. **Si prende l'ossatura, le parole si scrivono da zero.** Il testo è di chi ha fatto l'annuncio, quindi l'hook si cita con al massimo 15 parole e il link.
+5. **Si legge sempre il media, mai solo il testo dell'annuncio.** Il testo primario e il titolo spesso sono riusati identici su annunci diversi (per esempio Flakes), quindi l'hook sta nel video o nell'immagine (`dichiarato: Matteo, 2026-12-28`, "ogni volta che dobbiamo fare analisi di ads competitor dobbiamo fare questo").
 
 ## Che cosa serve da Matteo
 
