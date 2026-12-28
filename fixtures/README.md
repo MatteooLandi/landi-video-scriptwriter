@@ -23,6 +23,7 @@ Esempi sanitizzati di output "gold standard". Servono a:
 | `07-contratto-linter-allineati.md` | Module con etichetta senza spazi, on-screen seguito da istruzioni nella stessa cella, riga `Override: hook:` | ✓ pass | ✓ pass | n/a | n/a |
 | `08-etichette-hook-consapevolezza.md` | Module `Hook1_problemAware`, `Hook2_solutionAware`, `Hook3_productAware` , riga `Hook4_problemAware (per editor)` e versione corta `Hook1_problemAware_short` | ✓ pass | ✓ pass | n/a | n/a |
 | `09-etichetta-vecchia-rifiutata.md` | Module `Hook 1 - proprietario stanco`, forma vecchia con etichetta e spazi, non piu' accettata | ✗ fail | ✓ pass | n/a | n/a |
+| `10-commento-letto-ad-alta-voce.md` | Il creator legge il commento di un utente e poi risponde: il testo a schermo riporta il commento e non conta come copia del parlato | ✓ pass | ✓ pass | n/a | n/a |
 
 ## Convenzione
 

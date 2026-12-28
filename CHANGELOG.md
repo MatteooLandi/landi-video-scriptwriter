@@ -18,6 +18,7 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(hook): se il creator legge il commento di un utente, il brief separa `Legge il commento` da `Parla di sé` e dice il gesto (`dichiarato: Matteo, 2026-12-28`). `hook-lint.py` non segnala più come copia il commento a schermo in questo caso, nuova fixture 10
 - feat(hook): sezione 6.0a, prima la struttura e poi le parole. Un momento preciso non si interrompe a metà con il prodotto (`dichiarato: Matteo, 2026-12-28`), con ordine delle fonti e tre test (`proposta di Claude`)
 - fix(hook): quando il livello di consapevolezza scende non si aggiunge più una frase ponte se il body si apre già con il passaggio al prodotto (`inferito`, dalla stessa correzione)
 - docs(swipe): `swipe-video/studio-brand.md`, come si studiano le ads dei brand scelti da Matteo per ricavarne strutture di hook e di annuncio (`dichiarato: Matteo, 2026-12-28` lo studio, i passi `proposta di Claude`), in BOZZA

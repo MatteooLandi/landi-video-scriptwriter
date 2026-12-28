@@ -198,6 +198,12 @@ Il testo on-screen dell'hook serve a uno o piu' di questi obiettivi:
   commento di un utente, reale o costruito ma credibile. Si usa per comunicare
   frustrazione (sul mercato, sulle alternative, sul problema), diffidenza,
   sorpresa positiva / recensione, oppure per lanciare una sfida.
+  **Se il creator legge il commento ad alta voce, il brief lo dice.**
+  `[dichiarato: Matteo, 2026-12-28]` In quel momento non parla di sé, sta leggendo
+  le parole di un utente. In `Cosa devi dire` le due parti si separano con
+  un'etichetta, `**Legge il commento:**` e `**Parla di sé:**`, e in `Cosa far
+  vedere` si scrive il gesto, per esempio che legge dal telefono e poi guarda in
+  camera. La distinzione si vede già nella bozza in chat `[inferito]`.
   **Durata sticker domanda:** per video da 15s lo sticker resta visibile per
   tutta la durata. Per video piu' lunghi resta visibile almeno 6-10 secondi, in
   base all'importanza del commento per il messaggio del video.

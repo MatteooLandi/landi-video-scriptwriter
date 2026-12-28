@@ -7,7 +7,7 @@ format-lint (ha bisogno che le tabelle siano formattate correttamente).
 Check duri (finding):
 - Numero hook base ≠ 3 (default)
 - Testo on-screen mancante in Note per Editor
-- Testo on-screen copiato dal parlato (similarity > 0.9)
+- Testo on-screen copiato dal parlato (similarity > 0.9), salvo un commento letto ad alta voce
 - Testo on-screen fuori range 1-14 parole
 - Brand/prodotto nel parlato hook (regola "primi 3s non pubblicità")
 - Riga extra con nome fuori schema (`HookN_etichetta (per editor)`,
@@ -226,7 +226,11 @@ def main(argv):
             # Similarity con parlato
             said_w = words(said)
             onscreen_w = words(onscreen)
-            if said_w and onscreen_w:
+            # Il commento di un utente letto ad alta voce sta anche a schermo:
+            # li' le parole coincidono per forza (01-hook-system.md sez. 4).
+            letto = (re.search(r"legge il commento", said, re.I)
+                     and re.search(r"on-screen\s*\((?:IG|TikTok) response\)", note, re.I))
+            if said_w and onscreen_w and not letto:
                 sim = similarity_ratio(said_w, onscreen_w)
                 if sim > 0.9:
                     findings.append((

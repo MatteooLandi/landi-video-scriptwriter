@@ -227,7 +227,8 @@ Colonne: **Module | Cosa devi dire | Cosa far vedere | Note per Editor**
   dicitura `Testo on-screen:`. Per altre aggiunte applica le regole della
   sezione [Note per Editor](#note-per-editor). Per una risposta a un commento
   puoi scrivere `Testo on-screen (IG response): "Non sapevo di poter risparmiare
-  cosi' tante tasse sul mio affitto breve"`. Su uno sfondo puoi scrivere `Testo su sfondo: "Stai
+  cosi' tante tasse sul mio affitto breve"`. Se il creator lo legge ad alta voce, le
+  parti si etichettano come in `01-hook-system.md` sez. 4. Su uno sfondo puoi scrivere `Testo su sfondo: "Stai
   pagando il 20-30% al tuo property manager?"`.
 
 ### Righe di ricombinazione ("per editor")
