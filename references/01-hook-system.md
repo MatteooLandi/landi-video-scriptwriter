@@ -397,17 +397,18 @@ Se la ricerca non c'e' o non ha video, dillo a Matteo e usa le librerie.
 
 ### 6a. I 5 archetipi di base (adatta, non copiare)
 
-Non sono template da copiare: sono archetipi comprovati da adattare alla
-psicologia dell'avatar.
+Non sono template da copiare: sono scheletri da adattare alla psicologia
+dell'avatar. Ognuno e' lo stesso meccanismo di un tipo della libreria o di un
+tier qui sotto (`[inferito]` dai nomi e dagli esempi, controllati uno per uno): si
+sceglie dall'una o dall'altra parte, non da tutte e due.
 
-- **Solution-focused:** "Questo [prodotto] e' dimostrato ridurre [problema] del 40%."
-- **Problem-focused:** "La maggior parte dei [prodotti] contiene [cosa] che
-  peggiora [problema]."
-- **Curiosity-driven:** "Lo sapevi che [sintomo] non dipende da [causa ovvia] ma
-  da [causa nascosta]?"
-- **Authority-based:** "Gli esperti consigliano questo [elemento] per [risultato]."
-- **Pattern interruption:** "Ho usato [prodotto/abitudine] nel modo sbagliato per
-  tutta la vita."
+| Archetipo | Scheletro | Stesso meccanismo di |
+|---|---|---|
+| Solution-focused | "Questo [prodotto] e' dimostrato ridurre [problema] del 40%." | Bold Claim (tipo 4) |
+| Problem-focused | "La maggior parte dei [prodotti] contiene [cosa] che peggiora [problema]." | Villain (tier Core) |
+| Curiosity-driven | "Lo sapevi che [sintomo] non dipende da [causa ovvia] ma da [causa nascosta]?" | Problem Reframe (tier Core), Information Gap (sez. 7) |
+| Authority-based | "Gli esperti consigliano questo [elemento] per [risultato]." | Authority / Statistic (tier Core), Celebrity (tipo 16) |
+| Pattern interruption | "Ho usato [prodotto/abitudine] nel modo sbagliato per tutta la vita." | Pattern Interrupt (tipo 17), Identity Threat (sez. 7) |
 
 ### 6b. I tier per potenziale di scaling
 
@@ -609,14 +610,13 @@ Un loop rotto e' peggio di nessun loop: sembra manipolatorio.
 
 ## 10. Checklist hook
 
-- Si capisce al primo ascolto, detto a voce (regola 8, sez. 2)?
-- E' specifico, e le prime parole fanno riconoscere il target o creano curiosita'
-  con almeno un segnale tra Target, Problema, Categoria (meglio combinati)?
+Le regole rapide della sez. 2 valgono sempre. In piu', prima di consegnare:
+
+- Si capisce al primo ascolto, detto a voce (regola 8)?
 - Il prodotto NON appare nei primi 3 secondi (o l'hook e' organico)? La
   categoria in mano nella situazione d'uso e' ammessa solo negli hook corti
   problem o solution aware (sez. 5).
-- Ha il suo testo on-screen, diverso dal parlato, e funziona muto (sound-off test)?
-  Il visual e' in movimento o ha un'espressione facciale forte?
+- Ha il suo testo on-screen, diverso dal parlato?
 - Ha un framework diverso dagli altri 2 (ossatura con le parti tra parentesi
   quadre), e un entry point, un'emozione o una awareness diversi (sez. 3)?
 - L'ossatura viene da qualcosa che esiste gia' (ricerca organica, sez. 6.0, o

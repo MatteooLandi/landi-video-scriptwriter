@@ -1,6 +1,6 @@
 # Libreria Tipi di Hook (Hook Types Library)
 
-> **Cosa è questo file.** Una libreria di 20 tipi di hook d'apertura, usata in fase di **scrittura** per generare le varianti di hook di un concept. Non è un sistema alternativo al tuo: si appoggia sopra l'Hook System a 4 layer (`hook-frameworks.md`). Pensa a questi 20 tipi come a "preset" di apertura, allo stesso modo in cui i Named Block Presets sono scorciatoie dei selling block.
+> **Cosa è questo file.** Una libreria di 20 tipi di hook d'apertura, usata in fase di **scrittura** per generare le varianti di hook di un concept. Non è un sistema alternativo al tuo: si appoggia sopra l'Hook System a 4 layer (`01-hook-system.md`). Pensa a questi 20 tipi come a "preset" di apertura, allo stesso modo in cui i Named Block Presets sono scorciatoie dei selling block.
 
 > **Scope: solo scrittura.** Questi nomi NON sono categorie di analisi. Per capire *perché* un ad vince si usano sempre le 5 dimensioni strategiche (angle, buyer persona, root cause, keyword di filtro audience, awareness entry point), non l'etichetta dell'hook.
 
@@ -28,15 +28,12 @@ Questi 20 tipi sono in gran parte combinazioni ricorrenti del layer **HOW-Copy**
 
 ---
 
-## Regole rapide (valgono per tutti)
+## Regole rapide
 
-1. **Le prime 3 parole contano di più.** Metti davanti la parte interessante, sia nel copy sia nel visual.
-2. **Specificità batte furbizia.** "347€" ferma più scroll di "tanti soldi".
-3. **Una sola idea per hook.** Niente due angle nella stessa riga.
-4. **Variazione drastica.** Due varianti che si somigliano sono lo stesso hook (vedi The Variation Rule).
-5. **Sound-off test.** L'hook deve funzionare anche muto (text overlay + visual).
-6. **Filtra l'audience.** Un hook che attira il pubblico sbagliato brucia ogni euro speso dopo.
-7. **Scrivi 10, scegline 5.** Il primo hook non è quasi mai il migliore.
+Valgono le stesse regole di `01-hook-system.md` §2 (prime 3 parole, specificita',
+una sola idea, variazione drastica, sound-off, filtro audience, scrivi 10 e scegli).
+Non si ripetono qui: una sola copia evita che due elenchi dicano cose diverse
+(qui diceva "scegline 5", li' "3 o 5").
 
 ---
 
@@ -171,9 +168,8 @@ Per ogni tipo: cosa fa, perché funziona, e due esempi (lead generation B2B/serv
 
 1. Definisci **WHO** e **WHAT STAGE** del concept (questo vincola le opzioni disponibili).
 2. Scorri questi 20 tipi e seleziona gli attacchi coerenti con angle e awareness.
-3. Genera 10+ hook, poi scegli le **5 varianti** finali (default per brief).
-4. Le 5 varianti devono essere diverse per **framework, copy, visual E text overlay** (`01-hook-system.md` §3): non lo stesso hook con una parola cambiata.
-5. Per ogni hook abbina un **HOW-Visual** e verifica la transizione hook-body (vedi `ad-writing.md`).
+3. Genera 10+ hook e scegli i finali come in `01-hook-system.md` §2 (regola 7) e §3: diversi per framework, copy, visual e text overlay.
+4. Dopo il sì di Matteo abbina a ogni hook un **HOW-Visual** e verifica la transizione hook-body (`01-hook-system.md` §8a).
 
 ### Abbinamento tipo di hook ↔ awareness (linea guida)
 
