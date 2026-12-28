@@ -664,8 +664,9 @@ quando non puo' controllarli di continuo.
 
 ## 29. Quattro mosse che tornano nei testi di Matteo
 
-`[inferito, 2026-12-02]`, base: testi di script scritti da Matteo nel 2024 e nel
-2025. Valgono come proposte da applicare quando il materiale del brand le regge.
+`[dichiarato: Matteo, 2026-12-28]`, tutte e quattro. Vengono da testi di script
+scritti da Matteo nel 2024 e nel 2025. Si applicano quando il materiale del brand
+le regge.
 
 1. **Da chi o cosa smette di dipendere.** Oltre al beneficio, lo script nomina la
    dipendenza che sparisce. Prima: "è comodo da usare ovunque". Dopo: "lo faccio
@@ -759,6 +760,9 @@ chi c'e', cosa fa con le mani, cosa dice. Poi si scrive.
   di quella grandezza?
 - Ha una fonte (ID di persona, situazione trigger o `frase-`) oppure porta la marca
   "proposta, senza fonte nella ricerca"?
+
+**Cosa succede a una scena senza conferma** `[dichiarato: Matteo, 2026-12-28]`: se
+contraddice la ricerca si rifà, se la ricerca non la descrive passa con un avviso.
 
 **Cosa rende irrealistica una scena** `[proposta di Claude]`:
 
@@ -860,13 +864,14 @@ non `tre`): chi e' vicino alla soglia si riconosce.
 ragioni non sono dette da lui]` Negli script con piu' hook e dialogo fra due
 personaggi:
 
-- Il testo on-screen dell'hook parla la lingua di chi guarda e fa una domanda o
-  descrive un momento che riconosce (`Quanti software hai?`, `quando provano a
-  venderti il PMS «tutto in uno»`). Non e' un'etichetta neutra e non e'
-  un'istruzione (`Conta i programmi`).
+- `[dichiarato: Matteo, 2026-12-28]` Il testo on-screen dell'hook parla la lingua
+  di chi guarda e fa una domanda o descrive un momento che riconosce (`Quanti
+  software hai?`, `quando provano a venderti il PMS "tutto in uno"`). Non e'
+  un'etichetta neutra e non e' un'istruzione (`Conta i programmi`).
 - Il ruolo del target compare anche nei dialoghi (`gestore o property
   manager`, `strutture ricettive`), non solo nei callout.
-- In tutti gli hook il personaggio si rivolge all'altro con lo stesso pronome.
+- `[dichiarato: Matteo, 2026-12-28]` In tutti gli hook il personaggio si rivolge
+  all'altro con lo stesso pronome.
 - `A te` e `da solo` entrano solo se nella stessa riga ci sono team e soglia
   (`Hai un team e 10+ strutture? Misura il lavoro che resta a te.`).
 - Si dice in chiaro cosa manca (`il motore di prenotazione NON c'e'`), non con

@@ -18,6 +18,10 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(pattern): reference nuovo `15-pattern-dai-brief.md`, scelte che tornano nei video andati bene e in quelli andati male, con i soli conteggi (`dichiarato: Matteo, 2026-12-28`)
+- feat(hook): il problema si chiama come lo chiama il pubblico, il termine clinico è una variante. Un espediente che ferma lo scroll si segnala e si giudica sul costo per acquisto (`dichiarato: Matteo, 2026-12-28`)
+- feat(hook): chi fa un hook. Il creator registra solo un parlato inedito o un visual nuovo, l'editor monta ciò che riusa hook e body (`dichiarato: Matteo, 2026-12-28`). Sostituisce il punto aperto sui due hook corti
+- docs(conferme): confermati il 2026-12-28 la fermata con "scegli tu", il testo on-screen dopo il sì, niente PAS e AIDA, le scene contro la ricerca, le cinque sequenze per consapevolezza, la definizione di "conosce il problema", le tre domande del Bridge Educativo, il controllo dell'italiano parlato, l'avviso senza blocco, le quattro mosse, le due regole delle finte call e i quattro format genuini
 - feat(vendita): review dell'esperto di vendita sullo script completo, in BOZZA
   - Reference nuovo `14-review-esperto-vendita.md`, con 11 regole di Stefan Georgi e le pagine pubbliche da cui vengono.
   - Agente nuovo `sales-reviewer-landi`, che legge e propone al massimo 3 correzioni senza modificare file.

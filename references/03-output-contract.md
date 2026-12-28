@@ -97,8 +97,9 @@ una persona. Base delle righe: la testata di due brief 2025 `[inferito]`.
 - `Cosa registrare e come`: Step 1, il parlato con luce e audio puliti e il
   prodotto in mano. Step 2, le scene mute di `Cosa far vedere`, col nome del modulo.
 - `Luoghi`: dove girare, per esempio casa, bar, auto.
-- `Per gli hook`: registra solo fino ad Hook 3, il resto lo monta l'editor.
-  Solo se ci sono righe `(per editor)`.
+- `Per gli hook`: registra gli hook senza `(per editor)`, gli altri li monta
+  l'editor. Solo se ci sono righe `(per editor)`. Quali vanno al creator lo decide
+  `01-hook-system.md` sez. 3, "Chi fa un hook" `[dichiarato: Matteo, 2026-12-28]`.
 - `Se una scena non si puo' girare`: trova una soluzione con lo stesso concetto.
 
 La regola visiva che vale per tutto il video sta una volta sola, in `Note di
@@ -139,8 +140,10 @@ diventano la formattazione standard, da confermare con lui.
 - `Hook 4 (per editor)` senza etichetta resta accettato ma non e' preferibile.
   `[inferito: stessa regola dell'hook base senza etichetta]`
 - `[dichiarato: Matteo, 2026-12-02]` I due hook corti della batteria 3 + 2 si
-  scrivono come righe `_short` con parlato proprio (non solo ricombinazione):
-  `Hook4_solutionAware_short`, `Hook5_problemAware_short`.
+  scrivono come righe `_short`: `Hook4_solutionAware_short`,
+  `Hook5_problemAware_short`. Con un parlato inedito li registra il creator. Se
+  riusano frasi di hook e body portano anche `(per editor)`
+  `[dichiarato: Matteo, 2026-12-28]`.
 - `[dichiarato: Matteo, 2026-11-20]` La versione corta di un hook usa lo stesso
   nome con `_short` in fondo (`Hook1_problemAware_short`), sempre come ultima
   aggiunta al nome. Una versione corta solo per l'editor si scrive

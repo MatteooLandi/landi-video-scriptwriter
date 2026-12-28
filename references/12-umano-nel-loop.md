@@ -26,7 +26,8 @@ Le proposte restano tali finché Matteo non le conferma.
 | Libreria B-roll standard (`build-broll-library`) | No | No |
 
 Le ultime quattro righe sono `proposta di Claude`: Matteo ha fissato le due
-fermate per lo script nuovo, i casi limite li ho decisi io.
+fermate per lo script nuovo, i casi limite li ho decisi io. La fermata con
+"scegli tu" è invece confermata `[dichiarato: Matteo, 2026-12-28]`.
 
 ---
 
@@ -52,9 +53,8 @@ lingua o un dato del prodotto, lo chiedi con la regola "Se mancano
 informazioni" di `SKILL.md`, una domanda alla volta.
 
 Per "struttura di storytelling" la skill usa le strutture che i file in
-`references/formats/` elencano per ogni format. `[inferito: la richiesta di
-Matteo del 2026-12-17 nomina "framework di storytelling e format"; la skill non
-ha altri framework e non ne inventa]`.
+`references/formats/` elencano per ogni format. PAS, AIDA e prima-dopo-ponte non
+si aggiungono `[dichiarato: Matteo, 2026-12-28]`.
 
 ### Da dove arrivano le opzioni
 
@@ -99,7 +99,7 @@ percorso (per esempio "3 segni, non è normale, vera causa, prodotto").
 - Se la risposta di Matteo scontra con ricerca, claim o guardrail, lo dici in una
   riga e chiedi se procedere. Non la cambi da solo.
 - Se Matteo scrive "scegli tu", prepari la scheda con un consiglio su ogni
-  domanda e aspetti il sì `[proposta di Claude]`. Questa regola sostituisce
+  domanda e aspetti il sì `[dichiarato: Matteo, 2026-12-28]`. Questa regola sostituisce
   quella precedente, per cui con la scelta delegata si procedeva da soli.
 
 ### Esempio di scheda
@@ -151,8 +151,8 @@ per l'editor, ricevute dei gate, scheda Notion. Niente file: la bozza vive in
 chat, come per ogni testo ancora da decidere. Questa riga vale anche per i file
 dei clienti.
 
-Un'osservazione utile: il testo on-screen di un hook cambia come si legge
-l'hook, e arriva dopo il sì. Se la bozza dipende da un on-screen preciso, scrivilo
+Il testo on-screen degli hook arriva dopo il sì sullo script `[dichiarato: Matteo,
+2026-12-28]`. Se la bozza dipende da un on-screen preciso, scrivilo
 nella riga d'idea dell'hook.
 
 ### Forma della bozza

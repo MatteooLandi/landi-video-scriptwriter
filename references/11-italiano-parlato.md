@@ -2,8 +2,10 @@
 
 Serve al Voice reviewer e a chi scrive, per gli output in italiano. La richiesta
 e' di Matteo `[dichiarato: Matteo, 2026-12-02]`: "come facciamo ad assicurarci che
-i principi di scrittura in italiano vengano seguiti?". Le prime quattro famiglie
-e i loro esempi sono una prima stesura `[proposta di Claude]`.
+i principi di scrittura in italiano vengano seguiti?". Matteo ha confermato il
+controllo su calchi, burocratese e frasi da brochure e lo ha esteso alle static
+ads `[dichiarato: Matteo, 2026-12-28]`. Gli esempi delle prime quattro famiglie
+restano una prima stesura `[proposta di Claude]`.
 
 La quinta viene dalle correzioni di Matteo su una prova prima/dopo
 `[dichiarato: Matteo, 2026-12-21]`.

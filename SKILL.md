@@ -173,7 +173,9 @@ Esegui in ordine. Ogni passo rimanda al reference file che contiene le regole.
 
 **Prima di scrivere hook e body** apri `references/swipe-video/README.md` e
 leggi le 2 o 3 schede più vicine per pubblico, momento di vita, consapevolezza e
-formato: da lì si prende la mossa, le frasi si scrivono da zero.
+formato: da lì si prende la mossa, le frasi si scrivono da zero. Apri anche
+`references/15-pattern-dai-brief.md`: dice quali scelte sono andate bene o male nei
+brief video di Matteo. Consiglia, non vieta `[dichiarato: Matteo, 2026-12-28]`.
 
 5. **Genera i 3 hook e i 2 hook corti** (`_short`, problem o solution aware,
    orientati a prodotto e conversione). Applica il sistema completo in
@@ -358,6 +360,7 @@ Relevance, Compression) del Voice Reviewer e le checklist di
 | `references/11-italiano-parlato.md` | Italiano che nessuno direbbe a voce: calchi, burocratese, brochure, grammatica da traduzione, riferimenti non introdotti. Per output in italiano, in revisione |
 | `references/12-umano-nel-loop.md` | Le due fermate con Matteo: scheda di scelta (angolo, idea, format, struttura) e script in chat da approvare prima di compilare visual, note editor e Notion |
 | `references/14-review-esperto-vendita.md` | In BOZZA. Review dell'esperto di vendita sullo script completo, prima della seconda fermata: regole di Stefan Georgi con le fonti, quando gira, cosa consegna |
+| `references/15-pattern-dai-brief.md` | Scelte che tornano nei brief video andati bene e in quelli andati male, con i soli conteggi e i limiti del campione |
 | `references/swipe-video/README.md` | Annunci video che hanno funzionato, come scheletro: indice, regole d'uso e livelli di prova |
 | `references/swipe-video/vincente-01.md`, `vincente-02.md`, `vincente-03.md`, `vincente-04.md` | Le singole schede: carica solo le 2 o 3 più vicine al brief |
 | `references/hook-types-library.md` | Libreria dei 20 tipi di hook (preset di apertura) |

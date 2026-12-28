@@ -259,7 +259,8 @@ Il passaggio si aggiunge alla lettura ad alta voce (R10) e non la sostituisce.
   irrilevante e il registro di personaggio restano legittimi (`AP-23`)
 - **Modali impilati e perifrasi causative nel parlato** ("riesco a vedere" dove
   basta "vedo", "fa si' che mangi" dove basta "fa mangiare"). Warning del
-  reviewer, non del linter: R8 esteso `[inferito, 2026-11-20]`
+  reviewer, non del linter: R8 esteso. Solo sopra i 90 secondi e mai in yapper, UGC
+  tradizionale, street interview e podcast `[dichiarato: Matteo, 2026-12-28]`
 - **Nessun ponte dichiarato tra i blocchi**: nessun blocco dopo Body 1 apre con
   un connettivo di collegamento. Warning documento, non di riga (`AP-22`)
 - **Aforisma sospetto**: due frasi consecutive brevi che finiscono con la stessa
@@ -537,11 +538,11 @@ B-roll. Il giudizio e' del reviewer, non di un linter: `grounding-check.py` non
 lo vede. Test e dettagli: `02-writing-principles.md` principio 31.
 
 - Scena che contraddice la ricerca (personaggio fuori target, luogo, ora o gesto
-  che la persona non ha, reazione o esito che la ricerca non conferma):
-  **BOUNCE** `[proposta di Claude]`.
+  che la persona non ha, reazione o esito che la ricerca smentisce):
+  **BOUNCE** `[dichiarato: Matteo, 2026-12-28]`.
 - Scena che la ricerca non descrive e non contraddice: **WARNING**, label
   `Scena: proposta, senza fonte nella ricerca`, e Matteo la vede
-  `[proposta di Claude]`.
+  `[dichiarato: Matteo, 2026-12-28]`.
 - Scena con fonte (ID di persona, situazione trigger o `frase-`): passa.
 - Esagerazione comica in Skit, Mashup, podcast animato o animazione AI: passa se
   la situazione di partenza e' una che il target vive `[proposta di Claude]`.
@@ -617,6 +618,9 @@ le due/tre versioni e la frase di spiegazione.
 ---
 
 ## Modalità di enforcement (Stop hook)
+
+Se la revisione finale salta esce un avviso e la consegna passa `[dichiarato:
+Matteo, 2026-12-28]`.
 
 Il file `.claude/hooks/gate-check.py` verifica in modalità **advisory**:
 

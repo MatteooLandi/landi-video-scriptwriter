@@ -97,10 +97,22 @@ hook precedente, una clip del body usata in apertura, l'ordine di alcune clip de
 body invertito. In tutti i casi cambia l'idea d'ingresso e si distingue il visual
 `[dichiarato: Matteo, 2026-12-02]`.
 
-`Da definire con Matteo`: se i due hook corti li monta l'editor con frasi già
-registrate oppure se il creator registra anche le loro due frasi. `[inferito]`,
-base: in un suo brief il creator registrava tutta la colonna del parlato, hook
-oltre il terzo compresi.
+**Chi fa un hook: il creator o l'editor.** `[dichiarato: Matteo, 2026-12-28]` Lo
+decide il materiale, hook per hook, anche per i due hook corti.
+
+- Il creator registra un hook quando il parlato è inedito, cioè diverso da tutti
+  gli altri hook e dal body, oppure quando è nuovo il visual.
+- L'editor monta un hook quando riusa parti del body, oppure quando combina in
+  modo diverso gli hook già registrati con parti del body.
+
+Test: cerca ogni frase dell'hook negli altri hook e nel body. Se c'è già tutto, e
+il visual pure, la riga porta `(per editor)` e il creator non registra nulla. Se
+manca anche una sola frase o la ripresa, la registra il creator e la riga resta
+senza `(per editor)`. `[inferito: il caso misto, dalla stessa regola]`
+
+Esempio illustrativo. "La uso quando esco e non trovo un bar" non compare in
+nessun altro punto dello script, quindi va al creator. `Hook 2 + Body 4` è un
+montaggio, quindi va all'editor.
 
 ---
 
@@ -221,11 +233,23 @@ prima) e altri 2 hook corti, per le versioni brevi dell'ad, orientati a prodotto
 e conversione. I due hook corti si scrivono con la forma `Hook4_solutionAware_short`
 e `Hook5_problemAware_short` (livello problem aware o solution aware, mai
 unaware). Nomi `[dichiarato: Matteo, 2026-12-02: "va bene"]`.
-Ognuno ha il suo parlato e il suo testo on-screen (sez. 4). La nota dice da quale blocco del body parte l'ad corta, per esempio `Parte da Body 2`. A differenza della versione corta dei format a piu' speaker (sez. 8b),
+Ognuno ha il suo testo on-screen (sez. 4). Il parlato può essere nuovo, e allora
+lo registra il creator, o venire da hook e body, e allora lo monta l'editor
+(sez. 3, "Chi fa un hook"). La nota dice da quale blocco del body parte l'ad corta, per esempio `Parte da Body 2`. A differenza della versione corta dei format a piu' speaker (sez. 8b),
 qui il parlato dell'hook si scrive. I tre hook base fermano lo scroll e legano al
 body intero; i due corti vanno diretti a prodotto e acquisto.
 `[inferito, 2026-12-02]`, base: su due account l'hook con piu' hook rate ha avuto
 CPA piu' alta, e l'hook col prodotto in mano e' stato tra i piu' economici.
+
+**Il problema si chiama come lo chiama il pubblico.** `[dichiarato: Matteo,
+2026-12-28]` Nell'hook entra prima la parola che usa chi guarda ("buccia
+d'arancia"), presa da `verbatim.md` o dalle parole cercate. Il termine clinico
+("cellulite") è una variante da provare in un altro hook.
+
+**Un espediente che ferma lo scroll si segnala.** `[dichiarato: Matteo,
+2026-12-28]` Se l'apertura trattiene con un trucco visivo staccato dal prodotto
+(pallini che scorrono, neonati che parlano), la nota dell'hook lo dice e la
+variante si giudica sul costo per acquisto. L'hook rate da solo premia il trucco.
 
 Sul lato visual, per fermare lo scroll funzionano clip iniziali strane o uniche:
 versamenti lunghi, prodotto in eccesso che esce, macro close-up, reazioni

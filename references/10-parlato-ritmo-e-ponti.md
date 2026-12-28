@@ -247,11 +247,13 @@ forme scritte, perche' allungano la battuta senza aggiungere nulla:
 
 Il reviewer le segnala come warning solo se lo script finale supera i 90 secondi.
 Sotto, "riesco a vedere" resta. Nei format dove il messaggio e' la genuinita'
-(un confronto aperto, come si parla a un'amica: oggi lo yapper,
-`formats/14-yapper-ad.md`) la forma piu' lunga resta anche sopra i 90 secondi,
+(un confronto aperto, come si parla a un'amica) la forma piu' lunga resta anche sopra i 90 secondi,
 se la frase e' ben composta, comprensibile e chiara e la lunghezza totale non
 diventa eccessiva. Resta anche il modale che dice una vera necessita' o un vero
 permesso ("devi firmare entro venerdi'") e quello che e' il tic del personaggio.
+
+I format genuini sono quattro: yapper, UGC tradizionale, street interview e podcast
+`[dichiarato: Matteo, 2026-12-28]`.
 
 Provenienza: la base e' la proposta di un progetto cliente del 2026-10-13,
 nata dalle correzioni di chi doppia un podcast animato (approvata il
@@ -259,8 +261,8 @@ nata dalle correzioni di chi doppia un podcast animato (approvata il
 genuino, sono di Matteo (`dichiarato: Matteo, 2026-12-17`: "dipende da due cose:
 lunghezza del testo finale [...] e dal format"). La forma della regola e'
 `inferito`. Gli esempi qui sopra sono miei (`proposta di Claude`). Da definire
-con Matteo: gli esempi reali del progetto cliente, quali altri format contano
-come genuini e il tetto di lunghezza oltre il quale si accorcia anche li'.
+con Matteo: gli esempi reali del progetto cliente e il tetto di lunghezza oltre il
+quale si accorcia anche li'.
 
 ---
 

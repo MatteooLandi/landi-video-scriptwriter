@@ -89,12 +89,12 @@ Il tuo obiettivo è spostare il pubblico di un solo passo più vicino all'acquis
 
 ### Sequenza del body per livello
 
-Fonte: skill GrowtHub `ad-writing`, `references/structures.md`, tabella "Awareness Level x Brief Structure" (`[dichiarato: GrowtHub, non Matteo]`). Si usa come scheletro del body. L'hook resta quello deciso nel sistema hook.
+Fonte: skill GrowtHub `ad-writing`, `references/structures.md`, tabella "Awareness Level x Brief Structure". Le cinque sequenze valgono anche per il metodo di Matteo `[dichiarato: Matteo, 2026-12-28]`. Si usa come scheletro del body. L'hook resta quello deciso nel sistema hook.
 
 | Livello | Cosa sa lo spettatore | Sequenza del body | Lunghezza |
 | ----- | ----- | ----- | ----- |
-| Unaware | Al massimo i sintomi, non la causa | Educate (rivela la causa, 1-2 scene) \> Agitate \> Discredit Alternative (la soluzione di superficie) \> Solution + Uniqueness \> Explanation + Showcase \> Benefit \> Social Proof \> Guarantee + Offer \> CTA | La più lunga |
-| Problem Aware | La causa | Agitate \> Discredit Alternative \> Solution + Uniqueness \> Explanation + Showcase \> Benefit \> Feature \> Social Proof \> Guarantee \> CTA + Offer | Lunga |
+| Unaware | Non sa di avere il disturbo, o lo dà per normale | Educate (rivela la causa, 1-2 scene) \> Agitate \> Discredit Alternative (la soluzione di superficie) \> Solution + Uniqueness \> Explanation + Showcase \> Benefit \> Social Proof \> Guarantee + Offer \> CTA | La più lunga |
+| Problem Aware | Sa di avere il disturbo, anche se non ne conosce la causa | Agitate \> Discredit Alternative \> Solution + Uniqueness \> Explanation + Showcase \> Benefit \> Feature \> Social Proof \> Guarantee \> CTA + Offer | Lunga |
 | Solution Aware | La causa e la categoria di soluzione | Hook Discredit Alternative (la soluzione rivale) \> Solution + Uniqueness \> Explanation + Showcase \> Benefit \> Feature \> Social Proof \> Guarantee \> CTA + Offer | Media |
 | Product Aware | Il prodotto | Testimonial \> Explanation \> Benefit \> Feature \> Guarantee \> CTA + Offer | Breve |
 | Most Aware | Prodotto e offerta | Guarantee \> Offer \> CTA | La più breve |
@@ -107,7 +107,7 @@ Tre regole valide a ogni livello (stessa fonte).
 
 Il Solution Aware salta problema e agitazione perché li conosce. Il blocco che regge lo script è la Uniqueness: se non c'è una differenza vera da dire, lo script non ha asse.
 
-Definizione di "problema" in questa fonte. Il problema è sempre la causa, mai i sintomi. Chi conosce i sintomi ma non la causa è Unaware. La tabella dei 5 livelli qui sopra usa invece "sa del problema" senza distinguere: in caso di dubbio, scrivi nelle note strategiche quale delle due definizioni hai applicato. `[da definire con Matteo]`
+Definizione di "conosce il problema". La persona sa di avere il disturbo, anche se non ne conosce la causa `[dichiarato: Matteo, 2026-12-28]`. GrowtHub chiama invece "problema" la causa e mette tra gli Unaware chi conosce solo i sintomi: qui quella definizione non si usa. Se chi guarda ha il disturbo e ignora la causa, si parte dalla sequenza Problem Aware e la causa si spiega nel blocco del meccanismo (principio 30 di `02-writing-principles.md`) `[inferito: dalla definizione di Matteo]`.
 
 ---
 
@@ -2389,7 +2389,7 @@ Un framework in 4 fasi che ritarda l'introduzione del prodotto, costruendo prima
 * Pubblico Unaware che non ha ancora provato alternative  
 * Prodotti semplici senza differenziazione tecnica
 
-**Prima di usarla, tre domande** `[proposta di Claude, 2026-12-19]`
+**Prima di usarla, tre domande** `[dichiarato: Matteo, 2026-12-28]`
 
 1. Il format dura almeno 60 secondi?
 2. Lo spettatore ha già provato una soluzione che non ha funzionato?
