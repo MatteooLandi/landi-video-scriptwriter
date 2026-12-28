@@ -63,8 +63,8 @@ sopra sono cio' che rende l'attenzione qualificata.
 5. Sound-off test. L'hook deve funzionare anche muto (testo on-screen + visual).
 6. Filtra l'audience (vedi segnali sopra).
 7. Scrivi 10, scegline 3 (default brief) o 5. Il primo hook non e' mai il
-   migliore. Le 10 bozze si mostrano in chat, una riga ciascuna e con l'angolo
-   (sez. 6.0b), insieme ai 3 scelti, cosi' Matteo puo' cambiare la scelta
+   migliore. Le 10 bozze si mostrano in chat, una riga ciascuna,
+   insieme ai 3 scelti, cosi' Matteo puo' cambiare la scelta
    `[inferito: "si va bene" di Matteo, 2026-12-28, alla proposta "nella fase di
    bozza si ammettono, poi si scelgono i 3 finali"]`. Una bozza pensata per il
    testo on-screen puo' usare "Smetti di X"; una pensata per il parlato no.
@@ -394,23 +394,6 @@ stare fuori due ore". L'hook replicato tiene il gesto e l'ossatura, con gli
 oggetti del nostro target.
 
 Se la ricerca non c'e' o non ha video, dillo a Matteo e usa le librerie.
-
-### 6.0b Menu rapido dei 5 angoli
-
-`[proposta di Claude]` Un modo veloce per scegliere l'angolo, sopra le librerie
-qui sotto, che restano com'erano. I 5 angoli vengono dal generatore di hook di
-Trendtrack. L'abbinamento ai nostri tipi (`hook-types-library.md`) e' `inferito`
-dai nomi e dalle descrizioni, da confermare con Matteo. Il menu si affianca ai
-nostri framework (`[inferito: "mantieni anche i nostri framework", Matteo,
-2026-12-28]`, letto come "insieme").
-
-| Angolo | Tipi della libreria da cui partire |
-|---|---|
-| Pain (dolore) | 8 Pain Agitation, 3 Callout, 14 Empathy |
-| Curiosity (curiosita') | 7 Question, 20 Reframe, 5 Contrarian |
-| Social proof | 10 Street Interview, 16 Celebrity, 15 Reaction |
-| Transformation | 11 Lifestyle Demo, 1 Story |
-| Urgency | nessun tipo dedicato: 4 Bold Claim, solo con una scarsita' vera |
 
 ### 6a. I 5 archetipi di base (adatta, non copiare)
 

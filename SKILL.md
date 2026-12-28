@@ -192,7 +192,7 @@ brief video di Matteo. Consiglia, non vieta `[dichiarato: Matteo, 2026-12-28]`.
      framework diversi, e il parlato si capisce al primo ascolto (regola 8, §2).
      Cambia l'idea d'ingresso, non soltanto il look. `[dichiarato: Matteo, 2026-12-28]`
    - **Bozze visibili.** Scrivi 10 bozze, ne scegli 3 e mostri in chat tutte e 10
-     con l'angolo (`01-hook-system.md` §2 regola 7 e §6.0b).
+     (`01-hook-system.md` §2, regola 7).
    - **Prima della seconda fermata (6b)** fissi idea e parlato. Testo on-screen,
      visual e gesto producibile si scrivono dopo il sì di Matteo.
    - **Ispirazione.** `references/hook-swipe-file.md` si legge per parti: in
