@@ -865,8 +865,8 @@ Claude]`.
   regola sulle marche concorrenti in 11-italiano-parlato.md]`.
 - L'obiezione del principio 28 resta. La fa chi guarda e la risposta arriva
   subito, dentro lo stesso blocco `[inferito]`.
-- Nei format con un personaggio scettico (podcast, skit) il suo scetticismo nasce
-  dai prodotti gia' provati `[inferito]`.
+- Nei format con un personaggio scettico (podcast, skit) il personaggio resta, se
+  dubita per colpa dei prodotti provati prima `[dichiarato: Matteo, 2026-12-28]`.
 
 Test: leggi l'hook da solo, senza il body. Se fa venire un sospetto sul nostro
 prodotto, si riscrive.

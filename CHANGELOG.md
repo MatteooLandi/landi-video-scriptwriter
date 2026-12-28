@@ -18,6 +18,8 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
+- feat(hook): quando si aggiunge un hook a un video che funziona si scrive il livello di consapevolezza di quello vecchio e di quello nuovo, e per scalare se ne prevede uno problem aware o unaware (`dichiarato: Matteo, 2026-12-28`)
+- docs(principi): confermato il personaggio scettico in podcast e skit, se dubita per colpa dei prodotti provati prima (`dichiarato: Matteo, 2026-12-28`)
 - feat(hook): i 3 hook base cambiano anche framework, cioè la composizione della frase, con il test dell'ossatura (`dichiarato: Matteo, 2026-12-28`, il test è `proposta di Claude`)
 - feat(hook): sezione 6.0, i contenuti organici della ricerca si guardano per primi e si possono replicare (`dichiarato: Matteo, 2026-12-28`)
 - feat(principi): principio 34, il dubbio cade sugli altri prodotti e mai sul nostro (`dichiarato: Matteo, 2026-12-28`)

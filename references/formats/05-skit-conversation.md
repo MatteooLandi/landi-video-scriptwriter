@@ -32,7 +32,7 @@ Meccanismo:
 
 1. Personaggio A (il target) esprime un problema/frustrazione  
 2. Personaggio B (chi ha già la soluzione) introduce il prodotto casualmente  
-3. A esprime scetticismo (obiezioni del pubblico)  
+3. A esprime scetticismo (obiezioni del pubblico). Dubita per colpa dei prodotti provati prima, mai del nostro (principio 34) `[dichiarato: Matteo, 2026-12-28]`  
 4. B risolve le obiezioni con esperienza personale  
 5. A verbalizza il desiderio ("devo provarlo")  
 6. CTA naturale o voiceover finale

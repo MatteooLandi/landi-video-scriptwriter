@@ -43,7 +43,9 @@ Nelle versioni reali e nei fake informativi con host e co-host, usa questa
 meccanica:
 
 1. Speaker A (host/esperto/soggetto con la soluzione) introduce il tema
-2. Speaker B (co-host/scettico/voce dello spettatore) esprime problema/dubbio
+2. Speaker B (co-host/scettico/voce dello spettatore) esprime problema/dubbio.
+   Il dubbio nasce dai prodotti provati prima, mai dal nostro (principio 34)
+   `[dichiarato: Matteo, 2026-12-28]`
 3. Dialogo alternato con gestione obiezioni
 4. A fornisce rassicurazione/informazioni autorevoli
 5. B verbalizza benefici e desiderio

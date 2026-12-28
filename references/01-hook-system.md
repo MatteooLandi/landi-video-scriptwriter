@@ -104,6 +104,15 @@ Esempio illustrativo, per una borraccia termica:
 "Alle dieci la mia tisana era gia' fredda, ogni sera" ha la stessa ossatura del
 primo, quindi non conta come hook nuovo.
 
+**Un hook nuovo può cambiare a chi parli.** `[dichiarato: Matteo, 2026-12-28]`
+Quando si aggiunge un hook a un video che funziona, accanto a quello vecchio e a
+quello nuovo si scrive il livello di consapevolezza. Un hook sul difetto di un
+altro prodotto parla a chi conosce già la categoria (solution aware) o il
+prodotto (product aware). Per scalare ancora lo stesso video se ne prevede
+almeno un altro problem aware o unaware. Se il livello scende, prima di
+riprendere il body serve la frase che porta dal problema al prodotto (sequenza
+per livello in `formats-guide.md` 1.3).
+
 Non tutti gli hook devono legarsi all'intero body. Puoi creare varianti con punti
 di ingresso diversi o concetti simili ma non uguali, che si connettono a pezzi
 specifici dello stesso body. Cosi' produci varianti piu' corte, piu' lunghe e
