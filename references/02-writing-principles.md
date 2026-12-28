@@ -460,7 +460,7 @@ una persona, e funziona letto ad alta voce.
 Le maiuscole di enfasi nel parlato sono ammesse a una condizione: la parola, o
 le poche parole, si dicono urlando o con molta enfasi, e sono seguite da un
 punto esclamativo oppure da un punto di domanda legato a uno shock ("MA SEI
-FUORI!", "E che fa sto VEO?"). Si scrive in maiuscolo la parola intera, non solo
+FUORI!", "E che fa sto [PRODOTTO]?"). Si scrive in maiuscolo la parola intera, non solo
 l'iniziale. E' la marca di delivery che chi recita legge nella cella
 "Cosa devi dire". `[dichiarato: Matteo, 2026-10-14]`
 

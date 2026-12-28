@@ -17,7 +17,7 @@ Target: donna 35-45, prima volta con skincare attiva
 
 | Module | Cosa devi dire | Cosa far vedere | Note per Editor |
 |---|---|---|---|
-| Hook1_problemAware | **Legge il commento:** "Ho passato tre anni a nascondere la mia pelle sotto il fondotinta."<br />**Parla di sé:** "Lo facevo anch'io, tutte le mattine." | Legge il commento dal telefono, poi lo abbassa e guarda in camera. | Testo on-screen (IG response): "Tre anni a nascondere la mia pelle sotto il fondotinta" |
+| Hook1_problemAware | **Legge il commento:** "Ho passato tre anni a nascondere la mia pelle sotto il fondotinta, tutte le mattine."<br />**Parla di sé:** "Lo facevo anch'io." | Legge il commento dal telefono, poi lo abbassa e guarda in camera. | Testo on-screen (IG response): "Ho passato tre anni a nascondere la mia pelle sotto il fondotinta, tutte le mattine." |
 | Hook2_solutionAware | Se anche tu ti stai chiedendo se la crema che usi ti stia solo tamponando il problema, guarda cosa ho notato in due settimane. | Split screen: prima (spenta) vs dopo (luminosa), luce identica. | Testo on-screen: prima vs dopo, 14 giorni |
 | Hook3_productAware | La mia estetista mi aveva detto di non aspettarmi miracoli. Poi e' successo questo. | Video di reazione della persona che si tocca la pelle allo specchio. | Testo on-screen: la mia estetista mi aveva avvisato |
 | Hook4_problemAware (per editor) | Hook1 + parti da Body 3 | - | Come Hook1, poi attacca al Body 3 |

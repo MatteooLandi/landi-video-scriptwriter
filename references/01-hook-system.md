@@ -204,6 +204,8 @@ Il testo on-screen dell'hook serve a uno o piu' di questi obiettivi:
   un'etichetta, `**Legge il commento:**` e `**Parla di sé:**`, e in `Cosa far
   vedere` si scrive il gesto, per esempio che legge dal telefono e poi guarda in
   camera. La distinzione si vede già nella bozza in chat `[inferito]`.
+  Lo sticker riporta il commento intero, con le stesse parole che si sentono. Qui non
+  valgono il limite di 14 parole e il divieto di ripetere il parlato `[proposta di Claude]`.
   **Durata sticker domanda:** per video da 15s lo sticker resta visibile per
   tutta la durata. Per video piu' lunghi resta visibile almeno 6-10 secondi, in
   base all'importanza del commento per il messaggio del video.
