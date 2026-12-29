@@ -18,7 +18,7 @@ Regola dei numeri:
 ## [Unreleased]
 
 ### Added
-- feat(principi): testo a schermo, finale e note per l'editor seguono chiarezza e gerarchia (`dichiarato: Matteo, 2026-12-29`)
+- feat(principi): il brief mette per primo cio' che il creator deve girare e dire, con meno informazioni (`dichiarato: Matteo, 2026-12-29`)
 - feat(angoli): una zona o un uso che il brand non dichiara si segna come opportunità da verificare (`dichiarato: Matteo, 2026-12-28`)
 - feat(brief): nella testata, `Target Audience` è il nome della buyer persona copiato dal file delle buyer persona (`dichiarato: Matteo, 2026-12-28`)
 - feat(body): nel "come funziona" del blocco prodotto si nominano gli ingredienti o le parti pertinenti, ognuno con quello che fa (`dichiarato: Matteo, 2026-12-28`)
