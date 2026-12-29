@@ -312,6 +312,11 @@ restrittiva.
 - **Persona del parlato scelta, non preimpostata.** Prima di scrivere definisci chi parla.
 - **Script != testo on-screen.** Ogni hook ha il suo testo a schermo, diverso dal
   parlato, in "Note per Editor" con la dicitura "Testo on-screen:".
+- **Chiarezza e gerarchia** (`dichiarato: Matteo, 2026-12-29`,
+  `landi-system/docs/gerarchia-delle-informazioni.md`). La prima scritta a
+  schermo si capisce senza audio. Il finale mette per prima la cosa da fare.
+  Le Note per Editor dicono cosa va grande e cosa piccolo. Il gancio puo'
+  lasciare una domanda aperta, con parole che si capiscono subito.
 - **Producibilita' prima di tutto**, con props quotidiani e brief scannerizzabile.
 - **Lo script e' un discorso, non un elenco**: la prima frase di ogni blocco nasce
   dall'ultima del precedente.
